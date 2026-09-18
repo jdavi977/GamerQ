@@ -4,8 +4,8 @@ Put a link to your communication channel (i.e., Discord), and after you do this,
 
 # Shared Google Folder
 
-Put a link to your shared Google folder, and after verifying that the team members have access to the folder, add me as a reviewer.
+https://drive.google.com/drive/u/0/folders/0ANcltx6GIcL1Uk9PVA
 
 # Project Members
 
-Complete this section as noted in the project deliverable.
+Alistaire Sakundiak
