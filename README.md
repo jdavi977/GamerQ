@@ -1,6 +1,6 @@
 # Communication Channel
 
-Put a link to your communication channel (i.e., Discord), and after you do this, make sure to invite me to the channel.
+https://discord.gg/bd3ac3Bfs
 
 # Shared Google Folder
 
