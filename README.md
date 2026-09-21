@@ -8,6 +8,7 @@ https://drive.google.com/drive/u/0/folders/0ANcltx6GIcL1Uk9PVA
 
 # Project Members
 
-Alistaire Sakundiak
+Alistaire Sakundiak,
 Mandeep Bal,
-Sadman Shahryier
+Sadman Shahryier,
+John Lowen David,
