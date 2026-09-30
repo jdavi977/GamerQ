@@ -1,6 +1,13 @@
 # Compiled class file
 *.class
 
+#.env files
+.env
+
+#pycache files
+__pycache__/
+*.pyc
+
 # Log file
 *.log
 
