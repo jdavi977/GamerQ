@@ -2,10 +2,11 @@ import json
 from pathlib import Path
 from backend.game_data import Game
 
-DATA_FILE = Path('data/games.json')
+DATA_FILE = Path("data/games.json")
+
 
 def file_name():
-    DATA_FILE.parent.mkdir(parents = True, exist_ok = True)
+    DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
 
     if not DATA_FILE.exists():
         return DATA_FILE
@@ -13,12 +14,13 @@ def file_name():
     counter = 1
 
     while True:
-        new_file = DATA_FILE.parent / f'games_{counter}.json'
+        new_file = DATA_FILE.parent / f"games_{counter}.json"
 
         if not new_file.exists():
             return new_file
 
         counter += 1
+
 
 def save_games(games: list[Game]):
     file_path = file_name()
@@ -27,7 +29,7 @@ def save_games(games: list[Game]):
     for game in games:
         game_data.append(game.model_dump())
 
-    with open(file_path, 'w', encoding = 'utf-8') as file:
-        json.dump(game_data, file, indent = 4)
+    with open(file_path, "w", encoding="utf-8") as file:
+        json.dump(game_data, file, indent=4)
 
-    print(f'Games Saved To {file_path}')
+    print(f"Games Saved To {file_path}")
