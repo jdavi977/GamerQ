@@ -28,3 +28,23 @@ def retrieve_owned_games(steam_id: str):
         return respone.json()
     except httpx.HTTPError as error:
         print(f"SteamAPI Request Failed: {error}")
+
+
+def retrieve_game_achievements(steam_id: str, game_id: str):
+    url = f"{BASE_URL}/ISteamUserStats/GetPlayerAchievements/v0001/"
+
+    params = {
+        "key": STEAM_API_KEY,
+        "steamid": steam_id,
+        "appid": game_id,
+        "l": "en",
+        "format": "json",
+    }
+    try:
+        response = httpx.get(url, params=params, timeout=20)
+
+        response.raise_for_status()
+
+        return response.json()
+    except httpx.HTTPError as error:
+        print(f"SteamAPI Request Failed: {error}")

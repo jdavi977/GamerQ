@@ -1,6 +1,6 @@
 import json
 from pathlib import Path
-from backend.game_data import Game
+from backend.game_data import Achievement, Game
 
 DATA_FILE = Path("data/games.json")
 
@@ -33,3 +33,16 @@ def save_games(games: list[Game]):
         json.dump(game_data, file, indent=4)
 
     print(f"Games Saved To {file_path}")
+
+
+def save_game_achievements(achievements: list[Achievement]):
+    file_path = file_name()
+    achievement_data = []
+
+    for achievement in achievements:
+        achievement_data.append(achievement.model_dump())
+
+    with open(file_path, "w", encoding="utf-8") as file:
+        json.dump(achievement_data, file, indent=4)
+
+    print(f"Game Achievements Saved To {file_path}")

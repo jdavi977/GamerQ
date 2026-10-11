@@ -8,7 +8,10 @@ class Game(BaseModel):
     playtime: int  # in minutes
     icon_url: str | None = None
 
-    # total_achivements: int | None = None
 
-
-# unlocked_achivements: int | None = None
+class Achievement(BaseModel):
+    api_name: str
+    achieved: int
+    unlock_time: int
+    name: str | None = None
+    description: str | None = None
