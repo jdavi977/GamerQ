@@ -26,8 +26,11 @@ def retrieve_owned_games(steam_id: str):
         respone.raise_for_status()
 
         return respone.json()
-    except httpx.HTTPError as error:
-        print(f"SteamAPI Request Failed: {error}")
+    except httpx.HTTPStatusError as error:
+        print(f"SteamAPI Request Failed: {error.response.status_code}")
+    except httpx.RequestError as error:
+        print(f"SteamAPI Request Failed: {type(error).__name__}")
+
 
 
 def retrieve_game_achievements(steam_id: str, game_id: str):
@@ -46,5 +49,8 @@ def retrieve_game_achievements(steam_id: str, game_id: str):
         response.raise_for_status()
 
         return response.json()
-    except httpx.HTTPError as error:
-        print(f"SteamAPI Request Failed: {error}")
+    except httpx.HTTPStatusError as error:
+        print(f"SteamAPI Request Failed: {error.response.status_code}")
+    except httpx.RequestError as error:
+        print(f"SteamAPI Request Failed: {type(error).__name__}")
+
