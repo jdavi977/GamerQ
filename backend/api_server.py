@@ -1,7 +1,17 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.responses import JSONResponse
 from backend.steam_data_convert import import_lib, import_game_achievements
+from backend.steam_errors import SteamError
 
 app = FastAPI()
+
+
+@app.exception_handler(SteamError)
+def steam_error_handler(request: Request, exc: SteamError):
+    return JSONResponse(
+        status_code=exc.code.status_code,
+        content={"error": exc.code.name, "message": exc.code.message},
+    )
 
 
 @app.get("/")
