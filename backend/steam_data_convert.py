@@ -42,5 +42,5 @@ def import_game_achievements(steam_id: str, game_id: int):
 
         achivements.append(achievement)
 
-    save_game_achievements(achivements)
+    save_game_achievements(game_id, achivements)
     return achivements
