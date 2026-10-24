@@ -1,0 +1,1195 @@
+{
+    "fetched_at": "2026-10-24T22:07:01.038985+00:00",
+    "games": [
+        {
+            "app_id": 550,
+            "name": "Left 4 Dead 2",
+            "platform": "steam",
+            "playtime": 426,
+            "icon_url": "7d5a243f9500d2f8467312822f8af2a2928777ed"
+        },
+        {
+            "app_id": 730,
+            "name": "Counter-Strike 2",
+            "platform": "steam",
+            "playtime": 72538,
+            "icon_url": "8dbc71957312bbd3baea65848b545be9eae2a355"
+        },
+        {
+            "app_id": 4000,
+            "name": "Garry's Mod",
+            "platform": "steam",
+            "playtime": 3273,
+            "icon_url": "4a6f25cfa2426445d0d9d6e233408de4d371ce8b"
+        },
+        {
+            "app_id": 42700,
+            "name": "Call of Duty: Black Ops",
+            "platform": "steam",
+            "playtime": 430,
+            "icon_url": "ea744d59efded3feaeebcafed224be9eadde90ac"
+        },
+        {
+            "app_id": 42710,
+            "name": "Call of Duty: Black Ops - Multiplayer",
+            "platform": "steam",
+            "playtime": 31,
+            "icon_url": "d595fb4b01201cade09e1232f2c41c0866840628"
+        },
+        {
+            "app_id": 105600,
+            "name": "Terraria",
+            "platform": "steam",
+            "playtime": 141,
+            "icon_url": "858961e95fbf869f136e1770d586e0caefd4cfac"
+        },
+        {
+            "app_id": 207140,
+            "name": "SpeedRunners",
+            "platform": "steam",
+            "playtime": 225,
+            "icon_url": "65cfa21149c415430fe36d83c23e079e6db476cc"
+        },
+        {
+            "app_id": 215830,
+            "name": "Closers",
+            "platform": "steam",
+            "playtime": 3119,
+            "icon_url": "ad79b4d25902fe8a194719494a7cb78b7058d9d9"
+        },
+        {
+            "app_id": 216150,
+            "name": "MapleStory",
+            "platform": "steam",
+            "playtime": 37,
+            "icon_url": "263753195620210c0947ff3be2cb6b8d835bca23"
+        },
+        {
+            "app_id": 218620,
+            "name": "PAYDAY 2",
+            "platform": "steam",
+            "playtime": 775,
+            "icon_url": "8fce45cbb0dee03e87cd30b96ac5e5c3d4b2c494"
+        },
+        {
+            "app_id": 223710,
+            "name": "Cry of Fear",
+            "platform": "steam",
+            "playtime": 50,
+            "icon_url": "962637bf69fddc5466b042c748b6408d2901f25c"
+        },
+        {
+            "app_id": 230410,
+            "name": "Warframe",
+            "platform": "steam",
+            "playtime": 264,
+            "icon_url": "22064646470f4c53388ba87774c7ac10f0a91ffa"
+        },
+        {
+            "app_id": 236110,
+            "name": "Dungeon Defenders II",
+            "platform": "steam",
+            "playtime": 35,
+            "icon_url": "0ce07c2568f978a01c8ae5f4d9402c3253963641"
+        },
+        {
+            "app_id": 238960,
+            "name": "Path of Exile",
+            "platform": "steam",
+            "playtime": 33,
+            "icon_url": "1110764aac57ac28d7ffd8c43071c75d5482a9c9"
+        },
+        {
+            "app_id": 242760,
+            "name": "The Forest",
+            "platform": "steam",
+            "playtime": 594,
+            "icon_url": "3a6847f6ac5879e48531db52261771d5e22904ac"
+        },
+        {
+            "app_id": 252490,
+            "name": "Rust",
+            "platform": "steam",
+            "playtime": 13974,
+            "icon_url": "820be4782639f9c4b64fa3ca7e6c26a95ae4fd1c"
+        },
+        {
+            "app_id": 268910,
+            "name": "Cuphead",
+            "platform": "steam",
+            "playtime": 1431,
+            "icon_url": "c19f1bd916b6d171e94089d03112ec4e4e4da84e"
+        },
+        {
+            "app_id": 269210,
+            "name": "Hero Siege",
+            "platform": "steam",
+            "playtime": 766,
+            "icon_url": "c787f8aa68ebb1426c5a9633b7609d7e849c1bc2"
+        },
+        {
+            "app_id": 291550,
+            "name": "Brawlhalla",
+            "platform": "steam",
+            "playtime": 29052,
+            "icon_url": "c43fac31b8bf8821764603a14d09412bc3d45f66"
+        },
+        {
+            "app_id": 304030,
+            "name": "ArcheAge",
+            "platform": "steam",
+            "playtime": 11,
+            "icon_url": "524b78b18fa651770d21b00a94102f582a3c44a6"
+        },
+        {
+            "app_id": 304050,
+            "name": "Trove",
+            "platform": "steam",
+            "playtime": 39,
+            "icon_url": "76b62601bb6f0551c415697fe92a6653340f4a5e"
+        },
+        {
+            "app_id": 304930,
+            "name": "Unturned",
+            "platform": "steam",
+            "playtime": 53,
+            "icon_url": "e18009fb628b35953826efe47dc3be556b689f4c"
+        },
+        {
+            "app_id": 322330,
+            "name": "Don't Starve Together",
+            "platform": "steam",
+            "playtime": 601,
+            "icon_url": "a80aa6cff8eebc1cbc18c367d9ab063e1553b0ee"
+        },
+        {
+            "app_id": 323370,
+            "name": "TERA",
+            "platform": "steam",
+            "playtime": 3088,
+            "icon_url": "cbfb0fe6ce60b1fa651abe643215f7e721bd81fd"
+        },
+        {
+            "app_id": 359550,
+            "name": "Tom Clancy's Rainbow Six Siege",
+            "platform": "steam",
+            "playtime": 635,
+            "icon_url": "624745d333ac54aedb1ee911013e2edb7722550e"
+        },
+        {
+            "app_id": 380600,
+            "name": "Fishing Planet",
+            "platform": "steam",
+            "playtime": 7,
+            "icon_url": "df6785140de8c32f6baec7fd7fd74c5823459250"
+        },
+        {
+            "app_id": 380840,
+            "name": "Teeworlds",
+            "platform": "steam",
+            "playtime": 79,
+            "icon_url": "830d8592f3eab3511bd0e750082e55a0c71286bd"
+        },
+        {
+            "app_id": 386360,
+            "name": "SMITE",
+            "platform": "steam",
+            "playtime": 20458,
+            "icon_url": "7ed9de7bbfab9accb81e47b84943e7478baf2f3a"
+        },
+        {
+            "app_id": 424840,
+            "name": "Little Nightmares",
+            "platform": "steam",
+            "playtime": 218,
+            "icon_url": "1904c041f963b5e2cb22b56c370444517cc4e288"
+        },
+        {
+            "app_id": 431240,
+            "name": "Golf With Your Friends",
+            "platform": "steam",
+            "playtime": 473,
+            "icon_url": "c6379c8ec66ac02565f1155bf3821b846164d93c"
+        },
+        {
+            "app_id": 431960,
+            "name": "Wallpaper Engine",
+            "platform": "steam",
+            "playtime": 2973,
+            "icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d"
+        },
+        {
+            "app_id": 437920,
+            "name": "Tricky Towers",
+            "platform": "steam",
+            "playtime": 379,
+            "icon_url": "b5eaff8c251b1df18d3d8534279242f0908e7403"
+        },
+        {
+            "app_id": 438100,
+            "name": "VRChat",
+            "platform": "steam",
+            "playtime": 372,
+            "icon_url": "52c5f93bd9f8de008307f5fad95023600267462c"
+        },
+        {
+            "app_id": 444090,
+            "name": "Paladins",
+            "platform": "steam",
+            "playtime": 374,
+            "icon_url": "1565119c17f532338a0645b98e69e1fc1df0c29e"
+        },
+        {
+            "app_id": 444640,
+            "name": "Bloons TD Battles",
+            "platform": "steam",
+            "playtime": 58,
+            "icon_url": "8041a649686724400b5999a364b3bc8ad1840ac2"
+        },
+        {
+            "app_id": 453480,
+            "name": "Shadowverse",
+            "platform": "steam",
+            "playtime": 60,
+            "icon_url": "65663ec45ad1ea015a242fb7738ff06f38d114fe"
+        },
+        {
+            "app_id": 477160,
+            "name": "Human Fall Flat",
+            "platform": "steam",
+            "playtime": 84,
+            "icon_url": "15c6f6a4d69633a63ee410b24a2417f16d803b06"
+        },
+        {
+            "app_id": 495910,
+            "name": "Dungeon Fighter Online",
+            "platform": "steam",
+            "playtime": 209,
+            "icon_url": "5c004c9660e2a453199d2222f72407056cd97570"
+        },
+        {
+            "app_id": 504370,
+            "name": "Battlerite",
+            "platform": "steam",
+            "playtime": 2131,
+            "icon_url": "943ec9894774f40c9863d0305c456a3c3b2f7c13"
+        },
+        {
+            "app_id": 506540,
+            "name": "Last Man Standing",
+            "platform": "steam",
+            "playtime": 15,
+            "icon_url": "dbc9c2863f6b352c91fa6b347397320ea5ef19be"
+        },
+        {
+            "app_id": 527230,
+            "name": "For The King",
+            "platform": "steam",
+            "playtime": 1827,
+            "icon_url": "790411a4c44e243fa19fe8b3b6a8ca15679c7fbf"
+        },
+        {
+            "app_id": 582010,
+            "name": "Monster Hunter: World",
+            "platform": "steam",
+            "playtime": 8842,
+            "icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634"
+        },
+        {
+            "app_id": 582500,
+            "name": "We Were Here",
+            "platform": "steam",
+            "playtime": 65,
+            "icon_url": "3b5dc17a063e558ef755b7bb6e7a3feeb771972f"
+        },
+        {
+            "app_id": 582660,
+            "name": "Black Desert",
+            "platform": "steam",
+            "playtime": 324425,
+            "icon_url": "bf5ccace0a692720984827bf042143d0d4b28a42"
+        },
+        {
+            "app_id": 591530,
+            "name": "Hyper Universe",
+            "platform": "steam",
+            "playtime": 396,
+            "icon_url": "940f6721678e2d249f559acd751b7b6e4665ba80"
+        },
+        {
+            "app_id": 601510,
+            "name": "Yu-Gi-Oh! Duel Links",
+            "platform": "steam",
+            "playtime": 22,
+            "icon_url": "f6c94661f49022fcb3182464c009a030198b5362"
+        },
+        {
+            "app_id": 607260,
+            "name": "McOsu",
+            "platform": "steam",
+            "playtime": 43,
+            "icon_url": "28e44f0cdd4e8e1a3163205f2b17cb0c3a25eac4"
+        },
+        {
+            "app_id": 623990,
+            "name": "Tom Clancy's Rainbow Six Siege - Test Server",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "20deaf466474f76f2ffdb345fe56f40fe3af74c0"
+        },
+        {
+            "app_id": 630100,
+            "name": "SoulWorker",
+            "platform": "steam",
+            "playtime": 1322,
+            "icon_url": "a6508d81099861636f59188db07f9349d885046a"
+        },
+        {
+            "app_id": 632360,
+            "name": "Risk of Rain 2",
+            "platform": "steam",
+            "playtime": 1163,
+            "icon_url": "0b809ac6f25e6570fecae5fc47bca0139a7bf70c"
+        },
+        {
+            "app_id": 648800,
+            "name": "Raft",
+            "platform": "steam",
+            "playtime": 705,
+            "icon_url": "6a9ae357c4133b1b631b520edd25b1974f3afb68"
+        },
+        {
+            "app_id": 667530,
+            "name": "Drunken Wrestlers 2",
+            "platform": "steam",
+            "playtime": 111,
+            "icon_url": "6da15813e889c58a020544700f417f993fff5261"
+        },
+        {
+            "app_id": 674940,
+            "name": "Stick Fight: The Game",
+            "platform": "steam",
+            "playtime": 237,
+            "icon_url": "28bc7ba8952d488e01e7136126cbbc3b42ee443a"
+        },
+        {
+            "app_id": 677620,
+            "name": "Splitgate",
+            "platform": "steam",
+            "playtime": 68,
+            "icon_url": "03e452b180ff77986c3957819bde4c69448a2d0f"
+        },
+        {
+            "app_id": 678960,
+            "name": "CODE VEIN",
+            "platform": "steam",
+            "playtime": 242,
+            "icon_url": "e9c6697e32bc165ef0e46768079ed34a28633069"
+        },
+        {
+            "app_id": 681660,
+            "name": "Bless Online",
+            "platform": "steam",
+            "playtime": 190,
+            "icon_url": "9dc17a36db36a4994933e169d868817bd7e9b2c7"
+        },
+        {
+            "app_id": 700580,
+            "name": "Rust - Staging Branch",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "820be4782639f9c4b64fa3ca7e6c26a95ae4fd1c"
+        },
+        {
+            "app_id": 714010,
+            "name": "Aimlabs",
+            "platform": "steam",
+            "playtime": 346,
+            "icon_url": "15347de11efc127539c388e585af9e92d10d5189"
+        },
+        {
+            "app_id": 728880,
+            "name": "Overcooked! 2",
+            "platform": "steam",
+            "playtime": 602,
+            "icon_url": "bac36f471109038ae0b40619de4109d475f86a54"
+        },
+        {
+            "app_id": 729720,
+            "name": "Zomborg",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "688f7515d75075f8e07b2bf7279bfccc1183cd57"
+        },
+        {
+            "app_id": 739630,
+            "name": "Phasmophobia",
+            "platform": "steam",
+            "playtime": 2102,
+            "icon_url": "125673b382059f666ec81477173380a76e1df0be"
+        },
+        {
+            "app_id": 760160,
+            "name": "Vampire: The Masquerade - Bloodhunt",
+            "platform": "steam",
+            "playtime": 195,
+            "icon_url": "08e7dfced6c1d534ec5d580a3a177427c7250a60"
+        },
+        {
+            "app_id": 764570,
+            "name": "Beavers Be Dammed",
+            "platform": "steam",
+            "playtime": 31,
+            "icon_url": "8dd5e978ccfe60e20732dd9117539ab43023092b"
+        },
+        {
+            "app_id": 765710,
+            "name": "Light Bearers",
+            "platform": "steam",
+            "playtime": 24,
+            "icon_url": "56a99542487d1940de8003380c95dc83449bd439"
+        },
+        {
+            "app_id": 792220,
+            "name": "Paunch",
+            "platform": "steam",
+            "playtime": 14,
+            "icon_url": "34125b8aa5e15fe10a63a597bd4f00e6268cbc04"
+        },
+        {
+            "app_id": 823130,
+            "name": "Totally Accurate Battlegrounds",
+            "platform": "steam",
+            "playtime": 48,
+            "icon_url": "920902c516d435c3d9a6c5ef92e3cd4372f9314b"
+        },
+        {
+            "app_id": 844870,
+            "name": "KurtzPel",
+            "platform": "steam",
+            "playtime": 90,
+            "icon_url": "2947d156a2633c9a5c092d2a14890bc56a342b70"
+        },
+        {
+            "app_id": 880940,
+            "name": "Pummel Party",
+            "platform": "steam",
+            "playtime": 7742,
+            "icon_url": "0e2e222010d009ca46b575cc5c53a23250434341"
+        },
+        {
+            "app_id": 881020,
+            "name": "Granblue Fantasy: Relink",
+            "platform": "steam",
+            "playtime": 276,
+            "icon_url": "1b9bcf2c07e1c760349fd4ecbc3b8690ef915e11"
+        },
+        {
+            "app_id": 905370,
+            "name": "Game Migrated to Another Steam Page",
+            "platform": "steam",
+            "playtime": 50,
+            "icon_url": "83f7613e4b024912cd0e49633fdb41d76c804237"
+        },
+        {
+            "app_id": 945360,
+            "name": "Among Us",
+            "platform": "steam",
+            "playtime": 3569,
+            "icon_url": "b82c3f46da8f3c918e1c9e0d18bd6fa8fcef6801"
+        },
+        {
+            "app_id": 960090,
+            "name": "Bloons TD 6",
+            "platform": "steam",
+            "playtime": 4090,
+            "icon_url": "c5f0b67c8beeb6be99abe2ad8db2cada5d5ccff0"
+        },
+        {
+            "app_id": 961200,
+            "name": "Predecessor",
+            "platform": "steam",
+            "playtime": 63,
+            "icon_url": "df1af75146dcf9bb96b10f29ad4c0ee7416df9ab"
+        },
+        {
+            "app_id": 967050,
+            "name": "Pacify",
+            "platform": "steam",
+            "playtime": 1034,
+            "icon_url": "58100bbcafa4244c8ea086d8de1208787c44c7e0"
+        },
+        {
+            "app_id": 972660,
+            "name": "Spiritfarer\u00ae: Farewell Edition",
+            "platform": "steam",
+            "playtime": 78,
+            "icon_url": "21c6c86b51df38e9480231792acf0cfc30f51820"
+        },
+        {
+            "app_id": 990080,
+            "name": "Hogwarts Legacy",
+            "platform": "steam",
+            "playtime": 312,
+            "icon_url": "a9ecb94f249768d0ee5ccecbffe8d8c06d9bed59"
+        },
+        {
+            "app_id": 996770,
+            "name": "Moving Out",
+            "platform": "steam",
+            "playtime": 164,
+            "icon_url": "aa7ac3ddf3ca381661297ff603a1acf4eeb38f6c"
+        },
+        {
+            "app_id": 1016920,
+            "name": "Unrailed!",
+            "platform": "steam",
+            "playtime": 471,
+            "icon_url": "d52e7b3ffc58010b2792160e07ce6834f8c3d80b"
+        },
+        {
+            "app_id": 1049590,
+            "name": "Eternal Return",
+            "platform": "steam",
+            "playtime": 139,
+            "icon_url": "1d458721c8c4993c111038f72b07b42b66fc4efe"
+        },
+        {
+            "app_id": 1071870,
+            "name": "Biped",
+            "platform": "steam",
+            "playtime": 122,
+            "icon_url": "d0afb3337b4b36272cffbf1b83c75fdf4f659352"
+        },
+        {
+            "app_id": 1082430,
+            "name": "Before Your Eyes",
+            "platform": "steam",
+            "playtime": 45,
+            "icon_url": "deb465120aefac3323083d341a4003e3fa1d12e6"
+        },
+        {
+            "app_id": 1097150,
+            "name": "Fall Guys",
+            "platform": "steam",
+            "playtime": 2077,
+            "icon_url": "6c027709b9eb1417c993bc7d513b97b232002368"
+        },
+        {
+            "app_id": 1100990,
+            "name": "Aimbeast",
+            "platform": "steam",
+            "playtime": 356,
+            "icon_url": "d5291ebcf5991fab2d04a51dfa1f1a2ac1c94c4e"
+        },
+        {
+            "app_id": 1104450,
+            "name": "Bombergrounds: Reborn",
+            "platform": "steam",
+            "playtime": 391,
+            "icon_url": "f8bff39b0634d51f1555b70bbcb110ecfa078b74"
+        },
+        {
+            "app_id": 1128810,
+            "name": "RISK: Global Domination",
+            "platform": "steam",
+            "playtime": 74,
+            "icon_url": "ecc6f7301e88a88e93edec1a3d4ddcc7ec9c5335"
+        },
+        {
+            "app_id": 1172470,
+            "name": "Apex Legends",
+            "platform": "steam",
+            "playtime": 6566,
+            "icon_url": "8986dd626da56db5f3fe09bc1b8871739de8b00d"
+        },
+        {
+            "app_id": 1180660,
+            "name": "Tell Me Why",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "6eb40e6f71226ce5bea75601a1ec0f9d6f647dd1"
+        },
+        {
+            "app_id": 1184140,
+            "name": "KartRider: Drift",
+            "platform": "steam",
+            "playtime": 729,
+            "icon_url": "a927291ddc309b89846521a61a7ca04db03086f9"
+        },
+        {
+            "app_id": 1194250,
+            "name": "Screaming Chicken: Ultimate Showdown",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "634ca9bd5a2c6dd7c2a1ce829e3f7d46ac81906b"
+        },
+        {
+            "app_id": 1194260,
+            "name": "KartRider: Drift Closed Beta",
+            "platform": "steam",
+            "playtime": 244,
+            "icon_url": "a927291ddc309b89846521a61a7ca04db03086f9"
+        },
+        {
+            "app_id": 1203220,
+            "name": "NARAKA: BLADEPOINT",
+            "platform": "steam",
+            "playtime": 3201,
+            "icon_url": "8055e7baa81ce2084d7daa42233983967956abb0"
+        },
+        {
+            "app_id": 1225570,
+            "name": "Unravel Two",
+            "platform": "steam",
+            "playtime": 36,
+            "icon_url": "e47fb3108c7590af816e13f216500036ca32203f"
+        },
+        {
+            "app_id": 1240440,
+            "name": "Halo Infinite",
+            "platform": "steam",
+            "playtime": 87,
+            "icon_url": "ec684b943169d675439f6cdf64fa2f2aa90d9821"
+        },
+        {
+            "app_id": 1242980,
+            "name": "KeyWe",
+            "platform": "steam",
+            "playtime": 102,
+            "icon_url": "cb97cb6b8edfd2b89bc4996e571a79a05a357b83"
+        },
+        {
+            "app_id": 1243830,
+            "name": "Overcooked! All You Can Eat",
+            "platform": "steam",
+            "playtime": 163,
+            "icon_url": "ba25c11b6bfd3fb70a59ca00ce6ae1bf7e5b21ea"
+        },
+        {
+            "app_id": 1245620,
+            "name": "ELDEN RING",
+            "platform": "steam",
+            "playtime": 1698,
+            "icon_url": "b6e290dd5a92ce98f89089a207733c70c41a1871"
+        },
+        {
+            "app_id": 1274570,
+            "name": "DEVOUR",
+            "platform": "steam",
+            "playtime": 737,
+            "icon_url": "e24aa080068d3686e0b1b5aa52a4155dc553e69d"
+        },
+        {
+            "app_id": 1283700,
+            "name": "SUPERVIVE",
+            "platform": "steam",
+            "playtime": 788,
+            "icon_url": "ae2fdcb6c6a904c8190895247b1a52a710b8ad18"
+        },
+        {
+            "app_id": 1302240,
+            "name": "Labyrinthine",
+            "platform": "steam",
+            "playtime": 322,
+            "icon_url": "b507946b4217b31ba7a6cc7bcc61b085b437b5c2"
+        },
+        {
+            "app_id": 1304930,
+            "name": "The Outlast Trials",
+            "platform": "steam",
+            "playtime": 660,
+            "icon_url": "159a7d66ffd179c920eefe07392e6a261e899965"
+        },
+        {
+            "app_id": 1384160,
+            "name": "GUILTY GEAR -STRIVE-",
+            "platform": "steam",
+            "playtime": 2129,
+            "icon_url": "7f533439eee06521bb022a7afba5e6eb3f604003"
+        },
+        {
+            "app_id": 1403370,
+            "name": "Zenith: Nexus",
+            "platform": "steam",
+            "playtime": 41,
+            "icon_url": "63ed851bd56a43c15f773823b0026e8f5623c8ad"
+        },
+        {
+            "app_id": 1414850,
+            "name": "Nickelodeon All-Star Brawl",
+            "platform": "steam",
+            "playtime": 1541,
+            "icon_url": "aaa83c64123e020b6ed8033997236ddeef9da3cf"
+        },
+        {
+            "app_id": 1422450,
+            "name": "Deadlock",
+            "platform": "steam",
+            "playtime": 237,
+            "icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e"
+        },
+        {
+            "app_id": 1426210,
+            "name": "It Takes Two",
+            "platform": "steam",
+            "playtime": 925,
+            "icon_url": "6b15f6d81c4fc52056f4928b363b7fac591a945b"
+        },
+        {
+            "app_id": 1435790,
+            "name": "Escape Simulator",
+            "platform": "steam",
+            "playtime": 897,
+            "icon_url": "6c294463e2be859160824246e2123a08afce83c4"
+        },
+        {
+            "app_id": 1449850,
+            "name": "Yu-Gi-Oh!  Master Duel",
+            "platform": "steam",
+            "playtime": 1546,
+            "icon_url": "d7f2b7e0a0cca27fa1cb2cc60efc4afb7a6203a8"
+        },
+        {
+            "app_id": 1451190,
+            "name": "Undisputed",
+            "platform": "steam",
+            "playtime": 3775,
+            "icon_url": "e19d544dff690b21742a0520b2b59c02c05bf574"
+        },
+        {
+            "app_id": 1482620,
+            "name": "Slappyball",
+            "platform": "steam",
+            "playtime": 13,
+            "icon_url": "78c5050ad73758c22d9d5cb3be5773ffbb4e1a34"
+        },
+        {
+            "app_id": 1509960,
+            "name": "PICO PARK",
+            "platform": "steam",
+            "playtime": 230,
+            "icon_url": "738c7b1a12275d8b792f9a01a6c174453cd9770e"
+        },
+        {
+            "app_id": 1530870,
+            "name": "Knockout City\u2122 Cross-Play Beta",
+            "platform": "steam",
+            "playtime": 52,
+            "icon_url": "376b6cb2872c8c9ebf00b8e1df86eab0bdac7862"
+        },
+        {
+            "app_id": 1571440,
+            "name": "Lunch Lady",
+            "platform": "steam",
+            "playtime": 45,
+            "icon_url": "e66db841d7f71aceef12061d93103807b987ded4"
+        },
+        {
+            "app_id": 1582170,
+            "name": "Knockout City\u2122 Trial",
+            "platform": "steam",
+            "playtime": 239,
+            "icon_url": "a3076b65dda0d4ba47515c098bdf2dcb94ec13cc"
+        },
+        {
+            "app_id": 1583320,
+            "name": "Pro Soccer Online",
+            "platform": "steam",
+            "playtime": 152,
+            "icon_url": "6ee3b81421f96a3f55e773de96e8f948944fed2f"
+        },
+        {
+            "app_id": 1584640,
+            "name": "NARAKA: BLADEPOINT Playtest",
+            "platform": "steam",
+            "playtime": 38,
+            "icon_url": "8055e7baa81ce2084d7daa42233983967956abb0"
+        },
+        {
+            "app_id": 1599340,
+            "name": "Lost Ark",
+            "platform": "steam",
+            "playtime": 34796,
+            "icon_url": "4e4ef2862189e1f1d3052125fb1ed6cb42bcaaf8"
+        },
+        {
+            "app_id": 1599600,
+            "name": "PlateUp!",
+            "platform": "steam",
+            "playtime": 1389,
+            "icon_url": "c13221a2369c16d90681faf7786265a709586efe"
+        },
+        {
+            "app_id": 1607680,
+            "name": "Bread & Fred",
+            "platform": "steam",
+            "playtime": 61,
+            "icon_url": "fcfff47466da4d40a2f1aa12fc941e2955f55038"
+        },
+        {
+            "app_id": 1621690,
+            "name": "Core Keeper",
+            "platform": "steam",
+            "playtime": 5275,
+            "icon_url": "53517a1b2eb22e22ac4a1f71c814209f1b84c063"
+        },
+        {
+            "app_id": 1676840,
+            "name": "For The King II",
+            "platform": "steam",
+            "playtime": 536,
+            "icon_url": "b332e803c61299c2aa5efdf1883409e0bfafd034"
+        },
+        {
+            "app_id": 1695840,
+            "name": "Fear Therapy",
+            "platform": "steam",
+            "playtime": 145,
+            "icon_url": "f84e70453b70d7acd1b57b559fb9c816d96b0240"
+        },
+        {
+            "app_id": 1782210,
+            "name": "Crab Game",
+            "platform": "steam",
+            "playtime": 337,
+            "icon_url": "e1afdaf96f55771d1d5ea4c9692d0f707ab0110b"
+        },
+        {
+            "app_id": 1818750,
+            "name": "MultiVersus",
+            "platform": "steam",
+            "playtime": 1721,
+            "icon_url": "01fb7eab28b80a06e4da69a6b3d76dbe383bea8e"
+        },
+        {
+            "app_id": 1851490,
+            "name": "Vaultbreakers Playtest",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "c2a515846d0ba81016531390d3d0da4cd5ad4559"
+        },
+        {
+            "app_id": 1869590,
+            "name": "Omega Strikers",
+            "platform": "steam",
+            "playtime": 2375,
+            "icon_url": "5e07146c770962edaf303e907447d63538d67948"
+        },
+        {
+            "app_id": 1929610,
+            "name": "Demonologist",
+            "platform": "steam",
+            "playtime": 369,
+            "icon_url": "ac2b7b0810b1c6d0364bb3e73d552fece53b7c29"
+        },
+        {
+            "app_id": 1966720,
+            "name": "Lethal Company",
+            "platform": "steam",
+            "playtime": 508,
+            "icon_url": "80d2453285274e4723c884a671cdd3f8fe2f766f"
+        },
+        {
+            "app_id": 2016590,
+            "name": "Dark and Darker",
+            "platform": "steam",
+            "playtime": 46,
+            "icon_url": "9dfa7ea1b799b795ab5795e8251b17e35ef2b8d8"
+        },
+        {
+            "app_id": 2060160,
+            "name": "The Farmer Was Replaced",
+            "platform": "steam",
+            "playtime": 316,
+            "icon_url": "c5e5f32afc4cc79cc7a92bf174375367509e2866"
+        },
+        {
+            "app_id": 2071280,
+            "name": "Ravenswatch",
+            "platform": "steam",
+            "playtime": 156,
+            "icon_url": "f1f1815dab259b1e00125a3e58b9c107945b265a"
+        },
+        {
+            "app_id": 2073850,
+            "name": "THE FINALS",
+            "platform": "steam",
+            "playtime": 3179,
+            "icon_url": "9532db560dca3b4982f4af3f5981b6b2ce2a6909"
+        },
+        {
+            "app_id": 2084050,
+            "name": "Unsolved Case",
+            "platform": "steam",
+            "playtime": 24,
+            "icon_url": "0ba0007615dcbf343a62f8da2121352dc3e74e1d"
+        },
+        {
+            "app_id": 2132850,
+            "name": "Rabbit and Steel",
+            "platform": "steam",
+            "playtime": 268,
+            "icon_url": "c12f139a29e2d50549fde90783c3ccad6df12cc3"
+        },
+        {
+            "app_id": 2139460,
+            "name": "Once Human",
+            "platform": "steam",
+            "playtime": 67,
+            "icon_url": "e1c29227c162232120c15edcf282df61ee35f091"
+        },
+        {
+            "app_id": 2149010,
+            "name": "Little Nightmares Enhanced Edition",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "6d1326d97decbaeddca21c14daa5041d464a1a63"
+        },
+        {
+            "app_id": 2226280,
+            "name": "BAPBAP",
+            "platform": "steam",
+            "playtime": 195,
+            "icon_url": "ce7e38ccce5d4e01e57d1d3c39a47376da0f4f5f"
+        },
+        {
+            "app_id": 2250040,
+            "name": "Crosshair V2",
+            "platform": "steam",
+            "playtime": 189,
+            "icon_url": "7e534fde2bed17e2114d7c110910296174328891"
+        },
+        {
+            "app_id": 2273430,
+            "name": "BlazBlue Entropy Effect",
+            "platform": "steam",
+            "playtime": 1201,
+            "icon_url": "060539eb9cbd6121e431a0c580ba1d52e2b0edd0"
+        },
+        {
+            "app_id": 2296990,
+            "name": "We Were Here Expeditions: The FriendShip",
+            "platform": "steam",
+            "playtime": 96,
+            "icon_url": "66b945c2e9201fb7b9aa92f17dbecaa06350fe5a"
+        },
+        {
+            "app_id": 2357570,
+            "name": "Overwatch\u00ae",
+            "platform": "steam",
+            "playtime": 72,
+            "icon_url": "da42bd294c941d5947b1bc2c2b2efa1313d36a91"
+        },
+        {
+            "app_id": 2429640,
+            "name": "Throne and Liberty",
+            "platform": "steam",
+            "playtime": 2110,
+            "icon_url": "f03eb7d1aee8d7997b28ccc8de047b8fe561a657"
+        },
+        {
+            "app_id": 2429660,
+            "name": "Throne and Liberty - Open Beta",
+            "platform": "steam",
+            "playtime": 118,
+            "icon_url": "2f68e286764ecc7774825d4f122d557259e0089d"
+        },
+        {
+            "app_id": 2437170,
+            "name": "SMITE 2",
+            "platform": "steam",
+            "playtime": 1100,
+            "icon_url": "c2ac34cde358fca6c0a560943a8ab5ea47a65493"
+        },
+        {
+            "app_id": 2444750,
+            "name": "Shape of Dreams",
+            "platform": "steam",
+            "playtime": 154,
+            "icon_url": "d3ce738e87bae5369f078abed5cac1b5a50c21ad"
+        },
+        {
+            "app_id": 2526380,
+            "name": "Sword of Convallaria",
+            "platform": "steam",
+            "playtime": 14,
+            "icon_url": "4aa1d53f00a6ad0d51e57f85383966686b84f3b1"
+        },
+        {
+            "app_id": 2551020,
+            "name": "One-armed robber",
+            "platform": "steam",
+            "playtime": 86,
+            "icon_url": "810402b02588c37cc459b1a39896ab9377ba616a"
+        },
+        {
+            "app_id": 2567870,
+            "name": "Chained Together",
+            "platform": "steam",
+            "playtime": 955,
+            "icon_url": "231b8f624ff26721431fe5749fa5ab5bccd75ff4"
+        },
+        {
+            "app_id": 2641470,
+            "name": "Spectre Divide",
+            "platform": "steam",
+            "playtime": 343,
+            "icon_url": "15966b181f62d666fde66ebaface3fd170d03fca"
+        },
+        {
+            "app_id": 2695940,
+            "name": "PANICORE",
+            "platform": "steam",
+            "playtime": 297,
+            "icon_url": "91923e0838aa798d3a17ccc09949fefae6b4756e"
+        },
+        {
+            "app_id": 2700950,
+            "name": "BAPBAP Playtest",
+            "platform": "steam",
+            "playtime": 144,
+            "icon_url": "3f7ab7d6fd516327cdb0b1c92c71578585b885a5"
+        },
+        {
+            "app_id": 2709570,
+            "name": "Supermarket Together",
+            "platform": "steam",
+            "playtime": 501,
+            "icon_url": "df024275a7ba53c79008b45c0d74b4a2e6a2069b"
+        },
+        {
+            "app_id": 2767030,
+            "name": "Marvel Rivals",
+            "platform": "steam",
+            "playtime": 6786,
+            "icon_url": "839b4712925b95702ca56e0c4d399adf54f4d617"
+        },
+        {
+            "app_id": 2781320,
+            "name": "SMITE 2 - Public Test",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "c2ac34cde358fca6c0a560943a8ab5ea47a65493"
+        },
+        {
+            "app_id": 2807960,
+            "name": "Battlefield\u2122 6",
+            "platform": "steam",
+            "playtime": 74,
+            "icon_url": "3059e94fb89816fe1929a238ac2b55e8be348408"
+        },
+        {
+            "app_id": 2881650,
+            "name": "Content Warning",
+            "platform": "steam",
+            "playtime": 65,
+            "icon_url": "513cf7f2e22c94f4372369e29bffccc4c239e9c0"
+        },
+        {
+            "app_id": 2889840,
+            "name": "Spectre Divide Playtest",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "447a40204e5dde6807faf705d162b5b98aa0eeed"
+        },
+        {
+            "app_id": 2936120,
+            "name": "Marvel Rivals Playtest",
+            "platform": "steam",
+            "playtime": 1402,
+            "icon_url": "839b4712925b95702ca56e0c4d399adf54f4d617"
+        },
+        {
+            "app_id": 2943650,
+            "name": "FragPunk",
+            "platform": "steam",
+            "playtime": 221,
+            "icon_url": "7e4276d769044a725905fe72c2d78977fde908e2"
+        },
+        {
+            "app_id": 2943730,
+            "name": "FragPunk Playtest",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "7e4276d769044a725905fe72c2d78977fde908e2"
+        },
+        {
+            "app_id": 3011460,
+            "name": "Concord\u2122 Beta",
+            "platform": "steam",
+            "playtime": 0,
+            "icon_url": "c8225a6a67b603914c35cb1e5a2aa80b4eb2e99b"
+        },
+        {
+            "app_id": 3065170,
+            "name": "Monster Hunter Wilds Beta test",
+            "platform": "steam",
+            "playtime": 94,
+            "icon_url": "cb8345c0f9742dad3764d058c9da49c8860d15f9"
+        },
+        {
+            "app_id": 3081410,
+            "name": "Battlefield\u2122 6 Open Beta",
+            "platform": "steam",
+            "playtime": 6,
+            "icon_url": "575dad25afc50972728d2b85cccb4f6093ebe175"
+        },
+        {
+            "app_id": 3139440,
+            "name": "GunZ: The Duel",
+            "platform": "steam",
+            "playtime": 9,
+            "icon_url": "de866c548064b5d9fc69dc360d92e2f57c596776"
+        },
+        {
+            "app_id": 3320480,
+            "name": "All Will Fall Playtest",
+            "platform": "steam",
+            "playtime": 1,
+            "icon_url": "ac711b892a69d57cc4b932523e73139fbfd80c1f"
+        },
+        {
+            "app_id": 3393110,
+            "name": "AION 2",
+            "platform": "steam",
+            "playtime": 171,
+            "icon_url": "14f90efcc700b0d6238e95ce07fd548990f26f1f"
+        },
+        {
+            "app_id": 3404800,
+            "name": "Chrono Odyssey Playtest",
+            "platform": "steam",
+            "playtime": 42,
+            "icon_url": "28b63d6b0bd5a4e30944cbea0420a4f1a69cf7b8"
+        },
+        {
+            "app_id": 3419430,
+            "name": "Bongo Cat",
+            "platform": "steam",
+            "playtime": 170,
+            "icon_url": "b25d4b846c745bdf809f5657af00298e0ae62465"
+        },
+        {
+            "app_id": 3564740,
+            "name": "Where Winds Meet",
+            "platform": "steam",
+            "playtime": 203,
+            "icon_url": "531ce29af277670c3aedc30d3b0bef92ee1b18c4"
+        },
+        {
+            "app_id": 3949040,
+            "name": "RV There Yet?",
+            "platform": "steam",
+            "playtime": 191,
+            "icon_url": "cd01f1daaaa3fb022e9913dc2d66a23c5091b5d5"
+        },
+        {
+            "app_id": 4704690,
+            "name": "MECCHA CHAMELEON",
+            "platform": "steam",
+            "playtime": 1550,
+            "icon_url": "fbef288370f6ae51cb0a5066d7fb13d26147c94a"
+        }
+    ]
+}
