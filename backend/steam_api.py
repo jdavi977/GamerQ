@@ -22,6 +22,7 @@ def retrieve_owned_games(steam_id: str):
         "include_played_free_games": True,
         "format": "json",
     }
+
     try:
         response = httpx.get(url, params=params, timeout=20)
 
@@ -34,7 +35,7 @@ def retrieve_owned_games(steam_id: str):
     except httpx.RequestError as error:
         print(f"SteamAPI Request Failed: {type(error).__name__}")
         raise SteamError(SteamErrorCode.REQUEST_FAILED, steam_id) from error
-
+    
     data = response.json()
     # Private profiles return 200 with an empty "response" object
     if not data.get("response", {}).get("games"):
