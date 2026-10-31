@@ -5,43 +5,21 @@ from backend.completion_classifer import (
 
 def test_game_complete():
     """
-    Tests classify_game_completion() for a game that is complete (earned_achievements == total_achievements).
-
-    Arguments: 
-        earned_achievements (int): The number of achievements earned.
-        total_achievements (int): The total number of achievements in the game.
-
-    Returns:
-        CompletionStatus: The completion status of the game.
-
+    Tests if classify_game_completion() returns COMPLETE when all achievements are earned.
     """
     assert classify_game_completion(10, 10) == CompletionStatus.COMPLETE
 
 
 def test_game_likely_complete():
     """
-    Tests classify_game_completion() for a game that is likely complete (earned_achievements < total_achievements).
-
-    Arguments:
-        earned_achievements (int): The number of achievements earned.
-        total_achievements (int): The total number of achievements in the game.
-
-    Returns:
-        CompletionStatus: The completion status of the game.
+    Tests if classify_game_completion() returns LIKELY_COMPLETE when most achievements are earned.
     """
     assert classify_game_completion(8, 10) == CompletionStatus.LIKELY_COMPLETE
 
 
 def test_game_incomplete():
     """
-    Tests classify_game_completion() for a game that is incomplete (earned_achievements < total_achievements).
-
-    Arguments:
-        earned_achievements (int): The number of achievements earned.
-        total_achievements (int): The total number of achievements in the game.
-
-    Returns:
-        CompletionStatus: The completion status of the game.
+    Tests if classify_game_completion() returns INCOMPLETE when less than 80% of achievements are earned.
     """
     assert classify_game_completion(2, 10) == CompletionStatus.INCOMPLETE
 
