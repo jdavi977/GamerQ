@@ -14,7 +14,7 @@ def test_game_likely_complete():
     """
     Tests if classify_game_completion() returns LIKELY_COMPLETE when most achievements are earned.
     """
-    assert classify_game_completion(8, 10) == CompletionStatus.LIKELY_COMPLETE
+    assert classify_game_completion(8, 10) == CompletionStatus.LIKELY_COMPELTE
 
 
 def test_game_incomplete():
