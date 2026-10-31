@@ -1,0 +1,1170 @@
+{
+    "550": {
+        "app_id": 550,
+        "total_achievements": 101,
+        "earned_achievements": 13,
+        "locked_achievements": 88,
+        "achievement_percentage": 12.87,
+        "completion_status": "Incomplete"
+    },
+    "620": {
+        "app_id": 620,
+        "total_achievements": 51,
+        "earned_achievements": 10,
+        "locked_achievements": 41,
+        "achievement_percentage": 19.61,
+        "completion_status": "Incomplete"
+    },
+    "730": {
+        "app_id": 730,
+        "total_achievements": 1,
+        "earned_achievements": 1,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "1250": {
+        "app_id": 1250,
+        "total_achievements": 285,
+        "earned_achievements": 0,
+        "locked_achievements": 285,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "4000": {
+        "app_id": 4000,
+        "total_achievements": 29,
+        "earned_achievements": 3,
+        "locked_achievements": 26,
+        "achievement_percentage": 10.34,
+        "completion_status": "Incomplete"
+    },
+    "8850": {
+        "app_id": 8850,
+        "total_achievements": 68,
+        "earned_achievements": 5,
+        "locked_achievements": 63,
+        "achievement_percentage": 7.35,
+        "completion_status": "Incomplete"
+    },
+    "8870": {
+        "app_id": 8870,
+        "total_achievements": 80,
+        "earned_achievements": 0,
+        "locked_achievements": 80,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "11280": {
+        "app_id": 11280,
+        "total_achievements": 10,
+        "earned_achievements": 0,
+        "locked_achievements": 10,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "20920": {
+        "app_id": 20920,
+        "total_achievements": 52,
+        "earned_achievements": 35,
+        "locked_achievements": 17,
+        "achievement_percentage": 67.31,
+        "completion_status": "Incomplete"
+    },
+    "22380": {
+        "app_id": 22380,
+        "total_achievements": 75,
+        "earned_achievements": 0,
+        "locked_achievements": 75,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "33930": {
+        "app_id": 33930,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "35420": {
+        "app_id": 35420,
+        "total_achievements": 30,
+        "earned_achievements": 0,
+        "locked_achievements": 30,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "41000": {
+        "app_id": 41000,
+        "total_achievements": 35,
+        "earned_achievements": 2,
+        "locked_achievements": 33,
+        "achievement_percentage": 5.71,
+        "completion_status": "Incomplete"
+    },
+    "41010": {
+        "app_id": 41010,
+        "total_achievements": 70,
+        "earned_achievements": 2,
+        "locked_achievements": 68,
+        "achievement_percentage": 2.86,
+        "completion_status": "Incomplete"
+    },
+    "41070": {
+        "app_id": 41070,
+        "total_achievements": 62,
+        "earned_achievements": 0,
+        "locked_achievements": 62,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "48000": {
+        "app_id": 48000,
+        "total_achievements": 13,
+        "earned_achievements": 1,
+        "locked_achievements": 12,
+        "achievement_percentage": 7.69,
+        "completion_status": "Incomplete"
+    },
+    "50130": {
+        "app_id": 50130,
+        "total_achievements": 67,
+        "earned_achievements": 0,
+        "locked_achievements": 67,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "50620": {
+        "app_id": 50620,
+        "total_achievements": 43,
+        "earned_achievements": 0,
+        "locked_achievements": 43,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "72850": {
+        "app_id": 72850,
+        "total_achievements": 75,
+        "earned_achievements": 47,
+        "locked_achievements": 28,
+        "achievement_percentage": 62.67,
+        "completion_status": "Incomplete"
+    },
+    "105600": {
+        "app_id": 105600,
+        "total_achievements": 137,
+        "earned_achievements": 88,
+        "locked_achievements": 49,
+        "achievement_percentage": 64.23,
+        "completion_status": "Incomplete"
+    },
+    "107410": {
+        "app_id": 107410,
+        "total_achievements": 123,
+        "earned_achievements": 1,
+        "locked_achievements": 122,
+        "achievement_percentage": 0.81,
+        "completion_status": "Incomplete"
+    },
+    "111600": {
+        "app_id": 111600,
+        "total_achievements": 30,
+        "earned_achievements": 0,
+        "locked_achievements": 30,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "113020": {
+        "app_id": 113020,
+        "total_achievements": 13,
+        "earned_achievements": 0,
+        "locked_achievements": 13,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "200260": {
+        "app_id": 200260,
+        "total_achievements": 64,
+        "earned_achievements": 0,
+        "locked_achievements": 64,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "203160": {
+        "app_id": 203160,
+        "total_achievements": 50,
+        "earned_achievements": 26,
+        "locked_achievements": 24,
+        "achievement_percentage": 52.0,
+        "completion_status": "Incomplete"
+    },
+    "204340": {
+        "app_id": 204340,
+        "total_achievements": 30,
+        "earned_achievements": 0,
+        "locked_achievements": 30,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "204360": {
+        "app_id": 204360,
+        "total_achievements": 12,
+        "earned_achievements": 1,
+        "locked_achievements": 11,
+        "achievement_percentage": 8.33,
+        "completion_status": "Incomplete"
+    },
+    "213670": {
+        "app_id": 213670,
+        "total_achievements": 50,
+        "earned_achievements": 34,
+        "locked_achievements": 16,
+        "achievement_percentage": 68.0,
+        "completion_status": "Incomplete"
+    },
+    "219640": {
+        "app_id": 219640,
+        "total_achievements": 49,
+        "earned_achievements": 0,
+        "locked_achievements": 49,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "220700": {
+        "app_id": 220700,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "224480": {
+        "app_id": 224480,
+        "total_achievements": 32,
+        "earned_achievements": 0,
+        "locked_achievements": 32,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "227780": {
+        "app_id": 227780,
+        "total_achievements": 42,
+        "earned_achievements": 0,
+        "locked_achievements": 42,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "231430": {
+        "app_id": 231430,
+        "total_achievements": 452,
+        "earned_achievements": 0,
+        "locked_achievements": 452,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "238320": {
+        "app_id": 238320,
+        "total_achievements": 14,
+        "earned_achievements": 0,
+        "locked_achievements": 14,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "238460": {
+        "app_id": 238460,
+        "total_achievements": 30,
+        "earned_achievements": 0,
+        "locked_achievements": 30,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "238960": {
+        "app_id": 238960,
+        "total_achievements": 127,
+        "earned_achievements": 8,
+        "locked_achievements": 119,
+        "achievement_percentage": 6.3,
+        "completion_status": "Incomplete"
+    },
+    "244850": {
+        "app_id": 244850,
+        "total_achievements": 30,
+        "earned_achievements": 0,
+        "locked_achievements": 30,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "247000": {
+        "app_id": 247000,
+        "total_achievements": 255,
+        "earned_achievements": 0,
+        "locked_achievements": 255,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "252490": {
+        "app_id": 252490,
+        "total_achievements": 116,
+        "earned_achievements": 0,
+        "locked_achievements": 116,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "252950": {
+        "app_id": 252950,
+        "total_achievements": 88,
+        "earned_achievements": 26,
+        "locked_achievements": 62,
+        "achievement_percentage": 29.55,
+        "completion_status": "Incomplete"
+    },
+    "257750": {
+        "app_id": 257750,
+        "total_achievements": 29,
+        "earned_achievements": 6,
+        "locked_achievements": 23,
+        "achievement_percentage": 20.69,
+        "completion_status": "Incomplete"
+    },
+    "275200": {
+        "app_id": 275200,
+        "total_achievements": 79,
+        "earned_achievements": 17,
+        "locked_achievements": 62,
+        "achievement_percentage": 21.52,
+        "completion_status": "Incomplete"
+    },
+    "282800": {
+        "app_id": 282800,
+        "total_achievements": 365,
+        "earned_achievements": 0,
+        "locked_achievements": 365,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "286160": {
+        "app_id": 286160,
+        "total_achievements": 26,
+        "earned_achievements": 7,
+        "locked_achievements": 19,
+        "achievement_percentage": 26.92,
+        "completion_status": "Incomplete"
+    },
+    "286690": {
+        "app_id": 286690,
+        "total_achievements": 49,
+        "earned_achievements": 0,
+        "locked_achievements": 49,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "289130": {
+        "app_id": 289130,
+        "total_achievements": 139,
+        "earned_achievements": 0,
+        "locked_achievements": 139,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "291550": {
+        "app_id": 291550,
+        "total_achievements": 65,
+        "earned_achievements": 1,
+        "locked_achievements": 64,
+        "achievement_percentage": 1.54,
+        "completion_status": "Incomplete"
+    },
+    "292030": {
+        "app_id": 292030,
+        "total_achievements": 78,
+        "earned_achievements": 31,
+        "locked_achievements": 47,
+        "achievement_percentage": 39.74,
+        "completion_status": "Incomplete"
+    },
+    "296470": {
+        "app_id": 296470,
+        "total_achievements": 8,
+        "earned_achievements": 0,
+        "locked_achievements": 8,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "304930": {
+        "app_id": 304930,
+        "total_achievements": 95,
+        "earned_achievements": 26,
+        "locked_achievements": 69,
+        "achievement_percentage": 27.37,
+        "completion_status": "Incomplete"
+    },
+    "310380": {
+        "app_id": 310380,
+        "total_achievements": 34,
+        "earned_achievements": 0,
+        "locked_achievements": 34,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "319630": {
+        "app_id": 319630,
+        "total_achievements": 60,
+        "earned_achievements": 60,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "323580": {
+        "app_id": 323580,
+        "total_achievements": 36,
+        "earned_achievements": 0,
+        "locked_achievements": 36,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "335300": {
+        "app_id": 335300,
+        "total_achievements": 38,
+        "earned_achievements": 38,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "346110": {
+        "app_id": 346110,
+        "total_achievements": 32,
+        "earned_achievements": 3,
+        "locked_achievements": 29,
+        "achievement_percentage": 9.38,
+        "completion_status": "Incomplete"
+    },
+    "359050": {
+        "app_id": 359050,
+        "total_achievements": 21,
+        "earned_achievements": 1,
+        "locked_achievements": 20,
+        "achievement_percentage": 4.76,
+        "completion_status": "Incomplete"
+    },
+    "359550": {
+        "app_id": 359550,
+        "total_achievements": 48,
+        "earned_achievements": 37,
+        "locked_achievements": 11,
+        "achievement_percentage": 77.08,
+        "completion_status": "Incomplete"
+    },
+    "360430": {
+        "app_id": 360430,
+        "total_achievements": 85,
+        "earned_achievements": 0,
+        "locked_achievements": 85,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "367520": {
+        "app_id": 367520,
+        "total_achievements": 63,
+        "earned_achievements": 36,
+        "locked_achievements": 27,
+        "achievement_percentage": 57.14,
+        "completion_status": "Incomplete"
+    },
+    "371970": {
+        "app_id": 371970,
+        "total_achievements": 301,
+        "earned_achievements": 0,
+        "locked_achievements": 301,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "374320": {
+        "app_id": 374320,
+        "total_achievements": 43,
+        "earned_achievements": 37,
+        "locked_achievements": 6,
+        "achievement_percentage": 86.05,
+        "completion_status": "Likely Complete"
+    },
+    "377160": {
+        "app_id": 377160,
+        "total_achievements": 84,
+        "earned_achievements": 0,
+        "locked_achievements": 84,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "380600": {
+        "app_id": 380600,
+        "total_achievements": 17,
+        "earned_achievements": 0,
+        "locked_achievements": 17,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "388410": {
+        "app_id": 388410,
+        "total_achievements": 50,
+        "earned_achievements": 0,
+        "locked_achievements": 50,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "391220": {
+        "app_id": 391220,
+        "total_achievements": 143,
+        "earned_achievements": 44,
+        "locked_achievements": 99,
+        "achievement_percentage": 30.77,
+        "completion_status": "Incomplete"
+    },
+    "391540": {
+        "app_id": 391540,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "407530": {
+        "app_id": 407530,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "409720": {
+        "app_id": 409720,
+        "total_achievements": 53,
+        "earned_achievements": 0,
+        "locked_achievements": 53,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "413150": {
+        "app_id": 413150,
+        "total_achievements": 49,
+        "earned_achievements": 3,
+        "locked_achievements": 46,
+        "achievement_percentage": 6.12,
+        "completion_status": "Incomplete"
+    },
+    "424840": {
+        "app_id": 424840,
+        "total_achievements": 22,
+        "earned_achievements": 1,
+        "locked_achievements": 21,
+        "achievement_percentage": 4.55,
+        "completion_status": "Incomplete"
+    },
+    "431960": {
+        "app_id": 431960,
+        "total_achievements": 17,
+        "earned_achievements": 4,
+        "locked_achievements": 13,
+        "achievement_percentage": 23.53,
+        "completion_status": "Incomplete"
+    },
+    "439190": {
+        "app_id": 439190,
+        "total_achievements": 37,
+        "earned_achievements": 0,
+        "locked_achievements": 37,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "444090": {
+        "app_id": 444090,
+        "total_achievements": 58,
+        "earned_achievements": 52,
+        "locked_achievements": 6,
+        "achievement_percentage": 89.66,
+        "completion_status": "Likely Complete"
+    },
+    "462780": {
+        "app_id": 462780,
+        "total_achievements": 43,
+        "earned_achievements": 0,
+        "locked_achievements": 43,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "471550": {
+        "app_id": 471550,
+        "total_achievements": 54,
+        "earned_achievements": 40,
+        "locked_achievements": 14,
+        "achievement_percentage": 74.07,
+        "completion_status": "Incomplete"
+    },
+    "477160": {
+        "app_id": 477160,
+        "total_achievements": 155,
+        "earned_achievements": 18,
+        "locked_achievements": 137,
+        "achievement_percentage": 11.61,
+        "completion_status": "Incomplete"
+    },
+    "485510": {
+        "app_id": 485510,
+        "total_achievements": 79,
+        "earned_achievements": 29,
+        "locked_achievements": 50,
+        "achievement_percentage": 36.71,
+        "completion_status": "Incomplete"
+    },
+    "488790": {
+        "app_id": 488790,
+        "total_achievements": 35,
+        "earned_achievements": 31,
+        "locked_achievements": 4,
+        "achievement_percentage": 88.57,
+        "completion_status": "Likely Complete"
+    },
+    "489830": {
+        "app_id": 489830,
+        "total_achievements": 75,
+        "earned_achievements": 0,
+        "locked_achievements": 75,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "532210": {
+        "app_id": 532210,
+        "total_achievements": 46,
+        "earned_achievements": 16,
+        "locked_achievements": 30,
+        "achievement_percentage": 34.78,
+        "completion_status": "Incomplete"
+    },
+    "554620": {
+        "app_id": 554620,
+        "total_achievements": 34,
+        "earned_achievements": 34,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "564310": {
+        "app_id": 564310,
+        "total_achievements": 76,
+        "earned_achievements": 7,
+        "locked_achievements": 69,
+        "achievement_percentage": 9.21,
+        "completion_status": "Incomplete"
+    },
+    "570940": {
+        "app_id": 570940,
+        "total_achievements": 41,
+        "earned_achievements": 41,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "582010": {
+        "app_id": 582010,
+        "total_achievements": 100,
+        "earned_achievements": 47,
+        "locked_achievements": 53,
+        "achievement_percentage": 47.0,
+        "completion_status": "Incomplete"
+    },
+    "582660": {
+        "app_id": 582660,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "599140": {
+        "app_id": 599140,
+        "total_achievements": 125,
+        "earned_achievements": 0,
+        "locked_achievements": 125,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "606280": {
+        "app_id": 606280,
+        "total_achievements": 64,
+        "earned_achievements": 0,
+        "locked_achievements": 64,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "611500": {
+        "app_id": 611500,
+        "total_achievements": 52,
+        "earned_achievements": 0,
+        "locked_achievements": 52,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "617290": {
+        "app_id": 617290,
+        "total_achievements": 50,
+        "earned_achievements": 2,
+        "locked_achievements": 48,
+        "achievement_percentage": 4.0,
+        "completion_status": "Incomplete"
+    },
+    "648800": {
+        "app_id": 648800,
+        "total_achievements": 104,
+        "earned_achievements": 28,
+        "locked_achievements": 76,
+        "achievement_percentage": 26.92,
+        "completion_status": "Incomplete"
+    },
+    "654880": {
+        "app_id": 654880,
+        "total_achievements": 19,
+        "earned_achievements": 0,
+        "locked_achievements": 19,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "678960": {
+        "app_id": 678960,
+        "total_achievements": 43,
+        "earned_achievements": 0,
+        "locked_achievements": 43,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "700580": {
+        "app_id": 700580,
+        "total_achievements": 6,
+        "earned_achievements": 0,
+        "locked_achievements": 6,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "710920": {
+        "app_id": 710920,
+        "total_achievements": 30,
+        "earned_achievements": 0,
+        "locked_achievements": 30,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "714010": {
+        "app_id": 714010,
+        "total_achievements": 114,
+        "earned_achievements": 8,
+        "locked_achievements": 106,
+        "achievement_percentage": 7.02,
+        "completion_status": "Incomplete"
+    },
+    "739630": {
+        "app_id": 739630,
+        "total_achievements": 54,
+        "earned_achievements": 0,
+        "locked_achievements": 54,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "750920": {
+        "app_id": 750920,
+        "total_achievements": 99,
+        "earned_achievements": 65,
+        "locked_achievements": 34,
+        "achievement_percentage": 65.66,
+        "completion_status": "Incomplete"
+    },
+    "774361": {
+        "app_id": 774361,
+        "total_achievements": 45,
+        "earned_achievements": 0,
+        "locked_achievements": 45,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "774861": {
+        "app_id": 774861,
+        "total_achievements": 78,
+        "earned_achievements": 16,
+        "locked_achievements": 62,
+        "achievement_percentage": 20.51,
+        "completion_status": "Incomplete"
+    },
+    "814380": {
+        "app_id": 814380,
+        "total_achievements": 34,
+        "earned_achievements": 29,
+        "locked_achievements": 5,
+        "achievement_percentage": 85.29,
+        "completion_status": "Likely Complete"
+    },
+    "844870": {
+        "app_id": 844870,
+        "total_achievements": 85,
+        "earned_achievements": 23,
+        "locked_achievements": 62,
+        "achievement_percentage": 27.06,
+        "completion_status": "Incomplete"
+    },
+    "858710": {
+        "app_id": 858710,
+        "total_achievements": 53,
+        "earned_achievements": 0,
+        "locked_achievements": 53,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "870780": {
+        "app_id": 870780,
+        "total_achievements": 67,
+        "earned_achievements": 49,
+        "locked_achievements": 18,
+        "achievement_percentage": 73.13,
+        "completion_status": "Incomplete"
+    },
+    "892970": {
+        "app_id": 892970,
+        "total_achievements": 53,
+        "earned_achievements": 0,
+        "locked_achievements": 53,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "936790": {
+        "app_id": 936790,
+        "total_achievements": 40,
+        "earned_achievements": 31,
+        "locked_achievements": 9,
+        "achievement_percentage": 77.5,
+        "completion_status": "Incomplete"
+    },
+    "945360": {
+        "app_id": 945360,
+        "total_achievements": 33,
+        "earned_achievements": 0,
+        "locked_achievements": 33,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "978520": {
+        "app_id": 978520,
+        "total_achievements": 24,
+        "earned_achievements": 0,
+        "locked_achievements": 24,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1030300": {
+        "app_id": 1030300,
+        "total_achievements": 52,
+        "earned_achievements": 22,
+        "locked_achievements": 30,
+        "achievement_percentage": 42.31,
+        "completion_status": "Incomplete"
+    },
+    "1030830": {
+        "app_id": 1030830,
+        "total_achievements": 67,
+        "earned_achievements": 0,
+        "locked_achievements": 67,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1030840": {
+        "app_id": 1030840,
+        "total_achievements": 43,
+        "earned_achievements": 0,
+        "locked_achievements": 43,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1048540": {
+        "app_id": 1048540,
+        "total_achievements": 9,
+        "earned_achievements": 0,
+        "locked_achievements": 9,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1056640": {
+        "app_id": 1056640,
+        "total_achievements": 45,
+        "earned_achievements": 3,
+        "locked_achievements": 42,
+        "achievement_percentage": 6.67,
+        "completion_status": "Incomplete"
+    },
+    "1091500": {
+        "app_id": 1091500,
+        "total_achievements": 57,
+        "earned_achievements": 6,
+        "locked_achievements": 51,
+        "achievement_percentage": 10.53,
+        "completion_status": "Incomplete"
+    },
+    "1110910": {
+        "app_id": 1110910,
+        "total_achievements": 37,
+        "earned_achievements": 0,
+        "locked_achievements": 37,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1172470": {
+        "app_id": 1172470,
+        "total_achievements": 12,
+        "earned_achievements": 12,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "1180660": {
+        "app_id": 1180660,
+        "total_achievements": 30,
+        "earned_achievements": 0,
+        "locked_achievements": 30,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1245620": {
+        "app_id": 1245620,
+        "total_achievements": 42,
+        "earned_achievements": 42,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "1282100": {
+        "app_id": 1282100,
+        "total_achievements": 65,
+        "earned_achievements": 34,
+        "locked_achievements": 31,
+        "achievement_percentage": 52.31,
+        "completion_status": "Incomplete"
+    },
+    "1290000": {
+        "app_id": 1290000,
+        "total_achievements": 100,
+        "earned_achievements": 0,
+        "locked_achievements": 100,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1325200": {
+        "app_id": 1325200,
+        "total_achievements": 88,
+        "earned_achievements": 55,
+        "locked_achievements": 33,
+        "achievement_percentage": 62.5,
+        "completion_status": "Incomplete"
+    },
+    "1359090": {
+        "app_id": 1359090,
+        "total_achievements": 25,
+        "earned_achievements": 0,
+        "locked_achievements": 25,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "1449850": {
+        "app_id": 1449850,
+        "total_achievements": 11,
+        "earned_achievements": 1,
+        "locked_achievements": 10,
+        "achievement_percentage": 9.09,
+        "completion_status": "Incomplete"
+    },
+    "1501750": {
+        "app_id": 1501750,
+        "total_achievements": 77,
+        "earned_achievements": 4,
+        "locked_achievements": 73,
+        "achievement_percentage": 5.19,
+        "completion_status": "Incomplete"
+    },
+    "1593500": {
+        "app_id": 1593500,
+        "total_achievements": 37,
+        "earned_achievements": 27,
+        "locked_achievements": 10,
+        "achievement_percentage": 72.97,
+        "completion_status": "Incomplete"
+    },
+    "1599340": {
+        "app_id": 1599340,
+        "total_achievements": 156,
+        "earned_achievements": 54,
+        "locked_achievements": 102,
+        "achievement_percentage": 34.62,
+        "completion_status": "Incomplete"
+    },
+    "1607680": {
+        "app_id": 1607680,
+        "total_achievements": 26,
+        "earned_achievements": 2,
+        "locked_achievements": 24,
+        "achievement_percentage": 7.69,
+        "completion_status": "Incomplete"
+    },
+    "1623730": {
+        "app_id": 1623730,
+        "total_achievements": 75,
+        "earned_achievements": 1,
+        "locked_achievements": 74,
+        "achievement_percentage": 1.33,
+        "completion_status": "Incomplete"
+    },
+    "1625450": {
+        "app_id": 1625450,
+        "total_achievements": 49,
+        "earned_achievements": 1,
+        "locked_achievements": 48,
+        "achievement_percentage": 2.04,
+        "completion_status": "Incomplete"
+    },
+    "1627720": {
+        "app_id": 1627720,
+        "total_achievements": 53,
+        "earned_achievements": 39,
+        "locked_achievements": 14,
+        "achievement_percentage": 73.58,
+        "completion_status": "Incomplete"
+    },
+    "1809540": {
+        "app_id": 1809540,
+        "total_achievements": 35,
+        "earned_achievements": 3,
+        "locked_achievements": 32,
+        "achievement_percentage": 8.57,
+        "completion_status": "Incomplete"
+    },
+    "1816670": {
+        "app_id": 1816670,
+        "total_achievements": 12,
+        "earned_achievements": 4,
+        "locked_achievements": 8,
+        "achievement_percentage": 33.33,
+        "completion_status": "Incomplete"
+    },
+    "2071500": {
+        "app_id": 2071500,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "2073850": {
+        "app_id": 2073850,
+        "total_achievements": 50,
+        "earned_achievements": 4,
+        "locked_achievements": 46,
+        "achievement_percentage": 8.0,
+        "completion_status": "Incomplete"
+    },
+    "2114740": {
+        "app_id": 2114740,
+        "total_achievements": 60,
+        "earned_achievements": 0,
+        "locked_achievements": 60,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "2149010": {
+        "app_id": 2149010,
+        "total_achievements": 22,
+        "earned_achievements": 0,
+        "locked_achievements": 22,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "2357570": {
+        "app_id": 2357570,
+        "total_achievements": 164,
+        "earned_achievements": 59,
+        "locked_achievements": 105,
+        "achievement_percentage": 35.98,
+        "completion_status": "Incomplete"
+    },
+    "2407270": {
+        "app_id": 2407270,
+        "total_achievements": 39,
+        "earned_achievements": 33,
+        "locked_achievements": 6,
+        "achievement_percentage": 84.62,
+        "completion_status": "Likely Complete"
+    },
+    "2448970": {
+        "app_id": 2448970,
+        "total_achievements": 70,
+        "earned_achievements": 1,
+        "locked_achievements": 69,
+        "achievement_percentage": 1.43,
+        "completion_status": "Incomplete"
+    },
+    "2641470": {
+        "app_id": 2641470,
+        "total_achievements": 17,
+        "earned_achievements": 0,
+        "locked_achievements": 17,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "2680010": {
+        "app_id": 2680010,
+        "total_achievements": 57,
+        "earned_achievements": 57,
+        "locked_achievements": 0,
+        "achievement_percentage": 100.0,
+        "completion_status": "Complete"
+    },
+    "2709570": {
+        "app_id": 2709570,
+        "total_achievements": 55,
+        "earned_achievements": 0,
+        "locked_achievements": 55,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "2767030": {
+        "app_id": 2767030,
+        "total_achievements": 49,
+        "earned_achievements": 22,
+        "locked_achievements": 27,
+        "achievement_percentage": 44.9,
+        "completion_status": "Incomplete"
+    },
+    "2881650": {
+        "app_id": 2881650,
+        "total_achievements": 48,
+        "earned_achievements": 0,
+        "locked_achievements": 48,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "3564740": {
+        "app_id": 3564740,
+        "total_achievements": 67,
+        "earned_achievements": 0,
+        "locked_achievements": 67,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "4126040": {
+        "app_id": 4126040,
+        "total_achievements": 64,
+        "earned_achievements": 0,
+        "locked_achievements": 64,
+        "achievement_percentage": 0.0,
+        "completion_status": "Incomplete"
+    },
+    "4128260": {
+        "app_id": 4128260,
+        "total_achievements": 32,
+        "earned_achievements": 7,
+        "locked_achievements": 25,
+        "achievement_percentage": 21.88,
+        "completion_status": "Incomplete"
+    }
+}

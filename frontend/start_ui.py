@@ -17,7 +17,7 @@ def import_games(steam_id_entry, status_label):
     url = f"http://127.0.0.1:8000/steam/library/{steam_id}"
 
     try:
-        response = httpx.get(url, timeout = 30)
+        response = httpx.get(url, timeout = 120)
         if response.status_code == 200:
             games = response.json()
 

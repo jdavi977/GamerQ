@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-10-24T22:05:44.127280+00:00",
+    "fetched_at": "2026-10-31T18:53:36.434677+00:00",
     "achievements": [
         {
             "api_name": "ACH_HONK_A_CLOWNS_NOSE",
@@ -10,8 +10,8 @@
         },
         {
             "api_name": "ACH_INCENDIARY_CLOWN_POSSE",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455339157,
             "name": "FRIED PIPER",
             "description": "Using a Molotov, burn a Clown leading at least 10 Common Infected. "
         },
@@ -25,7 +25,7 @@
         {
             "api_name": "ACH_KILL_SPITTER_FAST",
             "achieved": 1,
-            "unlock_time": 1656918959,
+            "unlock_time": 1455229484,
             "name": "ACID REFLEX",
             "description": "Kill a Spitter before she is able to spit."
         },
@@ -38,22 +38,22 @@
         },
         {
             "api_name": "ACH_KILL_EVERY_UNCOMMON_INFECTED",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455411084,
             "name": "CRASS MENAGERIE",
             "description": "Kill one of each Uncommon Infected."
         },
         {
             "api_name": "ACH_SAVE_PLAYER_FROM_JOCKEY_FAST",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455339513,
             "name": "A RIDE DENIED",
             "description": "Kill a Jockey within 2 seconds of it jumping on a Survivor."
         },
         {
             "api_name": "ACH_CUT_OFF_HEADS_MELEE",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455338785,
             "name": "HEAD HONCHO",
             "description": "Decapitate 200 Infected with a melee weapon."
         },
@@ -150,8 +150,8 @@
         },
         {
             "api_name": "ACH_KILL_WITH_EVERY_MELEE",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455487266,
             "name": "CLUB DEAD",
             "description": "Use every melee weapon to kill Common Infected."
         },
@@ -171,8 +171,8 @@
         },
         {
             "api_name": "ACH_SURVIVE_MALL",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455231338,
             "name": "PRICE CHOPPER",
             "description": "Survive the Dead Center campaign."
         },
@@ -185,15 +185,15 @@
         },
         {
             "api_name": "ACH_SURVIVE_SWAMP",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1557016325,
             "name": "RAGIN' CAJUN",
             "description": "Survive the Swamp Fever campaign."
         },
         {
             "api_name": "ACH_SURVIVE_TOWN",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455413599,
             "name": "WEATHERMAN",
             "description": "Survive the Hard Rain campaign."
         },
@@ -213,8 +213,8 @@
         },
         {
             "api_name": "ACH_GNOME_RESCUE",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455339906,
             "name": "GUARDIN' GNOME",
             "description": "Rescue Gnome Chompski from the Carnival."
         },
@@ -234,15 +234,15 @@
         },
         {
             "api_name": "ACH_VS_JOCKEY_LONG_RIDE",
-            "achieved": 1,
-            "unlock_time": 1511673120,
+            "achieved": 0,
+            "unlock_time": 0,
             "name": "QUALIFIED RIDE",
             "description": "As the Jockey, ride a Survivor for more than 12 seconds."
         },
         {
             "api_name": "ACH_VS_JOCKEY_TWO_PLAYERS",
-            "achieved": 1,
-            "unlock_time": 1522649425,
+            "achieved": 0,
+            "unlock_time": 0,
             "name": "BACK IN THE SADDLE",
             "description": "As the Jockey, ride the Survivors twice in a single life."
         },
@@ -354,7 +354,7 @@
         {
             "api_name": "ACH_SURVIVE_THE_PASSING",
             "achieved": 1,
-            "unlock_time": 1717387516,
+            "unlock_time": 1455333986,
             "name": "TORCH BEARER",
             "description": "Survive The Passing Campaign."
         },
@@ -388,8 +388,8 @@
         },
         {
             "api_name": "ACH_HEADS_WITH_GOLF_CLUB",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1463361461,
             "name": "FORE!",
             "description": "Knock off the heads of 18 infected with the golf club."
         },
@@ -486,8 +486,8 @@
         },
         {
             "api_name": "ACH_HELP_FREE_CHRISTMAS_PLAYER_SURVIVE",
-            "achieved": 0,
-            "unlock_time": 0,
+            "achieved": 1,
+            "unlock_time": 1455231340,
             "name": "GHOST OF CHRISTMAS PRESENT",
             "description": "Spread cheer by helping a free holiday player survive a campaign."
         },
@@ -703,8 +703,8 @@
         },
         {
             "api_name": "GLOBAL_GNOME_ALONE",
-            "achieved": 1,
-            "unlock_time": 1656918581,
+            "achieved": 0,
+            "unlock_time": 0,
             "name": "GNOME ALONE",
             "description": "If you are reading this achievement, Gabe Newell has successfully launched Gnome Chompski into space."
         }
