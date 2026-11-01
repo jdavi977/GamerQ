@@ -1,10 +1,11 @@
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from backend.json_storage import achievements_file, create_timestamp
+from backend.json_storage import ACHIEVEMENTS_FILE, create_timestamp
 
 
 # ----- create_timestamp -----
+
 
 def test_timestamp_has_fetched_at():
     result = create_timestamp()
@@ -41,23 +42,20 @@ def test_timestamp_is_the_current_time():
     assert before <= time <= after
 
 
-# ----- achievements_file -----
+# ----- ACHIEVEMENTS_FILE -----
+
 
 def test_file_path():
-    path = achievements_file(550)
-
-    assert path == Path("data") / "achievements" / "550.json"
+    assert ACHIEVEMENTS_FILE == Path("data") / "achievements.json"
 
 
-def test_file_name_uses_game_id():
-    assert achievements_file(730).name == "730.json"
+def test_file_name():
+    assert ACHIEVEMENTS_FILE.name == "achievements.json"
 
 
-def test_file_is_in_achievements_folder():
-    path = achievements_file(550)
-
-    assert path.parent == Path("data") / "achievements"
+def test_file_is_in_data_folder():
+    assert ACHIEVEMENTS_FILE.parent == Path("data")
 
 
 def test_file_is_a_path():
-    assert isinstance(achievements_file(550), Path)
+    assert isinstance(ACHIEVEMENTS_FILE, Path)
