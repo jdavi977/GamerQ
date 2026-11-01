@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 
 DATA_DIR = Path("data")
 LIBRARY_FILE = DATA_DIR / "library.json"
-ACHIEVEMENTS_DIR = DATA_DIR / "achievements"
+ACHIEVEMENTS_FILE = DATA_DIR / "achievements.json"
 
 
 # def file_name():
@@ -27,8 +27,8 @@ ACHIEVEMENTS_DIR = DATA_DIR / "achievements"
 def create_timestamp():
     return {"fetched_at": datetime.now(timezone.utc).isoformat()}
 
-def achievements_file(game_id: int) -> Path:
-    return ACHIEVEMENTS_DIR / f"{game_id}.json"
+# def achievements_file(game_id: int) -> Path:
+#     return ACHIEVEMENTS_DIR / f"{game_id}.json"
 
 def save_games(games: list[Game]):
     LIBRARY_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -46,17 +46,38 @@ def save_games(games: list[Game]):
     print(f"Games Saved to {LIBRARY_FILE}")
 
 def save_game_achievements(game_id: int, achievements: list[Achievement]):
-    file_path = achievements_file(game_id)
-    file_path.parent.mkdir(parents=True, exist_ok=True)
+    # file_path = achievements_file(game_id)
+    # file_path.parent.mkdir(parents=True, exist_ok=True)
+
+    ACHIEVEMENTS_FILE.parent.mkdir(parents = True, exist_ok = True)
     achievement_data = []
 
     for achievement in achievements:
         achievement_data.append(achievement.model_dump())
 
-    data = create_timestamp()
-    data["achievements"] = achievement_data
+    if ACHIEVEMENTS_FILE.exists():
+        with open(ACHIEVEMENTS_FILE, 'r', encoding = 'utf-8') as file:
+            try:
+                data = json.load(file)
+            except json.JSONDecodeError:
+                data = {}
+    else:
+        data = {}
 
-    with open(file_path, "w", encoding="utf-8") as file:
+    data[str(game_id)] = {
+        'fetched_at': datetime.now(timezone.utc).isoformat(),
+        'achievements': achievement_data
+    }
+
+    # data = create_timestamp()
+    #data["achievements"] = achievement_data
+
+    print("Achievement path:", repr(str(ACHIEVEMENTS_FILE.resolve())))
+    print("Exists:", ACHIEVEMENTS_FILE.exists())
+    print("Is file:", ACHIEVEMENTS_FILE.is_file())
+    print("Is directory:", ACHIEVEMENTS_FILE.is_dir())
+
+    with open(ACHIEVEMENTS_FILE, "w", encoding="utf-8") as file:
         json.dump(data, file, indent=4)
 
-    print(f"Game Achievements Saved To {file_path}")
+    print(f"Game Achievements Saved To {ACHIEVEMENTS_FILE}")

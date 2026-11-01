@@ -1,6 +1,7 @@
 from backend.steam_api import retrieve_owned_games, retrieve_game_achievements
 from backend.game_data import Game, Achievement
 from backend.json_storage import save_games, save_game_achievements
+from backend.completion_classifer import process_game_completion, save_completion_result
 
 
 def import_lib(steam_id: str):
@@ -43,4 +44,8 @@ def import_game_achievements(steam_id: str, game_id: int):
         achivements.append(achievement)
 
     save_game_achievements(game_id, achivements)
+
+    results = process_game_completion(game_id, achivements)
+
+    save_completion_result(results)
     return achivements
