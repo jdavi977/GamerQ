@@ -24,6 +24,16 @@ class GameDetails(ctk.CTkFrame):
 
     def create_widgets(self):
 
+        # create container for game details
+        self.details_container = ctk.CTkFrame(self, fg_color=theme.SURFACE,
+                                              corner_radius=10)
+
+        # position contianer on the page
+        self.details_container.pack(fill="both",
+                                    expand=True,
+                                    padx=20,
+                                    pady=20)
+
         # check if a game is provided
         if self.game:
 
