@@ -74,7 +74,7 @@ class GameDetails(ctk.CTkFrame):
         
         if self.game:
 
-            # create labels for the game title and deescription
+            # TITLE LABEL
             self.title_label = ctk.CTkLabel(
                 self.game_details_frame,
                 text=self.game.name,
@@ -85,6 +85,7 @@ class GameDetails(ctk.CTkFrame):
             )
             self.title_label.pack(anchor="w", pady=(10, 5))
 
+            # GAME DESCRIPTION
             self.description_label = ctk.CTkLabel(self.game_details_frame,
                                                   text="Placeholder text for game description.", # change this to self.game.description or whatever will hold the description
                                                   font=(theme.FONT_FAMILY, 14),
@@ -92,27 +93,81 @@ class GameDetails(ctk.CTkFrame):
                                                   )
             self.description_label.pack(anchor="w", pady=(20, 20))
 
+            #_____________________________________________________________GAME STATISTICS_______________________________________________________________________________________
+            self.game_stats_frame = ctk.CTkFrame(self.game_details_frame,
+                                                 fg_color=theme.SURFACE)
+
+            # put statistics beneath description
+            self.game_stats_frame.pack(fill="x", pady=(20, 0))
+
+            #__________________________________________________________ GAME STATISTICS: PLAYTIME ______________________________________________________________________________
+
             # convert playtime to hours
             hours = self.game.playtime / 60
 
-            # create playtime label
-            self.playtime_label = ctk.CTkLabel(self.game_details_frame,
+            # PLAYTIME LABEL
+            self.playtime_label = ctk.CTkLabel(self.game_stats_frame,
                                                text="PLAYTIME",
                                                font=(theme.FONT_FAMILY, 14, "bold"),
                                                text_color=theme.MUTED)
 
             #position playtime label above the playtime hours
-            self.playtime_label.pack(anchor="w", pady=(10, 5))
+            self.playtime_label.grid(row=0, column=0, sticky="w", pady=(0, 5))
 
-            # display game's playtime
-            self.playtime_hours = ctk.CTkLabel(self.game_details_frame,
+            # PLAYTIME HOURS
+            self.playtime_hours = ctk.CTkLabel(self.game_stats_frame,
                                                text=f"{hours:.1f}",
                                                font=(theme.FONT_FAMILY, 20, "bold"),
                                                text_color=theme.TEXT
                                                )
 
             # position playtime beneath game description
-            self.playtime_hours.pack(anchor="w", pady=(0, 5))
+            self.playtime_hours.grid(row=1, column=0, pady=(0, 5))
+
+            #_________________________________________________________ GAME STATISTICS: ACHIEVEMENT PROGRESS ___________________________________________________________________
+            
+            # ACHIEVEMENT PROGRESS LABEL
+            self.progress_label = ctk.CTkLabel(
+                self.game_stats_frame,
+                text="ACHIEVEMENT PROGRESS",
+                font=(theme.FONT_FAMILY, 14, "bold"),
+                text_color=theme.MUTED
+            )
+            self.progress_label.grid(row=0, column=1, padx=30, sticky="w")
+
+            # Calculate achievement completion percentage
+            if self.achievements:
+                unlocked = sum(a.achieved for a in self.achievements)
+                progress = (unlocked / len(self.achievements)) * 100
+                progress_text = f"{progress:.0f}%"
+            else:
+                progress_text = "N/A"
+
+            self.progress_percent = ctk.CTkLabel(
+                self.game_stats_frame,
+                text=progress_text,
+                font=(theme.FONT_FAMILY, 18, "bold"),
+                text_color=theme.TEXT
+            )
+            self.progress_percent.grid(row=1, column=1, padx=30)
+
+            #__________________________________________________________ GAME STATISTICS: LAST PLAYED _______________________________________________________________________
+            self.last_played_label = ctk.CTkLabel(
+                self.game_stats_frame,
+                text="LAST PLAYED",
+                font=(theme.FONT_FAMILY, 14, "bold"),
+                text_color=theme.MUTED
+            )
+            self.last_played_label.grid(row=0, column=2, sticky="w")
+
+            self.last_played_value = ctk.CTkLabel(
+                self.game_stats_frame,
+                text="N/A",
+                font=(theme.FONT_FAMILY, 18, "bold"),
+                text_color=theme.TEXT
+            )
+            self.last_played_value.grid(row=1, column=2)
+
 
         # if no game is provided, display a message indicating that no game is selected
         else:
