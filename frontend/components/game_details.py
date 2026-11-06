@@ -7,7 +7,7 @@ class GameDetails(ctk.CTkFrame):
        
         # initialize the frame with a specific background color and corner radius
         super().__init__(parent,
-                         fg_color=theme.SURFACE,
+                         fg_color=theme.BACKGROUND,
                          corner_radius=10)
         
         # store the game and achievements data
@@ -26,7 +26,7 @@ class GameDetails(ctk.CTkFrame):
 
         #_________________________________________________________ DETAILS CONTAINER ________________________________________________________________________________
         self.details_container = ctk.CTkFrame(self,
-                                              fg_color=theme.SURFACE,
+                                              fg_color="transparent",
                                               corner_radius=10)
 
         # position container on the page
@@ -37,7 +37,7 @@ class GameDetails(ctk.CTkFrame):
 
         #________________________________________________________ GAME INFO/COVER FRAME ____________________________________________________________________________
         self.game_info_frame = ctk.CTkFrame(self.details_container,
-                                            fg_color=theme.SURFACE,
+                                            fg_color="transparent",
                                             corner_radius=10)
 
         # put this container at the top of the details container so that achievements can be displayed below it
@@ -47,7 +47,7 @@ class GameDetails(ctk.CTkFrame):
         self.game_cover_frame = ctk.CTkFrame(self.game_info_frame,
                                              width=250,
                                              height=350,
-                                             fg_color=theme.SIDEBAR,
+                                             fg_color=theme.PANEL,
                                              corner_radius=10)
 
         # put game cover in the first column of the game info frame
@@ -60,7 +60,7 @@ class GameDetails(ctk.CTkFrame):
         
         # create a frame for the game details
         self.game_details_frame = ctk.CTkFrame(self.game_info_frame, 
-                                               fg_color=theme.SURFACE,
+                                               fg_color="transparent",
                                                corner_radius=10)
 
         
@@ -69,6 +69,114 @@ class GameDetails(ctk.CTkFrame):
                                      column=1,
                                      padx=(20, 20),
                                      pady=(20, 20))
+
+
+        #_________________________________________________________ ACHIEVEMENTS FRAME ____________________________________________________________________________
+        self.achievements_frame = ctk.CTkFrame(
+            self.details_container,
+            fg_color="#06080e",
+            border_color=theme.PANEL_BORDER,
+            border_width=1,
+            corner_radius=10
+        )
+
+        # put achievements frame below the game info frame
+        self.achievements_frame.pack(
+            fill="both",
+            expand=True,
+            padx=20,
+            pady=(0, 20)
+        )
+
+        # ACHIEVEMENTS LABEL
+        self.achievements_label = ctk.CTkLabel(
+            self.achievements_frame,
+            text="Achievements",
+            font=(theme.FONT_FAMILY, 20, "bold"),
+            text_color=theme.TEXT_DIM
+        )
+
+        # put label at the top left of the achievements frame
+        self.achievements_label.pack(
+            anchor="w",
+            padx=20,
+            pady=15
+        )
+
+        # Create a scrollable container for achievement cards
+        self.achievements_list = ctk.CTkScrollableFrame(
+            self.achievements_frame,
+            fg_color="transparent"
+        )
+
+        self.achievements_list.pack(
+            fill="both",
+            expand=True,
+            padx=15,
+            pady=(0, 15)
+        )
+
+        # Display an achievement card for each achievement
+        if self.achievements:
+            for achievement in self.achievements:
+
+                # Check whether the achievement has been unlocked
+                unlocked = achievement.achieved == 1
+
+                # Create the achievement card
+                card = ctk.CTkFrame(
+                    self.achievements_list,
+                    fg_color=theme.CARD,
+                    border_width=1,
+                    border_color=theme.CARD_BORDER,
+                    corner_radius=8
+                )
+                card.pack(fill="x", pady=5)
+
+                # Create a container for the achievement information
+                info = ctk.CTkFrame(card, fg_color="transparent")
+                info.pack(side="left", fill="both", expand=True, padx=15, pady=12)
+
+                # Display the achievement name
+                name_label = ctk.CTkLabel(
+                    info,
+                    text=achievement.name or achievement.api_name,
+                    font=(theme.FONT_FAMILY, 15, "bold"),
+                    text_color=theme.TEXT,
+                    anchor="w"
+                )
+                name_label.pack(fill="x")
+
+                # Display the achievement description
+                description_label = ctk.CTkLabel(
+                    info,
+                    text=achievement.description or "No description available.",
+                    font=(theme.FONT_FAMILY, 12),
+                    text_color=theme.TEXT_FADED,
+                    anchor="w",
+                    wraplength=450,
+                    justify="left"
+                )
+                description_label.pack(fill="x", pady=(4, 0))
+
+                # Display whether the achievement is unlocked
+                status_label = ctk.CTkLabel(
+                    card,
+                    text="Unlocked" if unlocked else "Locked",
+                    font=(theme.FONT_FAMILY, 12, "bold"),
+                    text_color=theme.TEXT_DIM if unlocked else theme.TEXT_FADED
+                )
+                status_label.pack(side="right", padx=15)
+        else:
+            # Display a message when no achievement data is available
+            empty_label = ctk.CTkLabel(
+                self.achievements_list,
+                text="No achievements available.",
+                font=(theme.FONT_FAMILY, 14),
+                text_color=theme.TEXT_DIM
+            )
+            empty_label.pack(pady=20)
+
 
         #________________________________________________________ Check if a game is provided ____________________________________________________________________________
         
@@ -89,13 +197,13 @@ class GameDetails(ctk.CTkFrame):
             self.description_label = ctk.CTkLabel(self.game_details_frame,
                                                   text="Placeholder text for game description.", # change this to self.game.description or whatever will hold the description
                                                   font=(theme.FONT_FAMILY, 14),
-                                                  text_color=theme.MUTED
+                                                  text_color=theme.TEXT_FADED
                                                   )
             self.description_label.pack(anchor="w", pady=(20, 20))
 
             #_____________________________________________________________GAME STATISTICS_______________________________________________________________________________________
             self.game_stats_frame = ctk.CTkFrame(self.game_details_frame,
-                                                 fg_color=theme.SURFACE)
+                                                 fg_color="transparent")
 
             # put statistics beneath description
             self.game_stats_frame.pack(fill="x", pady=(20, 0))
@@ -109,7 +217,7 @@ class GameDetails(ctk.CTkFrame):
             self.playtime_label = ctk.CTkLabel(self.game_stats_frame,
                                                text="PLAYTIME",
                                                font=(theme.FONT_FAMILY, 14, "bold"),
-                                               text_color=theme.MUTED)
+                                               text_color=theme.TEXT_DIM)
 
             #position playtime label above the playtime hours
             self.playtime_label.grid(row=0, column=0, sticky="w", pady=(0, 5))
@@ -131,9 +239,9 @@ class GameDetails(ctk.CTkFrame):
                 self.game_stats_frame,
                 text="ACHIEVEMENT PROGRESS",
                 font=(theme.FONT_FAMILY, 14, "bold"),
-                text_color=theme.MUTED
+                text_color=theme.TEXT_DIM
             )
-            self.progress_label.grid(row=0, column=1, padx=30, sticky="w")
+            self.progress_label.grid(row=0, column=1, sticky="w", padx=40, pady=(0, 5))
 
             # Calculate achievement completion percentage
             if self.achievements:
@@ -146,27 +254,30 @@ class GameDetails(ctk.CTkFrame):
             self.progress_percent = ctk.CTkLabel(
                 self.game_stats_frame,
                 text=progress_text,
-                font=(theme.FONT_FAMILY, 18, "bold"),
+                font=(theme.FONT_FAMILY, 20, "bold"),
                 text_color=theme.TEXT
             )
             self.progress_percent.grid(row=1, column=1, padx=30)
 
             #__________________________________________________________ GAME STATISTICS: LAST PLAYED _______________________________________________________________________
-            self.last_played_label = ctk.CTkLabel(
-                self.game_stats_frame,
-                text="LAST PLAYED",
-                font=(theme.FONT_FAMILY, 14, "bold"),
-                text_color=theme.MUTED
-            )
-            self.last_played_label.grid(row=0, column=2, sticky="w")
+            
+            # IMPLEMENT IF BACKEND CAN RETRIEVE THIS DATA
+            
+            #self.last_played_label = ctk.CTkLabel(
+            #    self.game_stats_frame,
+            #    text="LAST PLAYED",
+            #    font=(theme.FONT_FAMILY, 14, "bold"),
+            #    text_color=theme.TEXT_DIM
+            #)
+            #self.last_played_label.grid(row=0, column=2, sticky="w", padx=40, pady=(0, 5))
 
-            self.last_played_value = ctk.CTkLabel(
-                self.game_stats_frame,
-                text="N/A",
-                font=(theme.FONT_FAMILY, 18, "bold"),
-                text_color=theme.TEXT
-            )
-            self.last_played_value.grid(row=1, column=2)
+            #self.last_played_value = ctk.CTkLabel(
+            #    self.game_stats_frame,
+            #    text="N/A",
+            #    font=(theme.FONT_FAMILY, 20, "bold"),
+            #    text_color=theme.TEXT
+            #)
+            #self.last_played_value.grid(row=1, column=2)
 
 
         # if no game is provided, display a message indicating that no game is selected
