@@ -47,7 +47,7 @@ class GameDetails(ctk.CTkFrame):
         self.game_cover_frame = ctk.CTkFrame(self.game_info_frame,
                                              width=250,
                                              height=350,
-                                             fg_color=theme.SURFACE,
+                                             fg_color=theme.SIDEBAR,
                                              corner_radius=10)
 
         # put game cover in the first column of the game info frame
@@ -70,7 +70,8 @@ class GameDetails(ctk.CTkFrame):
                                      padx=(20, 20),
                                      pady=(20, 20))
 
-        # check if a game is provided
+        #________________________________________________________ Check if a game is provided ____________________________________________________________________________
+        
         if self.game:
 
             # create labels for the game title and deescription
@@ -90,6 +91,16 @@ class GameDetails(ctk.CTkFrame):
                                                   text_color=theme.MUTED
                                                   )
             self.description_label.pack(pady=(20, 20))
+
+            # convert playtime to hours
+            hours = self.game.playtime / 60
+
+            # display game's playtime
+            self.playtime_label = ctk.CTkLabel(self.game_details_frame,
+                                               text=f"Playtime: {hours:.1f} hours",
+                                               font=(theme.FONT_FAMILY, 14),
+                                               text_color=theme.TEXT
+                                               )
 
         # if no game is provided, display a message indicating that no game is selected
         else:
