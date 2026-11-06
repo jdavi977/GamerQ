@@ -51,6 +51,39 @@ class GameDetails(ctk.CTkFrame):
             pady=(20, 10)
         )
 
+        # container for games in the user's collection
+        self.collection_list = ctk.CTkScrollableFrame(
+            self.sidebar_frame,
+            fg_color="transparent",
+            scrollbar_button_color=theme.CARD_BORDER,
+            scrollbar_button_hover_color=theme.BLUE
+        )
+
+        self.collection_list._scrollbar.configure(width=8)
+
+        self.collection_list.pack(fill="both", expand=True, padx=10, pady=10)
+
+        # store buttons so their colours can be updated
+        self.game_buttons = {}
+
+        # TEMPORARY GAMES FOR TESTING
+        games = ["Portal 2", "Stardew Valley", "Hollow Knight"]
+
+        for game_name in games:
+            button = ctk.CTkButton(
+                self.collection_list,
+                text=game_name,
+                font=(theme.FONT_FAMILY, 14),
+                fg_color="transparent",
+                hover_color=theme.CARD,
+                text_color=theme.BLUE if self.game and game_name == self.game.name else theme.TEXT_DIM,
+                anchor="w",
+                command=lambda name=game_name: self.select_game(name)
+            )
+            button.pack(fill="x", pady=3)
+
+            self.game_buttons[game_name] = button
+
         #_________________________________________________________ DETAILS CONTAINER ________________________________________________________________________________
         self.details_container = ctk.CTkFrame(self,
                                               fg_color="transparent",
@@ -380,9 +413,20 @@ class GameDetails(ctk.CTkFrame):
             )
             self.title_label.pack(anchor="w", pady=(10, 5))
 
+    def select_game(self, game_name):
 
+        # update the selected game's colour in the sidebar
+        for name, button in self.game_buttons.items():
+            button.configure(
+                text_color=theme.BLUE if name == game_name else theme.TEXT_DIM
+            )
 
-# code to test this file directly, without running the entire application
+#__________________________________________________________ Standalone Test _______________________________________________________________________________________
+
+# Standalone test for GameDetails.
+# Only runs when this module is executed directly.
+# Does not run when GameDetails is imported by the main application.
+
 if __name__ == "__main__":
 
     # create the application window
