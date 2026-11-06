@@ -1,6 +1,6 @@
-import json
 import tkinter as tk
 from pathlib import Path
+from backend.json_storage import load_library
 
 import customtkinter as ctk
 from PIL import Image, ImageDraw, ImageOps
@@ -338,8 +338,8 @@ def home_page():
     )
 
 
-games = json.loads(GAMES_FILE.read_text(encoding="utf-8"))
-hours = sorted((game["playtime"] // 60 for game in games), reverse=True)
+games = load_library()
+hours = sorted((game.playtime // 60 for game in games), reverse=True)
 
 donut_slices = hours[:6]
 bar_values = hours[:8]

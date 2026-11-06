@@ -24,11 +24,14 @@ ACHIEVEMENTS_FILE = DATA_DIR / "achievements.json"
 
 #         counter += 1
 
+
 def create_timestamp():
     return {"fetched_at": datetime.now(timezone.utc).isoformat()}
 
+
 # def achievements_file(game_id: int) -> Path:
 #     return ACHIEVEMENTS_DIR / f"{game_id}.json"
+
 
 def save_games(games: list[Game]):
     LIBRARY_FILE.parent.mkdir(parents=True, exist_ok=True)
@@ -45,18 +48,19 @@ def save_games(games: list[Game]):
 
     print(f"Games Saved to {LIBRARY_FILE}")
 
+
 def save_game_achievements(game_id: int, achievements: list[Achievement]):
     # file_path = achievements_file(game_id)
     # file_path.parent.mkdir(parents=True, exist_ok=True)
 
-    ACHIEVEMENTS_FILE.parent.mkdir(parents = True, exist_ok = True)
+    ACHIEVEMENTS_FILE.parent.mkdir(parents=True, exist_ok=True)
     achievement_data = []
 
     for achievement in achievements:
         achievement_data.append(achievement.model_dump())
 
     if ACHIEVEMENTS_FILE.exists():
-        with open(ACHIEVEMENTS_FILE, 'r', encoding = 'utf-8') as file:
+        with open(ACHIEVEMENTS_FILE, "r", encoding="utf-8") as file:
             try:
                 data = json.load(file)
             except json.JSONDecodeError:
@@ -65,12 +69,12 @@ def save_game_achievements(game_id: int, achievements: list[Achievement]):
         data = {}
 
     data[str(game_id)] = {
-        'fetched_at': datetime.now(timezone.utc).isoformat(),
-        'achievements': achievement_data
+        "fetched_at": datetime.now(timezone.utc).isoformat(),
+        "achievements": achievement_data,
     }
 
     # data = create_timestamp()
-    #data["achievements"] = achievement_data
+    # data["achievements"] = achievement_data
 
     print("Achievement path:", repr(str(ACHIEVEMENTS_FILE.resolve())))
     print("Exists:", ACHIEVEMENTS_FILE.exists())
@@ -81,3 +85,21 @@ def save_game_achievements(game_id: int, achievements: list[Achievement]):
         json.dump(data, file, indent=4)
 
     print(f"Game Achievements Saved To {ACHIEVEMENTS_FILE}")
+
+
+def load_library() -> list[Game]:
+    if not LIBRARY_FILE.exists():
+        return []
+
+    with open(LIBRARY_FILE, "r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    games_data = data.get("games", [])
+    games = [Game.model_validate(game) for game in games_data]
+    return games
+
+
+# def load_achievements()
+
+if __name__ == "__main__":
+    load_library()
