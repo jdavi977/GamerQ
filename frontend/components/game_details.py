@@ -103,7 +103,7 @@ class GameDetails(ctk.CTkFrame):
             pady=15
         )
 
-        # Create a scrollable container for achievement cards
+        # create a scrollable container for achievement cards
         self.achievements_list = ctk.CTkScrollableFrame(
             self.achievements_frame,
             fg_color="transparent"
@@ -116,38 +116,41 @@ class GameDetails(ctk.CTkFrame):
             pady=(0, 15)
         )
 
-        # Display an achievement card for each achievement
+        # display an achievement card for each achievement
         if self.achievements:
             for achievement in self.achievements:
 
-                # Check whether the achievement has been unlocked
+                # check whether the achievement has been unlocked
                 unlocked = achievement.achieved == 1
 
-                # Create the achievement card
+                # choose an icon based on achievement status
+                status_icon = "✪" if unlocked else "✩"
+
+                # create the achievement card
                 card = ctk.CTkFrame(
                     self.achievements_list,
-                    fg_color=theme.CARD,
+                    fg_color=theme.BACKGROUND if unlocked else "#070a11",
                     border_width=1,
-                    border_color=theme.CARD_BORDER,
+                    border_color=theme.CARD_BORDER if unlocked else theme.BACKGROUND,
                     corner_radius=8
                 )
                 card.pack(fill="x", pady=5)
 
-                # Create a container for the achievement information
+                # create a container for the achievement information
                 info = ctk.CTkFrame(card, fg_color="transparent")
                 info.pack(side="left", fill="both", expand=True, padx=15, pady=12)
 
-                # Display the achievement name
+                # display the achievement name
                 name_label = ctk.CTkLabel(
                     info,
                     text=achievement.name or achievement.api_name,
                     font=(theme.FONT_FAMILY, 15, "bold"),
-                    text_color=theme.TEXT,
+                    text_color=theme.TEXT_DIM if unlocked else theme.TEXT_FADED,
                     anchor="w"
                 )
                 name_label.pack(fill="x")
 
-                # Display the achievement description
+                # display the achievement description
                 description_label = ctk.CTkLabel(
                     info,
                     text=achievement.description or "No description available.",
@@ -159,16 +162,18 @@ class GameDetails(ctk.CTkFrame):
                 )
                 description_label.pack(fill="x", pady=(4, 0))
 
-                # Display whether the achievement is unlocked
+                # display whether the achievement is unlocked
                 status_label = ctk.CTkLabel(
                     card,
-                    text="Unlocked" if unlocked else "Locked",
-                    font=(theme.FONT_FAMILY, 12, "bold"),
-                    text_color=theme.TEXT_DIM if unlocked else theme.TEXT_FADED
+                    text=status_icon,
+                    font=(theme.FONT_FAMILY, 26),
+                    text_color=theme.TEXT_DIM if unlocked else theme.TEXT_FADED,
+                    width=50,
+                    anchor="center"
                 )
                 status_label.pack(side="right", padx=15)
         else:
-            # Display a message when no achievement data is available
+            # display a message when no achievement data is available
             empty_label = ctk.CTkLabel(
                 self.achievements_list,
                 text="No achievements available.",
@@ -243,7 +248,7 @@ class GameDetails(ctk.CTkFrame):
             )
             self.progress_label.grid(row=0, column=1, sticky="w", padx=40, pady=(0, 5))
 
-            # Calculate achievement completion percentage
+            # calculate achievement completion percentage
             if self.achievements:
                 unlocked = sum(a.achieved for a in self.achievements)
                 progress = (unlocked / len(self.achievements)) * 100
@@ -295,12 +300,12 @@ class GameDetails(ctk.CTkFrame):
 # code to test this file directly, without running the entire application
 if __name__ == "__main__":
 
-    # Create the application window.
+    # create the application window
     window = ctk.CTk()
     window.geometry("1000x700")
     window.title("GamerQ - Game Details Test")
     
-    # Create a sample game to test the game details page.
+    # create a sample game to test the game details page
     test_game = Game(
         app_id=620,
         name="Portal 2",
@@ -309,12 +314,40 @@ if __name__ == "__main__":
         icon_url=None
     )
 
-    # Create the game details page using the sample game.
-    details_page = GameDetails(window, game=test_game)
+    # create sample achievements to test the achievement cards
+    test_achievements = [
+        Achievement(
+            api_name="ACH_TEST_1",
+            achieved=1,
+            unlock_time=1720000000,
+            name="Wake Up Call",
+            description="Complete the first challenge."
+        ),
+        Achievement(
+            api_name="ACH_TEST_2",
+            achieved=0,
+            unlock_time=0,
+            name="Into the Unknown",
+            description="Discover a hidden area."
+        ),
+        Achievement(
+            api_name="ACH_TEST_3",
+            achieved=0,
+            unlock_time=0,
+            name="Master Explorer",
+            description="Complete every challenge."
+        )
+    ]
 
+    # pass the sample game and achievements into the page
+    details_page = GameDetails(
+        window,
+        game=test_game,
+        achievements=test_achievements
+    )
 
-    # Make the page fill the application window.
+    # make the page fill the application window
     details_page.pack(fill="both", expand=True)
 
-    # Start the application.
+    # start the application
     window.mainloop()
