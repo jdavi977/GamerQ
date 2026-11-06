@@ -133,9 +133,13 @@ class GameDetails(ctk.CTkFrame):
 
         # create a scrollable container for achievement cards
         self.achievements_list = ctk.CTkScrollableFrame(
-            self.achievements_frame,
-            fg_color="transparent"
+        self.achievements_frame,
+        fg_color="transparent",
+        scrollbar_button_color=theme.CARD_BORDER,
+        scrollbar_button_hover_color=theme.BLUE
         )
+
+        self.achievements_list._scrollbar.configure(width=8)
 
         self.achievements_list.pack(
             fill="both",
@@ -235,11 +239,21 @@ class GameDetails(ctk.CTkFrame):
             self.description_label.pack(anchor="w", pady=(20, 20))
 
             #_____________________________________________________________GAME STATISTICS_______________________________________________________________________________________
+            
+            # horizontal line to separate game description from statistics
+            self.stats_top_line = ctk.CTkFrame(
+                self.game_details_frame,
+                height=2,
+                fg_color=theme.CARD_BORDER,
+                corner_radius=0
+            )
+            self.stats_top_line.pack(fill="x", pady=(10, 15))
+            
             self.game_stats_frame = ctk.CTkFrame(self.game_details_frame,
                                                  fg_color="transparent")
 
             # put statistics beneath description
-            self.game_stats_frame.pack(fill="x", pady=(20, 0))
+            self.game_stats_frame.pack(fill="x", pady=0)
 
             #__________________________________________________________ GAME STATISTICS: PLAYTIME ______________________________________________________________________________
 
@@ -291,6 +305,17 @@ class GameDetails(ctk.CTkFrame):
                 text_color=theme.TEXT
             )
             self.progress_percent.grid(row=1, column=1, padx=30)
+
+            # horizontal line
+            self.stats_bottom_line = ctk.CTkFrame(
+                self.game_details_frame,
+                height=2,
+                fg_color=theme.CARD_BORDER,
+                corner_radius=0
+            )
+            self.stats_bottom_line.pack(fill="x", pady=(15, 10))
+
+            #__________________________________________________________ GAME STATISTICS: COMPLETION STATUS _______________________________________________________________________
 
             earned = sum(a.achieved == 1 for a in self.achievements)
             total = len(self.achievements)
