@@ -79,28 +79,40 @@ class GameDetails(ctk.CTkFrame):
                 self.game_details_frame,
                 text=self.game.name,
                 font=(theme.FONT_FAMILY,
-                      20,
+                      32,
                       "bold"),
                 text_color=theme.TEXT
             )
-            self.title_label.pack(pady=(10, 5))
+            self.title_label.pack(anchor="w", pady=(10, 5))
 
             self.description_label = ctk.CTkLabel(self.game_details_frame,
                                                   text="Placeholder text for game description.", # change this to self.game.description or whatever will hold the description
                                                   font=(theme.FONT_FAMILY, 14),
                                                   text_color=theme.MUTED
                                                   )
-            self.description_label.pack(pady=(20, 20))
+            self.description_label.pack(anchor="w", pady=(20, 20))
 
             # convert playtime to hours
             hours = self.game.playtime / 60
 
-            # display game's playtime
+            # create playtime label
             self.playtime_label = ctk.CTkLabel(self.game_details_frame,
-                                               text=f"Playtime: {hours:.1f} hours",
-                                               font=(theme.FONT_FAMILY, 14),
+                                               text="PLAYTIME",
+                                               font=(theme.FONT_FAMILY, 14, "bold"),
+                                               text_color=theme.MUTED)
+
+            #position playtime label above the playtime hours
+            self.playtime_label.pack(anchor="w", pady=(10, 5))
+
+            # display game's playtime
+            self.playtime_hours = ctk.CTkLabel(self.game_details_frame,
+                                               text=f"{hours:.1f}",
+                                               font=(theme.FONT_FAMILY, 20, "bold"),
                                                text_color=theme.TEXT
                                                )
+
+            # position playtime beneath game description
+            self.playtime_hours.pack(anchor="w", pady=(0, 5))
 
         # if no game is provided, display a message indicating that no game is selected
         else:
@@ -110,7 +122,7 @@ class GameDetails(ctk.CTkFrame):
                                             font=(theme.FONT_FAMILY, 20, "bold"),
                                             text_color=theme.TEXT
             )
-            self.title_label.pack(pady=(10, 5))
+            self.title_label.pack(anchor="w", pady=(10, 5))
 
 
 
