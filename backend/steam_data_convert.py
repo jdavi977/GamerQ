@@ -1,3 +1,5 @@
+import httpx
+import time
 from backend.steam_api import retrieve_owned_games, retrieve_game_achievements
 from backend.game_data import Game, Achievement
 from backend.json_storage import save_games, save_game_achievements
@@ -10,14 +12,27 @@ def import_lib(steam_id: str):
     lib_games = data.get("response", {}).get("games", [])
 
     games = []
+    store_rate_limited = False
 
     for x in lib_games:
+        details = {}
+
+        if not store_rate_limited:
+            details = retrieve_game_details(x['appid'])
+
+            if details is None:
+                store_rate_limited = True
+                details = {}
+
         game = Game(
             app_id=x["appid"],
             name=x.get("name", "Unknown Game"),
             platform="steam",
             playtime=x.get("playtime_forever", 0),
             icon_url=x.get("img_icon_url"),
+            description = details.get('short_description'),
+            cover_url = details.get('header_image'),
+            last_played = x.get('rtime_last_played')
         )
 
         games.append(game)
@@ -25,6 +40,31 @@ def import_lib(steam_id: str):
     save_games(games)
 
     return games
+
+def retrieve_game_details(app_id: int):
+    url = "https://store.steampowered.com/api/appdetails"
+
+    params = {"appids": app_id}
+
+    try:
+        response = httpx.get(url, params=params, timeout=20)
+        response.raise_for_status()
+
+        data = response.json()
+
+        return data.get(str(app_id), {}).get("data") or {}
+
+    except httpx.HTTPStatusError as e:
+        if e.response.status_code == 429:
+            print("Steam rate limit reached!")
+            return None
+
+        print(f"Steam Store HTTP error: {e}")
+
+    except (httpx.RequestError, ValueError) as e:
+        print(f"Failed to retrieve game details: {e}")
+
+    return {}
 
 
 def import_game_achievements(steam_id: str, game_id: int):
