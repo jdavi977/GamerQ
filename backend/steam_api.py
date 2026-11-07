@@ -60,6 +60,9 @@ def retrieve_game_achievements(steam_id: str, game_id: str):
     except httpx.HTTPStatusError as error:
         print(f"SteamAPI Request Failed: {error.response.status_code}")
         if error.response.status_code == 400:
+            if 'requested app has no status' in error.response.text.lower():
+                print(f'No Achievment Stats Available For Game {game_id}')
+                return {'playerstats': {'achievements': []}}
             raise SteamError(SteamErrorCode.INVALID_STEAM_ID, steam_id) from error
         # Private profiles and private "Game details" both return 403
         if error.response.status_code == 403:
