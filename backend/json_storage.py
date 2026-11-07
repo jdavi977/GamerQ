@@ -88,6 +88,16 @@ def save_game_achievements(game_id: int, achievements: list[Achievement]):
 
 
 def load_library() -> list[Game]:
+    """
+    Load the saved library from library.json
+
+    Reads the "games" list from the file and converts each entry
+    into a Game object using the model_validate method.
+
+    Returns:
+        A list of Game objects. Returns an empty list
+        if the file does not exist.
+    """
     if not LIBRARY_FILE.exists():
         return []
 
@@ -99,7 +109,45 @@ def load_library() -> list[Game]:
     return games
 
 
-# def load_achievements()
+def load_achievements() -> dict[int, list[Achievement]]:
+    """
+    Load all saved achievements from achievements.json
 
-if __name__ == "__main__":
-    load_library()
+    Returns:
+        A dict mapping game IDs to its list of Achievement objects.
+        Returns an empty dict if the files does not exist.
+
+        ex) `550`: [Achievement(api_name='ACH_WIN_ONE_GAME', achieved=1,
+        unlock_time=1610000000, name='Winner', description='Win a game.')]
+    """
+    if not ACHIEVEMENTS_FILE.exists():
+        return {}
+
+    with open(ACHIEVEMENTS_FILE, "r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    return {
+        game_id: [
+            Achievement.model_validate(achievement)
+            for achievement in entry.get("achievements", [])
+        ]
+        for game_id, entry in data.items()
+    }
+
+
+def load_game_achievements(game_id: int) -> list[Achievement]:
+    """
+    Load the saved achievements for a specific game from achievements.json
+
+    Args:
+        game_id (int): The ID of the game to load achievements for.
+
+    Returns:
+        A list of Achievement objects for the specified game.
+        Returns an empty list if the achievements_file does not exist.
+    """
+    return load_achievements().get(str(game_id), [])
+
+
+# if __name__ == "__main__":
+#     print(load_achievements())
