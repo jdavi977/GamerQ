@@ -7,6 +7,9 @@ class Game(BaseModel):
     platform: str
     playtime: int  # in minutes
     icon_url: str | None = None
+    description: str | None = None
+    cover_url: str | None = None
+    last_played: int | None = None
 
 
 class Achievement(BaseModel):
