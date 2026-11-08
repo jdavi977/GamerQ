@@ -3,6 +3,7 @@ import tkinter as tk
 import customtkinter as ctk
 
 from frontend.components import reusable_elements, theme
+from frontend.components.game_details import GameDetails
 from frontend.components.home import HomePage
 from frontend.components.library import LibraryPage
 
@@ -60,20 +61,31 @@ class GamerQApp(ctk.CTk):
 
         self.show_home()
 
-    def show_page(self, name, page_class):
+    # options are only passed to page_class the first time the page is made
+    def show_page(self, name, page_class, **options):
         if self.current_page is not None:
             self.current_page.pack_forget()
         if name not in self.pages:
-            self.pages[name] = page_class(self.content)
+            self.pages[name] = page_class(self.content, **options)
         self.current_page = self.pages[name]
         self.current_page.pack(fill="both", expand=True)
         self.highlight_nav(name)
 
     def show_home(self):
-        self.show_page("Home", HomePage)
+        self.show_page("Home", HomePage, on_view_details=self.show_details)
 
     def show_library(self):
-        self.show_page("Library", LibraryPage)
+        self.show_page(
+            "Library", LibraryPage, on_view_details=self.show_details
+        )
+
+    # called by a game card's View Details button
+    def show_details(self, game):
+        # the details page is made once, after that it switches to the
+        # new game instead of being made again
+        if "Details" in self.pages:
+            self.pages["Details"].select_game(game)
+        self.show_page("Details", GameDetails, game=game)
 
     def highlight_nav(self, nav_name):
         for name, button in self.nav_buttons.items():

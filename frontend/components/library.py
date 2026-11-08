@@ -24,8 +24,11 @@ class LibraryPage(ctk.CTkFrame):
     The number of cards per row follows the window width.
     """
 
-    def __init__(self, parent):
+    def __init__(self, parent, on_view_details=None):
         super().__init__(parent, fg_color="transparent", corner_radius=0)
+
+        # called with a game when its View Details button is clicked
+        self.on_view_details = on_view_details
 
         games = [game for game in load_library() if can_display(game)]
         self.games = sorted(games, key=lambda game: game.name.casefold())
@@ -72,6 +75,7 @@ class LibraryPage(ctk.CTkFrame):
                 achievement_percentage(self.achievements, game),
                 LIBRARY_CARD_SCALE,
                 background=theme.BACKGROUND,
+                on_view_details=self.on_view_details,
             )
             for game in self.games
         ]
