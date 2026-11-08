@@ -274,8 +274,11 @@ def recommendation_card(master, game):
 # This part builds the whole home page, I'm using a CTkFrame grid with two
 # columns to make it.
 class HomePage(ctk.CTkFrame):
-    def __init__(self, parent):
+    def __init__(self, parent, on_view_details=None):
         super().__init__(parent, fg_color="transparent", corner_radius=0)
+
+        # called with a game when its View Details button is clicked
+        self.on_view_details = on_view_details
 
         self.games = games = load_library()
         self.achievements = load_achievements()
@@ -307,9 +310,13 @@ class HomePage(ctk.CTkFrame):
         cards.pack(fill="x", expand=True, padx=24, pady=(0, 20))
         for game in self.recent_games:
             percentage = achievement_percentage(self.achievements, game)
-            GameCard(cards, game, percentage, RECENT_CARD_SCALE).pack(
-                side="left", expand=True
-            )
+            GameCard(
+                cards,
+                game,
+                percentage,
+                RECENT_CARD_SCALE,
+                on_view_details=self.on_view_details,
+            ).pack(side="left", expand=True)
 
         recommended = panel(content, "RECOMMENDATIONS")
         recommended.grid(row=1, column=0, sticky="nsew", padx=(0, 40))
