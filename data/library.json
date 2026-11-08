@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-11-06T23:12:17.726859+00:00",
+    "fetched_at": "2026-11-08T23:26:16.352899+00:00",
     "games": [
         {
             "app_id": 10,
@@ -467,7 +467,7 @@
             "platform": "steam",
             "playtime": 0,
             "icon_url": "5e7e1866fb4f33a17393b0441cd1c750dbd91c5f",
-            "description": "Experience the ultimate WWII RTS platform with COH2 and its standalone expansions. This package includes the base game, which you can then upgrade by purchasing The Western Front Armies, Ardennes Assault and/or The British Forces. More info in the &quot;About This Game&quot; section below.",
+            "description": "\u041e\u0446\u0435\u043d\u0438\u0442\u0435 \u0435\u0434\u0438\u043d\u0443\u044e \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0443 \u0434\u043b\u044f \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u0447\u0435\u0441\u043a\u0438\u0445 \u0438\u0433\u0440 \u043f\u043e \u043c\u043e\u0442\u0438\u0432\u0430\u043c \u0412\u0442\u043e\u0440\u043e\u0439 \u043c\u0438\u0440\u043e\u0432\u043e\u0439! \u042d\u0442\u043e\u0442 \u043a\u043e\u043c\u043f\u043b\u0435\u043a\u0442 \u0432\u043a\u043b\u044e\u0447\u0430\u0435\u0442 \u0432 \u0441\u0435\u0431\u044f \u0438\u0433\u0440\u0443 COH 2 \u0438 \u043c\u043e\u0436\u0435\u0442 \u0431\u044b\u0442\u044c \u0440\u0430\u0441\u0448\u0438\u0440\u0435\u043d \u043f\u0443\u0442\u0435\u043c \u043f\u043e\u043a\u0443\u043f\u043a\u0438 \u043d\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043c\u044b\u0445 \u0434\u043e\u043f\u043e\u043b\u043d\u0435\u043d\u0438\u0439 &quot;\u0410\u0440\u043c\u0438\u0438 \u0417\u0430\u043f\u0430\u0434\u043d\u043e\u0433\u043e \u0444\u0440\u043e\u043d\u0442\u0430&quot;, &quot;\u041d\u0430\u0441\u0442\u0443\u043f\u043b\u0435\u043d\u0438\u0435 \u0432 \u0410\u0440\u0434\u0435\u043d\u043d\u0430\u0445&quot; \u0438/\u0438\u043b\u0438 &quot;\u0411\u0440\u0438\u0442\u0430\u043d\u0441\u043a\u0438\u0435 \u0432\u043e\u0439\u0441\u043a\u0430&quot;. \u041f\u043e\u0434\u0440\u043e\u0431\u043d\u0435\u0435 \u0441\u043c. \u043d\u0438\u0436\u0435.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/231430/header.jpg?t=1750947634",
             "last_played": 0
         },
@@ -1347,7 +1347,7 @@
             "platform": "steam",
             "playtime": 793,
             "icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
-            "description": "Cyberpunk 2077 to pe\u0142na akcji gra role-playing, kt\u00f3rej akcja toczy si\u0119 w Night City, megalopolis rz\u0105dzonym przez obsesyjn\u0105 pogo\u0144 za w\u0142adz\u0105, s\u0142aw\u0105 i przerabianiem w\u0142asnego cia\u0142a.",
+            "description": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City \u2014 a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1792682505",
             "last_played": 1716354878
         },
@@ -1427,7 +1427,7 @@
             "platform": "steam",
             "playtime": 5282,
             "icon_url": "3c0fa7884573c619e65a173f00aaa6c0f499d2ec",
-            "description": "Battle hordes of yokai in this masocore Action RPG. Create your protagonist and embark on an adventure through a myriad of locales across Japan during the Sengoku period. Utilize the new Yokai Shift ability to defeat even the most ferocious yokai and be prepared to brave through Dark Realms created by your enemies.",
+            "description": "Enfrenta hordas de yokai neste RPG de a\u00e7\u00e3o de dificuldade extrema. Personaliza a tua personagem e aventura-te por uma pan\u00f3plia de locais por todo o Jap\u00e3o durante o Per\u00edodo Sengoku. Derrota os mais vorazes yokai com a nova habilidade Transforma\u00e7\u00e3o em Yokai e enfrenta os Reinos das Trevas criados pelos teus inimigos.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/header.jpg?t=1775540023",
             "last_played": 1785891571
         },
@@ -1467,7 +1467,7 @@
             "platform": "steam",
             "playtime": 88,
             "icon_url": "f2e5d49aab202dc9b12b6bfca1d9cf96bd2ab097",
-            "description": "A vast world awaits in the medieval, dark fantasy action-RPG, Lords of the Fallen. As a fabled Dark Crusader, embark on an epic quest to overthrow Adyr, the demon God. The final major update Version 2.5 is out now: features deadlier boss battles and all-new Veteran Mode.",
+            "description": "Um vasto mundo aguarda no RPG medieval de a\u00e7\u00e3o e fantasia sombria, Lords of the Fallen. Voc\u00ea \u00e9 um lend\u00e1rio Cruzado das Trevas que embarca em uma miss\u00e3o \u00e9pica para derrotar Adyr, o deus-dem\u00f4nio. A vers\u00e3o 2.5 definitiva cont\u00e9m: Progresso Cooperativo Compartilhado e Passe Gr\u00e1tis de Amizade.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501750/c793d85dc133f22112c7283b79dd89e2c0aa58a4/header.jpg?t=1792592985",
             "last_played": 1783740737
         },
@@ -1547,8 +1547,8 @@
             "platform": "steam",
             "playtime": 581,
             "icon_url": "9ba25f8e1b636ee56cc37196eb6fbcc13defac8e",
-            "description": null,
-            "cover_url": null,
+            "description": "Nine Sols is a lore rich, hand-drawn 2D action-platformer featuring Sekiro-inspired deflection focused combat. Embark on a journey of eastern fantasy, explore the land once home to an ancient alien race, and follow a vengeful hero\u2019s quest to slay the 9 Sols, formidable rulers of this forsaken realm.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg?t=1782464830",
             "last_played": 1757375507
         },
         {
@@ -1557,8 +1557,8 @@
             "platform": "steam",
             "playtime": 258,
             "icon_url": "4fb2015d970fe8faebecc10e249a9a1922afddfe",
-            "description": null,
-            "cover_url": null,
+            "description": "GUNDAM EVOLUTION is a fast-paced and immersive team based FPS game where you pilot Mobile Suits from the smash hit Gundam anime.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816670/header.jpg?t=1708023347",
             "last_played": 1666739995
         },
         {
@@ -1567,8 +1567,8 @@
             "platform": "steam",
             "playtime": 1153,
             "icon_url": "5e07146c770962edaf303e907447d63538d67948",
-            "description": null,
-            "cover_url": null,
+            "description": "It's either not for you or the best thing you ever played",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869590/header.jpg?t=1780941066",
             "last_played": 1693449421
         },
         {
@@ -1577,8 +1577,8 @@
             "platform": "steam",
             "playtime": 1215,
             "icon_url": "80d2453285274e4723c884a671cdd3f8fe2f766f",
-            "description": null,
-            "cover_url": null,
+            "description": "A co-op horror about scavenging at abandoned moons to sell scrap to the Company.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg?t=1775380053",
             "last_played": 1703300143
         },
         {
@@ -1587,8 +1587,8 @@
             "platform": "steam",
             "playtime": 21696,
             "icon_url": "41554497b2fc3410ee76d45af00d6f2ab4003990",
-            "description": null,
-            "cover_url": null,
+            "description": "Embark together on your fantasy adventure! Set hundreds of years in the future on the distant planet of Aida, the shared open-world RPG, anime-infused sci-fi adventure Tower of Fantasy now is officially available on Steam.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064650/9d1884cad51adb615d0fd9958e715e5c98027e5a/header.jpg?t=1792393433",
             "last_played": 1708749852
         },
         {
@@ -1597,8 +1597,8 @@
             "platform": "steam",
             "playtime": 0,
             "icon_url": "292b5774c6f5bed57f796635d47d0fde74441b9b",
-            "description": null,
-            "cover_url": null,
+            "description": "Seek out and solve 10,000+ puzzles at your own pace across this sublime puzzle game.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071500/header.jpg?t=1730308751",
             "last_played": 0
         },
         {
@@ -1607,8 +1607,8 @@
             "platform": "steam",
             "playtime": 185,
             "icon_url": "9532db560dca3b4982f4af3f5981b6b2ce2a6909",
-            "description": null,
-            "cover_url": null,
+            "description": "THE FINALS is the ultimate free-to-play FPS Game Show. Compete across fast-paced Modes and stunning Arenas, with unparalleled, unscripted destruction that turns the environment into your greatest Weapon. Steal the Show!",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1792501373",
             "last_played": 1703383667
         },
         {
@@ -1617,8 +1617,8 @@
             "platform": "steam",
             "playtime": 0,
             "icon_url": "4e6e9d55da3e45a19088852530126c02ac0b1d53",
-            "description": null,
-            "cover_url": null,
+            "description": "The Penitent One awakens as Blasphemous 2 joins him once again in an endless struggle against The Miracle. Dive into a perilous new world filled with mysteries and secrets to discover, and tear your way through monstrous foes that stand between you and your quest to end the cycle once and for all.\u202f",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/f159b10bb670fabbe0a4a1837b16547f9f9f6a78/header.jpg?t=1790929406",
             "last_played": 0
         },
         {
@@ -1627,8 +1627,8 @@
             "platform": "steam",
             "playtime": 0,
             "icon_url": "6d1326d97decbaeddca21c14daa5041d464a1a63",
-            "description": null,
-            "cover_url": null,
+            "description": "(Re)-Discover the dark whimsical tale of Little Nightmares, now enhanced in stunning 4K and 60 FPS. Play as Six, a lone child trapped in The Maw, a massive vessel inhabited by monstrous, distorted versions of adults. Sneak, hide, and survive in a world where your childhood fears come to life.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149010/8f1da102713653906647c5024843479395be3394/header.jpg?t=1760951366",
             "last_played": 0
         },
         {
@@ -1637,8 +1637,8 @@
             "platform": "steam",
             "playtime": 5935,
             "icon_url": "da42bd294c941d5947b1bc2c2b2efa1313d36a91",
-            "description": null,
-            "cover_url": null,
+            "description": "Overwatch\u00ae, A FUTURE WORTH FIGHTING FOR! Overwatch\u00ae is an always-on and ever-evolving free-to-play, team-based action game set in an optimistic future, where every match is the ultimate 5v5 or 6v6 battlefield brawl.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
             "last_played": 1792041536
         },
         {
@@ -1647,8 +1647,8 @@
             "platform": "steam",
             "playtime": 1815,
             "icon_url": "d29381603675b48889feaca5a73819057bdc0be0",
-            "description": null,
-            "cover_url": null,
+            "description": "In the distant future when civilization is on the verge of extinction, people follow the legend of the Elysium in the last city, Havenswell. In this post-apocalyptic wasteland sci-fi ARPG, you will play as Arrisa, a Blader with immortality, and explore the city ruin to find the hope of a new life.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407270/header.jpg?t=1790139241",
             "last_played": 1770701272
         },
         {
@@ -1657,8 +1657,8 @@
             "platform": "steam",
             "playtime": 95,
             "icon_url": "201fba799c5d5da52d9dce59ccc0ba5ba2d73dbc",
-            "description": null,
-            "cover_url": null,
+            "description": "Dungeonborne is a first-person PvPvE dungeon crawler blending extraction gameplay with iconic fantasy class design. In a world of sword and sorcery, delve into ominous dungeons, face terrifying monsters, and outwit adventurers for treasure. Find an extraction portal to survive and fight another day.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448970/header.jpg?t=1740709894",
             "last_played": 1722154625
         },
         {
@@ -1667,8 +1667,8 @@
             "platform": "steam",
             "playtime": 168,
             "icon_url": "15966b181f62d666fde66ebaface3fd170d03fca",
-            "description": null,
-            "cover_url": null,
+            "description": "Spectre Divide is the genre-evolving, free-to-play 3v3 tactical shooter driven by Duality. Use Duality to control two bodies in real-time, letting you defend two sites at once, cover your own cross, or even trade yourself. Master tactical gunplay and an arsenal of future tech to achieve infamy.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641470/header.jpg?t=1745278846",
             "last_played": 1725586175
         },
         {
@@ -1677,8 +1677,8 @@
             "platform": "steam",
             "playtime": 3431,
             "icon_url": "6b814f92e25cec848c9729ce26c8f39afcc6e5f7",
-            "description": null,
-            "cover_url": null,
+            "description": "The First Berserker: Khazan is a hardcore action role-playing game. The player will become Khazan, the great general of the Pell Los Empire, who overcame death, and sets out to reveal the incidents that led to his downfall and seek vengeance on his enemies.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680010/header.jpg?t=1776936760",
             "last_played": 1769236889
         },
         {
@@ -1687,8 +1687,8 @@
             "platform": "steam",
             "playtime": 98,
             "icon_url": "df024275a7ba53c79008b45c0d74b4a2e6a2069b",
-            "description": null,
-            "cover_url": null,
+            "description": "The multiplayer supermarket has arrived to your neighbourhood for free! Stock your shop space, unlock perks and franchises, hire employees or chase those pesky shoplifters. The more players, the more action!",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709570/header.jpg?t=1770930541",
             "last_played": 1723699410
         },
         {
@@ -1697,8 +1697,8 @@
             "platform": "steam",
             "playtime": 6378,
             "icon_url": "839b4712925b95702ca56e0c4d399adf54f4d617",
-            "description": null,
-            "cover_url": null,
+            "description": "Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe!",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/c61f65c5968af5d85b0393005991ecee0184fcaf/header.jpg?t=1792140776",
             "last_played": 1763272950
         },
         {
@@ -1707,8 +1707,8 @@
             "platform": "steam",
             "playtime": 236,
             "icon_url": "513cf7f2e22c94f4372369e29bffccc4c239e9c0",
-            "description": null,
-            "cover_url": null,
+            "description": "Film your friends doing scary things to become Sp\u00f6\u00f6kTube famous! (strongly advised to not go alone)",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/header.jpg?t=1785137321",
             "last_played": 1712969064
         },
         {
@@ -1717,8 +1717,8 @@
             "platform": "steam",
             "playtime": 53,
             "icon_url": "447a40204e5dde6807faf705d162b5b98aa0eeed",
-            "description": null,
-            "cover_url": null,
+            "description": "",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2889840/header.jpg?t=1741905593",
             "last_played": 1724283617
         },
         {
@@ -1727,8 +1727,8 @@
             "platform": "steam",
             "playtime": 54,
             "icon_url": "531ce29af277670c3aedc30d3b0bef92ee1b18c4",
-            "description": null,
-            "cover_url": null,
+            "description": "Step into an open-world action-adventure RPG set in ancient China. Uncover the secrets of your own identity as you rise from a humble village wanderer to the sword master of the imperial capital. Learn martial arts and build your reputation as a hero or a bringer of chaos in this free wuxia world.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/6083e91454cf6ad67242a0799c4fc7d0dd3f8bde/header.jpg?t=1792379585",
             "last_played": 1763243391
         },
         {
@@ -1737,8 +1737,8 @@
             "platform": "steam",
             "playtime": 8,
             "icon_url": "911829a13677bc978f6408f89e221aaabc0e4de6",
-            "description": null,
-            "cover_url": null,
+            "description": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/c1ee5babadf5d46000587a5eaf5901bbb6b7013c/header.jpg?t=1793258293",
             "last_played": 1790549750
         },
         {
@@ -1747,8 +1747,8 @@
             "platform": "steam",
             "playtime": 112,
             "icon_url": "cc96b1a760e4aafef7a407f25e3d1c70475808cb",
-            "description": null,
-            "cover_url": null,
+            "description": "Highguard is a PvP raid shooter where players will ride, fight, and raid as Wardens, arcane gunslingers sent to fight for control of a mythical continent.",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4128260/1b3860b26aa2a3d18aa1d80db4d39277295b3308/header.jpg?t=1773274959",
             "last_played": 1769494143
         }
     ]
