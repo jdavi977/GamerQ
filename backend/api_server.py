@@ -1,7 +1,7 @@
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from backend.steam_data_convert import import_lib, import_game_achievements
-from backend.steam_errors import SteamError
+from backend.steam_errors import SteamError, SteamErrorCode
 
 app = FastAPI()
 
@@ -26,24 +26,23 @@ def get_steam_library(steam_id: str):
     # return {"steam_id": steam_id, "game_count": len(games), "games": games}
 
     games = import_lib(steam_id)
+    warning_message = None
 
     for game in games:
         try:
-            import_game_achievements(
-                steam_id,
-                game.app_id
-            )
+            import_game_achievements(steam_id, game.app_id)
 
         except SteamError as error:
-            print(
-                f"Could not import achievements for "
-                f"{game.name}: {error}"
-            )
+            if error.code == SteamErrorCode.ACHIEVEMENTS_UNAVAILABLE:
+                warning_message = error.code.message
+                break
+            print(f"Could not import achievements for {game.name}: {error}")
 
     return {
+        "warning": warning_message,
         "steam_id": steam_id,
         "game_count": len(games),
-        "games": games
+        "games": games,
     }
 
 
