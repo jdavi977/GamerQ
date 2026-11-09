@@ -53,7 +53,7 @@ Create a `.env` file in the project root with your Steam API key:
 ```bash
 STEAM_API_KEY=your_key_here
 ```
-Alternatively, you can skip to Step 5 and read the alternative way to use the program
+Alternatively, you can skip to Step 5 and read the alternative way to use the program.
 
 ### 4.1. Getting your Steam API Key
 
@@ -63,7 +63,7 @@ Log into Steam on a web browser, go to Steam Community, in the browser at the en
 
 After completing the previous steps, from the project root (with the venv activated), run:
 
-main.py in VScode/prefered ediotr
+main.py in VScode/prefered editor
 
 OR
 
@@ -84,7 +84,7 @@ Input your Steam ID and press Import Library Button
 
 OR
 
-Press Used Saved Data Button to use pre-existing data. This does not require you to generate a Steam API Key or use your Steam ID
+Press Used Saved Data Button to use pre-existing data. This does not require you to generate a Steam API Key or use your Steam ID.
 
 ### 6. After inputting Steam ID
 
