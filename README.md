@@ -94,15 +94,15 @@ Wait until the program switches screen to the Home Page Screen
 Estimated Time Using Import Library: 2-3 minutes
 Estimated Time Using Saved Data: Instant
 
-### Operational Use Cases and Features
+# Operational Use Cases and Features
 
-### Import Steam Library
+## Import Steam Library
 Users can enter their Steam ID to import their game library. The application retrieves game information through the Steam API. Imported games are displayed on the application’s Home and Library pages.
 
-### View Game Library
+## View Game Library
 Users can browse their imported Steam games on the application’s Library page.
 
-### View Game Details
+## View Game Details
 Users can select “View Details” for a game on the Home or Library page to view its individual game details. Once selected it opens the individual game’s detail page, which includes:
 Game cover image
 Game title
@@ -112,14 +112,14 @@ Completion progress
 Completion status
 Achievements
 
-### Automatic Game Completion Classification
+## Automatic Game Completion Classification
 The application automatically evaluates an individual game’s completion by comparing the number of unlocked achievements to the total number of obtainable achievements.This information is used to determine the game’s completion progress and status.
 
-### View Game Completion Progress and Status
+## View Game Completion Progress and Status
 Users can view their progress toward completing a game as a percentage, as well as an automatically assigned completion status (e.g., Incomplete, Complete, etc.).
 
-### View Recently Played Games
+## View Recently Played Games
 Users can view their recently played Steam games on the application’s Home page.
 
-### View Locked and Unlocked Achievements
+## View Locked and Unlocked Achievements
 Users can view a list of achievements for an individual game, including each achievement’s title, description, and unlock status on the game details page.
