@@ -57,13 +57,11 @@ Alternatively, you can skip to Step 5 and read the alternative way to use the pr
 
 ### 4.1. Getting your Steam API Key
 
-```bash
 Log into Steam on a web browser, go to Steam Community, in the browser at the end of the URL type '/dev/apikey' and follow the steps shown on the screen
 When it asks for a domain name, you can input any name into it
 DO NOT SHARE YOUR STEAM API KEY WITH ANYONE!!
-```
 
-Then, from the project root (with the venv activated), run:
+After completing the previous steps, from the project root (with the venv activated), run:
 
 main.py in VScode/prefered ediotr
 
