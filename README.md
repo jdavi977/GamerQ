@@ -58,7 +58,9 @@ Alternatively, you can skip to Step 5 and read the alternative way to use the pr
 ### 4.1. Getting your Steam API Key
 
 Log into Steam on a web browser, go to Steam Community, in the browser at the end of the URL type '/dev/apikey' and follow the steps shown on the screen
+
 When it asks for a domain name, you can input any name into it
+
 DO NOT SHARE YOUR STEAM API KEY WITH ANYONE!!
 
 After completing the previous steps, from the project root (with the venv activated), run:
@@ -89,7 +91,9 @@ Press Used Saved Data Button to use pre-existing data. This does not require you
 ### 6. After inputting Steam ID
 
 Wait until the program switches screen to the Home Page Screen
+
 Estimated Time Using Import Library: 2-3 minutes
+
 Estimated Time Using Saved Data: Instant
 
 # Operational Use Cases and Features
@@ -102,13 +106,14 @@ Users can browse their imported Steam games on the application’s Library page.
 
 ## View Game Details
 Users can select “View Details” for a game on the Home or Library page to view its individual game details. Once selected it opens the individual game’s detail page, which includes:
-Game cover image
-Game title
-Game description
-Playtime
-Completion progress
-Completion status
-Achievements
+
+- Game cover image
+- Game title
+- Game description
+- Playtime
+- Completion progress
+- Completion status
+- Achievements
 
 ## Automatic Game Completion Classification
 The application automatically evaluates an individual game’s completion by comparing the number of unlocked achievements to the total number of obtainable achievements.This information is used to determine the game’s completion progress and status.
