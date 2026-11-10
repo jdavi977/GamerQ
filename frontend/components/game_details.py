@@ -34,6 +34,7 @@ class GameDetails(ctk.CTkFrame):
         else:
             self.achievements = []
 
+        self._resize_job = None
         # call function to create the widgets for displaying game details
         self.create_widgets()
 
@@ -135,28 +136,25 @@ class GameDetails(ctk.CTkFrame):
         # achievements can be displayed below it
         self.game_info_frame.pack(fill="x", pady=(20, 20))
 
-        self.game_info_frame.grid_columnconfigure(1, weight=1)
+        # split the width 45/55 between cover and text instead
+        # of using fixed pixel sizes
+        self.game_info_frame.grid_columnconfigure(0, weight=45, uniform="info")
+        self.game_info_frame.grid_columnconfigure(1, weight=55, uniform="info")
 
-        self.details_container._parent_canvas.bind(
-            "<Configure>", self.resize_content, add="+"
-        )
+        # resize when this frame's width changes
+        self.game_info_frame.bind("<Configure>", self.on_info_resize)
 
         # ___________________________ GAME INFO: COVER FRAME ________________
         self.game_cover_frame = ctk.CTkFrame(
             self.game_info_frame,
-            width=600,
-            height=340,
             fg_color="transparent",
             corner_radius=10,
         )
 
         # put game cover in the first column of the game info frame
         self.game_cover_frame.grid(
-            row=0, column=0, padx=(20, 20), pady=(20, 20)
+            row=0, column=0, padx=20, pady=20, sticky="nw"
         )
-
-        # keep the cover frame the same size whatever is put inside it
-        self.game_cover_frame.pack_propagate(False)
 
         # ___________________________ GAME INFO: DETAILS FRAME ______________
 
@@ -255,6 +253,11 @@ class GameDetails(ctk.CTkFrame):
         self.game = game
         self.achievements = achievements
 
+        # cancel any pending resize so it doesn't touch destroyed widgets
+        if self._resize_job:
+            self.after_cancel(self._resize_job)
+            self._resize_job = None
+
         # rebuild the details side of the page for the new game
         self.details_container.destroy()
         self.create_details()
@@ -284,39 +287,44 @@ class GameDetails(ctk.CTkFrame):
         self.cover_label.pack(fill="both", expand=True)
 
     # ______________________________ RESIZE CONTENT ___________________________
-    def resize_content(self, event):
+    def on_info_resize(self, event):
 
-        available_width = self.details_container._parent_canvas.winfo_width()
+        # only resize once the window has stopped changing for 50 ms
+        if self._resize_job:
+            self.after_cancel(self._resize_job)
 
-        # leave room for padding between the cover and text
-        content_width = max(0, available_width - 80)
+        self._resize_job = self.after(
+            50, lambda w=event.width: self.apply_resize(w)
+        )
 
-        # calculate responsive widths
-        cover_width = max(180, int(content_width * 0.45))
-        text_width = max(180, content_width - cover_width)
+    def apply_resize(self, frame_width):
+        self._resize_job = None
 
-        # update text wrapping
-        if hasattr(self, "title_label"):
-            self.title_label.configure(wraplength=text_width)
+        # event.width is in real screen pixels, but CustomTkinter scales
+        # image sizes, wraplengths and padding by the display scaling,
+        # so convert back to CustomTkinter's units first
+        scale = self._get_widget_scaling()
+        frame_width = frame_width / scale
 
-        if hasattr(self, "description_label"):
-            self.description_label.configure(wraplength=text_width)
+        # 4 x padx=20 from the grid, so 80 pixels of padding in total
+        usable = frame_width - 80
+        cover_width = max(150, int(usable * 0.45))
+        text_width = max(150, usable - cover_width - 10)
 
-        # Update the cover image
-        if (
-            hasattr(self, "game")
-            and self.game
-            and hasattr(self, "cover_label")
-        ):
+        # update text wrapping (skip widgets that no longer exist)
+        for name in ("title_label", "description_label"):
+            label = getattr(self, name, None)
+            if label is not None and label.winfo_exists():
+                label.configure(wraplength=text_width)
+
+        # update the cover image
+        cover = getattr(self, "cover_label", None)
+        if self.game and cover is not None and cover.winfo_exists():
             picture = get_cover(self.game, width=cover_width)
 
             if picture is not None:
-                self.cover_label.configure(image=picture)
-                self.cover_label.image = picture
-
-                self.game_cover_frame.configure(
-                    width=cover_width, height=picture._size[1]
-                )
+                cover.configure(image=picture)
+                cover.image = picture
 
     # ______________________________ GAME INFO ______________________________
 
@@ -332,9 +340,9 @@ class GameDetails(ctk.CTkFrame):
         self.title_label = ctk.CTkLabel(
             self.game_details_frame,
             text=self.game.name,
-            font=(theme.FONT_FAMILY, 50, "bold"),
+            font=(theme.FONT_FAMILY, 36, "bold"),
             text_color=theme.TEXT,
-            wraplength=TEXT_WIDTH,
+            wraplength=300,
             justify="left",
         )
         self.title_label.pack(anchor="w", pady=(10, 5))
@@ -345,7 +353,7 @@ class GameDetails(ctk.CTkFrame):
             text=description or "No description available.",
             font=(theme.FONT_FAMILY, 16),
             text_color=theme.TEXT_FADED,
-            wraplength=TEXT_WIDTH,
+            wraplength=300,
             justify="left",
         )
         self.description_label.pack(anchor="w", pady=(20, 20))
@@ -402,7 +410,7 @@ class GameDetails(ctk.CTkFrame):
             text_color=theme.TEXT_DIM,
         )
         self.progress_label.grid(
-            row=0, column=1, sticky="w", padx=40, pady=(0, 5)
+            row=0, column=1, sticky="w", padx=20, pady=(0, 5)
         )
 
         # show the achievement completion percentage, or N/A if the game
@@ -420,7 +428,7 @@ class GameDetails(ctk.CTkFrame):
             font=(theme.FONT_FAMILY, 26, "bold"),
             text_color=theme.TEXT,
         )
-        self.progress_percent.grid(row=1, column=1, padx=30)
+        self.progress_percent.grid(row=1, column=1, padx=20)
 
         # ___________________ STATISTICS: LAST PLAYED _______________________
 
@@ -432,7 +440,7 @@ class GameDetails(ctk.CTkFrame):
             text_color=theme.TEXT_DIM,
         )
         self.last_played_label.grid(
-            row=0, column=2, sticky="w", padx=40, pady=(0, 5)
+            row=0, column=2, sticky="w", padx=20, pady=(0, 5)
         )
 
         # LAST PLAYED DATE
@@ -599,7 +607,7 @@ class GameDetails(ctk.CTkFrame):
 COVER_WIDTH = 600
 
 # long titles and descriptions wrap onto a new line at this width
-TEXT_WIDTH = 600
+TEXT_WIDTH = 500
 
 # how many achievement cards are added at a time
 CARDS_PER_PAGE = 50
