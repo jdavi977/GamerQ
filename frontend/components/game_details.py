@@ -131,6 +131,8 @@ class GameDetails(ctk.CTkFrame):
 
         self.game_info_frame.grid_columnconfigure(1, weight=1)
 
+        self.details_container.bind("<Configure>", self.resize_content)
+
         # ___________________________ GAME INFO: COVER FRAME ________________
         self.game_cover_frame = ctk.CTkFrame(
             self.game_info_frame,
@@ -157,7 +159,7 @@ class GameDetails(ctk.CTkFrame):
 
         # put game details in the second column of the game info frame
         self.game_details_frame.grid(
-            row=0, column=1, padx=(20, 20), pady=(20, 20)
+            row=0, column=1, padx=(20, 20), pady=(20, 20), sticky="nsew"
         )
 
         # ___________________________ ACHIEVEMENTS FRAME ____________________
@@ -267,6 +269,41 @@ class GameDetails(ctk.CTkFrame):
 
         # put the cover in the middle of the cover frame
         self.cover_label.pack(fill="both", expand=True)
+
+    # ______________________________ RESIZE CONTENT ___________________________
+    def resize_content(self, event):
+
+        available_width = event.width
+
+        # leave room for padding between the cover and text
+        content_width = max(0, available_width - 80)
+
+        # calculate responsive widths
+        cover_width = max(180, int(content_width * 0.45))
+        text_width = max(180, content_width - cover_width)
+
+        # update text wrapping
+        if hasattr(self, "title_label"):
+            self.title_label.configure(wraplength=text_width)
+
+        if hasattr(self, "description_label"):
+            self.description_label.configure(wraplength=text_width)
+
+        # Update the cover image
+        if (
+            hasattr(self, "game")
+            and self.game
+            and hasattr(self, "cover_label")
+        ):
+            picture = get_cover(self.game, width=cover_width)
+
+            if picture is not None:
+                self.cover_label.configure(image=picture)
+                self.cover_label.image = picture
+
+                self.game_cover_frame.configure(
+                    width=cover_width, height=picture._size[1]
+                )
 
     # ______________________________ GAME INFO ______________________________
 
@@ -577,7 +614,7 @@ def format_date(timestamp):
     return datetime.fromtimestamp(timestamp).strftime("%b %d, %Y")
 
 
-def get_cover(game):
+def get_cover(game, width=COVER_WIDTH):
     # return the game's cover as an image, or None if it can't be loaded
     if not game.cover_url:
         return None
@@ -598,8 +635,8 @@ def get_cover(game):
 
     # keep the same shape as the original image
     image = covers[game.app_id]
-    height = round(COVER_WIDTH * image.height / image.width)
-    return ctk.CTkImage(image, size=(COVER_WIDTH, height))
+    height = round(width * image.height / image.width)
+    return ctk.CTkImage(image, size=(width, height))
 
 
 # ___________________________ Standalone Test _______________________________
