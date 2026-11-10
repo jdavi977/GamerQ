@@ -111,9 +111,15 @@ class GameDetails(ctk.CTkFrame):
     def create_details(self):
 
         # ___________________________ DETAILS CONTAINER _____________________
-        self.details_container = ctk.CTkFrame(
-            self, fg_color="transparent", corner_radius=10
+        self.details_container = ctk.CTkScrollableFrame(
+            self,
+            fg_color="transparent",
+            corner_radius=10,
+            scrollbar_button_color=theme.CARD_BORDER,
+            scrollbar_button_hover_color=theme.BLUE,
         )
+
+        self.details_container._scrollbar.configure(width=8)
 
         # position container on the page
         self.details_container.pack(
@@ -131,7 +137,9 @@ class GameDetails(ctk.CTkFrame):
 
         self.game_info_frame.grid_columnconfigure(1, weight=1)
 
-        self.details_container.bind("<Configure>", self.resize_content)
+        self.details_container._parent_canvas.bind(
+            "<Configure>", self.resize_content, add="+"
+        )
 
         # ___________________________ GAME INFO: COVER FRAME ________________
         self.game_cover_frame = ctk.CTkFrame(
@@ -171,10 +179,15 @@ class GameDetails(ctk.CTkFrame):
             corner_radius=10,
         )
 
+        # sets achivement frame to 400 pixels
+        self.achievements_frame.configure(height=400)
+
         # put achievements frame below the game info frame
         self.achievements_frame.pack(
-            fill="both", expand=True, padx=20, pady=(0, 20)
+            fill="x", expand=False, padx=20, pady=(0, 20)
         )
+
+        self.achievements_frame.pack_propagate(False)
 
         # ACHIEVEMENTS LABEL
         self.achievements_label = ctk.CTkLabel(
@@ -273,7 +286,7 @@ class GameDetails(ctk.CTkFrame):
     # ______________________________ RESIZE CONTENT ___________________________
     def resize_content(self, event):
 
-        available_width = event.width
+        available_width = self.details_container._parent_canvas.winfo_width()
 
         # leave room for padding between the cover and text
         content_width = max(0, available_width - 80)
