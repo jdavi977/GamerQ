@@ -111,9 +111,15 @@ class GameDetails(ctk.CTkFrame):
     def create_details(self):
 
         # ___________________________ DETAILS CONTAINER _____________________
-        self.details_container = ctk.CTkFrame(
-            self, fg_color="transparent", corner_radius=10
+        self.details_container = ctk.CTkScrollableFrame(
+            self,
+            fg_color="transparent",
+            corner_radius=10,
+            scrollbar_button_color=theme.CARD_BORDER,
+            scrollbar_button_hover_color=theme.BLUE,
         )
+
+        self.details_container._scrollbar.configure(width=8)
 
         # position container on the page
         self.details_container.pack(
@@ -129,12 +135,18 @@ class GameDetails(ctk.CTkFrame):
         # achievements can be displayed below it
         self.game_info_frame.pack(fill="x", pady=(20, 20))
 
+        self.game_info_frame.grid_columnconfigure(1, weight=1)
+
+        self.details_container._parent_canvas.bind(
+            "<Configure>", self.resize_content, add="+"
+        )
+
         # ___________________________ GAME INFO: COVER FRAME ________________
         self.game_cover_frame = ctk.CTkFrame(
             self.game_info_frame,
-            width=330,
-            height=500,
-            fg_color=theme.PANEL,
+            width=600,
+            height=340,
+            fg_color="transparent",
             corner_radius=10,
         )
 
@@ -155,7 +167,7 @@ class GameDetails(ctk.CTkFrame):
 
         # put game details in the second column of the game info frame
         self.game_details_frame.grid(
-            row=0, column=1, padx=(20, 20), pady=(20, 20)
+            row=0, column=1, padx=(20, 20), pady=(20, 20), sticky="nsew"
         )
 
         # ___________________________ ACHIEVEMENTS FRAME ____________________
@@ -167,10 +179,15 @@ class GameDetails(ctk.CTkFrame):
             corner_radius=10,
         )
 
+        # sets achivement frame to 400 pixels
+        self.achievements_frame.configure(height=400)
+
         # put achievements frame below the game info frame
         self.achievements_frame.pack(
-            fill="both", expand=True, padx=20, pady=(0, 20)
+            fill="x", expand=False, padx=20, pady=(0, 20)
         )
+
+        self.achievements_frame.pack_propagate(False)
 
         # ACHIEVEMENTS LABEL
         self.achievements_label = ctk.CTkLabel(
@@ -264,7 +281,42 @@ class GameDetails(ctk.CTkFrame):
             )
 
         # put the cover in the middle of the cover frame
-        self.cover_label.pack(expand=True)
+        self.cover_label.pack(fill="both", expand=True)
+
+    # ______________________________ RESIZE CONTENT ___________________________
+    def resize_content(self, event):
+
+        available_width = self.details_container._parent_canvas.winfo_width()
+
+        # leave room for padding between the cover and text
+        content_width = max(0, available_width - 80)
+
+        # calculate responsive widths
+        cover_width = max(180, int(content_width * 0.45))
+        text_width = max(180, content_width - cover_width)
+
+        # update text wrapping
+        if hasattr(self, "title_label"):
+            self.title_label.configure(wraplength=text_width)
+
+        if hasattr(self, "description_label"):
+            self.description_label.configure(wraplength=text_width)
+
+        # Update the cover image
+        if (
+            hasattr(self, "game")
+            and self.game
+            and hasattr(self, "cover_label")
+        ):
+            picture = get_cover(self.game, width=cover_width)
+
+            if picture is not None:
+                self.cover_label.configure(image=picture)
+                self.cover_label.image = picture
+
+                self.game_cover_frame.configure(
+                    width=cover_width, height=picture._size[1]
+                )
 
     # ______________________________ GAME INFO ______________________________
 
@@ -544,10 +596,10 @@ class GameDetails(ctk.CTkFrame):
 
 
 # width of the cover image in pixels
-COVER_WIDTH = 310
+COVER_WIDTH = 600
 
 # long titles and descriptions wrap onto a new line at this width
-TEXT_WIDTH = 420
+TEXT_WIDTH = 600
 
 # how many achievement cards are added at a time
 CARDS_PER_PAGE = 50
@@ -575,7 +627,7 @@ def format_date(timestamp):
     return datetime.fromtimestamp(timestamp).strftime("%b %d, %Y")
 
 
-def get_cover(game):
+def get_cover(game, width=COVER_WIDTH):
     # return the game's cover as an image, or None if it can't be loaded
     if not game.cover_url:
         return None
@@ -596,8 +648,8 @@ def get_cover(game):
 
     # keep the same shape as the original image
     image = covers[game.app_id]
-    height = round(COVER_WIDTH * image.height / image.width)
-    return ctk.CTkImage(image, size=(COVER_WIDTH, height))
+    height = round(width * image.height / image.width)
+    return ctk.CTkImage(image, size=(width, height))
 
 
 # ___________________________ Standalone Test _______________________________
