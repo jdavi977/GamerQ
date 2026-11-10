@@ -129,12 +129,14 @@ class GameDetails(ctk.CTkFrame):
         # achievements can be displayed below it
         self.game_info_frame.pack(fill="x", pady=(20, 20))
 
+        self.game_info_frame.grid_columnconfigure(1, weight=1)
+
         # ___________________________ GAME INFO: COVER FRAME ________________
         self.game_cover_frame = ctk.CTkFrame(
             self.game_info_frame,
-            width=320,
-            height=190,
-            fg_color=theme.PANEL,
+            width=600,
+            height=340,
+            fg_color="transparent",
             corner_radius=10,
         )
 
@@ -144,7 +146,7 @@ class GameDetails(ctk.CTkFrame):
         )
 
         # keep the cover frame the same size whatever is put inside it
-        self.game_cover_frame.grid_propagate(False)
+        self.game_cover_frame.pack_propagate(False)
 
         # ___________________________ GAME INFO: DETAILS FRAME ______________
 
@@ -264,7 +266,7 @@ class GameDetails(ctk.CTkFrame):
             )
 
         # put the cover in the middle of the cover frame
-        self.cover_label.pack(expand=True)
+        self.cover_label.pack(fill="both", expand=True)
 
     # ______________________________ GAME INFO ______________________________
 
@@ -544,10 +546,10 @@ class GameDetails(ctk.CTkFrame):
 
 
 # width of the cover image in pixels
-COVER_WIDTH = 310
+COVER_WIDTH = 600
 
 # long titles and descriptions wrap onto a new line at this width
-TEXT_WIDTH = 420
+TEXT_WIDTH = 600
 
 # how many achievement cards are added at a time
 CARDS_PER_PAGE = 50
