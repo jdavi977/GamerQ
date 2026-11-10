@@ -132,8 +132,8 @@ class GameDetails(ctk.CTkFrame):
         # ___________________________ GAME INFO: COVER FRAME ________________
         self.game_cover_frame = ctk.CTkFrame(
             self.game_info_frame,
-            width=330,
-            height=500,
+            width=320,
+            height=190,
             fg_color=theme.PANEL,
             corner_radius=10,
         )
@@ -144,7 +144,7 @@ class GameDetails(ctk.CTkFrame):
         )
 
         # keep the cover frame the same size whatever is put inside it
-        self.game_cover_frame.pack_propagate(False)
+        self.game_cover_frame.grid_propagate(False)
 
         # ___________________________ GAME INFO: DETAILS FRAME ______________
 
