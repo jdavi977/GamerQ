@@ -2,6 +2,8 @@ from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from backend.steam_data_convert import import_lib, import_game_achievements
 from backend.steam_errors import SteamError, SteamErrorCode
+from datetime import datetime, timezone
+
 
 app = FastAPI()
 
@@ -29,6 +31,11 @@ def get_steam_library(steam_id: str):
     warning_message = None
 
     for game in games:
+        # parse through achievements.json (use load_achievement_dates())
+        # make load_achievement_dates use app(id) to find fetched_date based on game
+        # get current date
+        # create if statement that checks if fetched_at > 24 hours compared to current date
+        # make this function inside json_storage
         try:
             import_game_achievements(steam_id, game.app_id)
 
