@@ -28,6 +28,13 @@ GAME_ID = "100"
 
 
 def test_success_returns_steam_json(monkeypatch):
+    """
+    Returns the expected Steam response for retrieving game achievements
+    when Steam responds with 200
+
+    Given: Steam returns 200 with "expected" message
+    Expect: Steam's JSON returned unchanged
+    """
     expected = {
         "playerstats": {
             "achievements": [
@@ -61,6 +68,12 @@ def test_success_returns_steam_json(monkeypatch):
 
 
 def test_403_raises_achievements_unavailable(monkeypatch):
+    """
+    Raise ACHIEVEMENTS_UNAVAILABLE when Steam responds with 403
+
+    Given: Steam returns 403 with "Profile is not public"
+    Expect: SteamError with code ACHIEVEMENTS_UNAVAILABLE
+    """
     message = {
         "playerstats": {"error": "Profile is not public", "success": False}
     }
@@ -77,6 +90,13 @@ def test_403_raises_achievements_unavailable(monkeypatch):
 
 
 def test_400_no_stats_returns_empty_achievements(monkeypatch):
+    """
+    Return playerstats with empty achievements list when
+    Steam responds with 400 and message is "Requested app has no stats"
+
+    Given: Steam returns 400 with "Requested app has no stats"
+    Expect: {"playerstats": {"achievements": []}}
+    """
     expected = {"playerstats": {"achievements": []}}
     message = {
         "playerstats": {
@@ -94,12 +114,19 @@ def test_400_no_stats_returns_empty_achievements(monkeypatch):
 
 
 def test_400_bad_steam_id_raises_invalid_steam_id(monkeypatch):
+    """
+    Raises INVALID_STEAM_ID when Steam responds with 400
+    with any other text body other than "Requested app has no stats"
+
+    Given: Steam returns 400 with any text body
+    Expect: SteamError with code INVALID_STEAM_ID
+    """
 
     def fake_get(url, params, timeout):
         request = httpx.Request("GET", url)
         return httpx.Response(
             400,
-            json="Unknown problem determining WebApi request destination.",
+            text="Unknown problem determining WebApi request destination.",
             request=request,
         )
 
@@ -108,3 +135,46 @@ def test_400_bad_steam_id_raises_invalid_steam_id(monkeypatch):
         retrieve_game_achievements(STEAM_ID, GAME_ID)
 
     assert error.value.code == SteamErrorCode.INVALID_STEAM_ID
+
+
+@pytest.mark.parametrize("status_code", [401, 429, 500, 503])
+def test_other_http_errors_raise_request_failed(monkeypatch, status_code):
+    """
+    Raises REQUEST_FAILED when Steam responds with
+    code 401, 429, 500, 503 with any text body
+
+    Given: Steam returns code 401, 429, 500, 503 with any text body
+    Expect: SteamError with code REQUEST_FAILED
+    """
+
+    def fake_get(url, params, timeout):
+        request = httpx.Request("GET", url)
+        return httpx.Response(
+            status_code,
+            text="message",
+            request=request,
+        )
+
+    monkeypatch.setattr(httpx, "get", fake_get)
+    with pytest.raises(SteamError) as error:
+        retrieve_game_achievements(STEAM_ID, GAME_ID)
+
+    assert error.value.code == SteamErrorCode.REQUEST_FAILED
+
+
+def test_network_error_raises_request_failed(monkeypatch):
+    """
+    Raises REQUEST_FAILED when httpx.ConnectError occurs
+
+    Given: the request fails before Steam answers (httpx.ConnectError raised)
+    Expect: SteamError with code REQUEST_FAILED
+    """
+
+    def fake_get(url, params, timeout):
+        raise httpx.ConnectError("connection error")
+
+    monkeypatch.setattr(httpx, "get", fake_get)
+    with pytest.raises(SteamError) as error:
+        retrieve_game_achievements(STEAM_ID, GAME_ID)
+
+    assert error.value.code == SteamErrorCode.REQUEST_FAILED
