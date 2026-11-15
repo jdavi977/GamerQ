@@ -4,26 +4,32 @@ from backend.completion_classifer import (
 )
 
 
-def test_game_complete():
+def test_all_earned_returns_complete():
     """
-    Tests if classify_game_completion()
-    returns COMPLETE when all achievements are earned.
+    Returns COMPLETE when every achievement is earned
+
+    Given: 10 of 10 achievements earned
+    Expect: CompletionStatus.COMPLETE
     """
     assert classify_game_completion(10, 10) == CompletionStatus.COMPLETE
 
 
-def test_game_likely_complete():
+def test_at_least_80_percent_returns_likely_complete():
     """
-    Tests if classify_game_completion()
-    returns LIKELY_COMPLETE when most achievements are earned.
+    Returns LIKELY_COMPLETE when at least 80% of achievements are earned
+
+    Given: 8 of 10 achievements earned
+    Expect: CompletionStatus.LIKELY_COMPLETE
     """
     assert classify_game_completion(8, 10) == CompletionStatus.LIKELY_COMPLETE
 
 
-def test_game_incomplete():
+def test_under_80_percent_returns_incomplete():
     """
-    Tests if classify_game_completion()
-    returns INCOMPLETE when less than 80% of achievements are earned.
+    Returns INCOMPLETE when less than 80% of achievements are earned
+
+    Given: 2 of 10 achievements earned
+    Expect: CompletionStatus.INCOMPLETE
     """
     assert classify_game_completion(2, 10) == CompletionStatus.INCOMPLETE
 
