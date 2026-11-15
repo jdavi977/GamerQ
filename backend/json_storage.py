@@ -134,6 +134,20 @@ def load_achievements() -> dict[int, list[Achievement]]:
         for game_id, entry in data.items()
     }
 
+def load_achievement_dates(app_id):
+    if not ACHIEVEMENTS_FILE.exists():
+        return {}
+
+    with open(ACHIEVEMENTS_FILE, "r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    return {
+        game_id: [
+            entry.get("fetched_at")
+        ]
+        for game_id, entry in data.items() if game_id == app_id
+    }
+
 
 def load_game_achievements(game_id: int) -> list[Achievement]:
     """
@@ -149,5 +163,13 @@ def load_game_achievements(game_id: int) -> list[Achievement]:
     return load_achievements().get(str(game_id), [])
 
 
-# if __name__ == "__main__":
-#     print(load_achievements())
+if __name__ == "__main__":
+    print(load_achievement_dates("550"))
+    print("--------")
+    print(datetime.now(timezone.utc).isoformat())
+    dt1 = datetime.fromisoformat("2026-11-08T23:26:17.510851+00:00")
+    print(dt1 - datetime.fromisoformat(datetime.now(timezone.utc).isoformat()))
+    print(type(dt1 - datetime.fromisoformat(datetime.now(timezone.utc).isoformat())))
+
+
+
