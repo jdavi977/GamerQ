@@ -378,9 +378,9 @@
     "292030": {
         "app_id": 292030,
         "total_achievements": 78,
-        "earned_achievements": 31,
-        "locked_achievements": 47,
-        "achievement_percentage": 39.74,
+        "earned_achievements": 34,
+        "locked_achievements": 44,
+        "achievement_percentage": 43.59,
         "completion_status": "Incomplete"
     },
     "296470": {
@@ -1166,5 +1166,213 @@
         "locked_achievements": 25,
         "achievement_percentage": 21.88,
         "completion_status": "Incomplete"
+    },
+    "10": {
+        "app_id": 10,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "80": {
+        "app_id": 80,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "100": {
+        "app_id": 100,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "19680": {
+        "app_id": 19680,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "20900": {
+        "app_id": 20900,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "22330": {
+        "app_id": 22330,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "33910": {
+        "app_id": 33910,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "41050": {
+        "app_id": 41050,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "41060": {
+        "app_id": 41060,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "201480": {
+        "app_id": 201480,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "212160": {
+        "app_id": 212160,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "214150": {
+        "app_id": 214150,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "219540": {
+        "app_id": 219540,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "224580": {
+        "app_id": 224580,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "237310": {
+        "app_id": 237310,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "306130": {
+        "app_id": 306130,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "312990": {
+        "app_id": 312990,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "322330": {
+        "app_id": 322330,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "560380": {
+        "app_id": 560380,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "623990": {
+        "app_id": 623990,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "1281930": {
+        "app_id": 1281930,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "1422450": {
+        "app_id": 1422450,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "1507190": {
+        "app_id": 1507190,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "1869590": {
+        "app_id": 1869590,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "2064650": {
+        "app_id": 2064650,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
+    },
+    "2889840": {
+        "app_id": 2889840,
+        "total_achievements": 0,
+        "earned_achievements": 0,
+        "locked_achievements": 0,
+        "achievement_percentage": 0.0,
+        "completion_status": "Manual Review"
     }
 }
