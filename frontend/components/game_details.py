@@ -650,12 +650,14 @@ def get_cover(game, width=COVER_WIDTH):
             response.raise_for_status()
             image = Image.open(BytesIO(response.content)).convert("RGBA")
         except (httpx.HTTPError, OSError):
-            return None
+            image = None
 
         covers[game.app_id] = image
 
     # keep the same shape as the original image
     image = covers[game.app_id]
+    if image is None:
+        return None
     height = round(width * image.height / image.width)
     return ctk.CTkImage(image, size=(width, height))
 

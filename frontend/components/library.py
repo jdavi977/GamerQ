@@ -80,6 +80,15 @@ class LibraryPage(ctk.CTkFrame):
             for game in self.games
         ]
 
+        if not self.cards:
+            ctk.CTkLabel(
+                self.grid_area,
+                text="No games found.\nImport your Steam library first.",
+                font=(FONT, 16),
+                text_color=theme.TEXT_FADED,
+                justify="left",
+            ).grid(row=0, column=0, padx=CARD_GAP_X // 2, sticky="w")
+
         # re-flow the grid whenever the page changes width
         self.bind("<Configure>", self.arrange_cards)
 
