@@ -12,6 +12,13 @@ https://discord.gg/bd3ac3Bfs
 
 https://drive.google.com/drive/u/0/folders/0ANcltx6GIcL1Uk9PVA
 
+# Documentation
+
+The following documents prodive information on both using and developing GamerQ
+
+- [User_Guide](docs/GamerQ%20User%20Manual.md)
+- [Developer_Guide](docs/GamerQ%20Developer%20Guide.md)
+
 # Project Members
 
 Alistaire Sakundiak,
