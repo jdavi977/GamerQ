@@ -2,45 +2,29 @@
 
 # Table of Contents {#table-of-contents}
 
-[Table of Contents](#table-of-contents)
 
-[1\. Introduction](#1.-introduction)
+**Table of Contents**
 
-[2\. Getting Started](#2.-getting-started)
+- [1. Introduction](#1-introduction)
+- [2. Getting Started](#2-getting-started)
+  - [2.1 System requirements for GamerQ](#21-system-requirements-for-gamerq)
+  - [2.2 Installing GamerQ](#22-installing-gamerq)
+  - [2.3 Installing Python](#23-installing-python)
+  - [2.4 Installing Dependencies](#24-installing-dependencies)
+  - [2.5 Configuring the Steam API](#25-configuring-the-steam-api)
+  - [2.6 Running GamerQ](#26-running-gamerq)
+- [3. Using GamerQ](#3-using-gamerq)
+  - [3.1 Importing Your Steam Library](#31-importing-your-steam-library)
+  - [3.2 Using Previously Saved Data](#32-using-previously-saved-data)
+  - [3.3 Browsing Home Page](#33-browsing-home-page)
+  - [3.4 Browsing Library](#34-browsing-library)
+  - [3.5 Browsing View Details Page](#35-browsing-view-details-page)
+  - [3.6 Game Completion Tracking](#36-game-completion-tracking)
+  - [3.7 Game Recommendation System (Work in Progress)](#37-game-recommendation-system-work-in-progress)
+- [4. Troubleshooting and Bug Reporting](#4-troubleshooting-and-bug-reporting)
+  - [4.1 How to Report a Bug](#41-how-to-report-a-bug)
+  - [4.2 Known Bugs and Limitations](#42-known-bugs-and-limitations)
 
-[2.1 System requirements for GamerQ](#2.1-system-requirements-for-gamerq)
-
-[2.2 Installing GamerQ](#2.2-installing-gamerq)
-
-[2.3 Installing Python](#2.3-installing-python)
-
-[2.4 Installing Dependencies](#2.4-installing-dependencies)
-
-[2.5 Configuring the Steam API](#2.5-configuring-the-steam-api)
-
-[2.6 Running GamerQ](#2.6-running-gamerq)
-
-[3\. Using GamerQ](#3.-using-gamerq)
-
-[3.1 Importing Your Steam Library](#3.1-importing-your-steam-library)
-
-[3.2 Using Previously Saved Data](#3.2-using-previously-saved-data)
-
-[3.3 Browsing Home Page](#3.3-browsing-home-page)
-
-[3.4 Browsing Library](#3.4-browsing-library)
-
-[3.5 Browsing View Details Page](#3.5-browsing-view-details-page)
-
-[3.6 Game Completion Tracking](#3.6-game-completion-tracking)
-
-[3.7 Game Recommendation System (Work in Progress)](#3.7-game-recommendation-system-\(work-in-progress\))
-
-[4\. Troubleshooting and Bug Reporting](#4.-troubleshooting-and-bug-reporting)
-
-[4.1 How to Report a Bug](#4.1-how-to-report-a-bug)
-
-[4.2 Known Bugs and Limitations](#4.2-known-bugs-and-limitations)
 
 # 1\. Introduction {#1.-introduction}
 
