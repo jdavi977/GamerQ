@@ -26,7 +26,7 @@
   - [4.2 Known Bugs and Limitations](#42-known-bugs-and-limitations)
 
 
-# 1\. Introduction {#1-introduction}
+# 1\. Introduction
 
 GamerQ is a semi-automatic game backlog and recommendation system, a Python-based desktop application that is designed to assist gamers with tracking their completed games, monitoring game progression, organizing their video game libraries and recommending games to play from their backlog or unowned titles. 
 
@@ -34,9 +34,9 @@ GamerQ currently utilizes Steam integration, allowing users to import their Stea
 
 The goal of GamerQ is to easily help gamers manage their large game collections automatically and to offer suggestions of games that GamerQ believes the gamer would enjoy based on previously completed games.
 
-# 2\. Getting Started {#2-getting-started}
+# 2\. Getting Started
 
-## 2.1 System requirements for GamerQ {#21-system-requirements-for-gamerq}
+## 2.1 System requirements for GamerQ
 
 Prior to installing GamerQ, please make sure that the following criteria are met:
 
@@ -47,7 +47,7 @@ Prior to installing GamerQ, please make sure that the following criteria are met
 * Steam Account: A valid public Steam account  
 * Steam Web API Key: Required to import Steam library data (Currently)
 
-## 2.2 Installing GamerQ {#22-installing-gamerq}
+## 2.2 Installing GamerQ
 
 1. Navigate to the GamerQ GitHub repository.  
 2. Once there select the ‘Code’ button.   
@@ -61,7 +61,7 @@ Alternatively, you can clone the repository instead:
 4. In the Git console use the command  
    1. git clone paste\_link\_here
 
-## 2.3 Installing Python {#23-installing-python}
+## 2.3 Installing Python
 
 Download the required version of Python by visiting this website: [https\://www\.python.org/downloads/](https://www.python.org/downloads/)
 
@@ -71,7 +71,7 @@ Once installed, verify the installation by opening Command Prompt or Windows Pow
 
 A verified result will display the installed version of Python in the terminal
 
-## 2.4 Installing Dependencies {#24-installing-dependencies}
+## 2.4 Installing Dependencies
 
 Open a terminal window, Command Prompt or Windows Powershell, in the folder location of GamerQ.
 
@@ -91,7 +91,7 @@ In the virtual environment, install the required dependencies of GamerQ by typin
 
 * pip install \-r requirements.txt
 
-## 2.5 Configuring the Steam API {#25-configuring-the-steam-api}
+## 2.5 Configuring the Steam API
 
 Please ensure that you have a valid Steam account and are logged in for the following steps
 
@@ -111,7 +111,7 @@ Once completed, save the file
 
 Please Note: Do not share your Steam API key with anyone or commit the .env file to GitHub. GamerQ already ignores committing .env files.
 
-## 2.6 Running GamerQ {#26-running-gamerq}
+## 2.6 Running GamerQ
 
 To run GamerQ, you can use either of the following methods
 
@@ -131,9 +131,9 @@ Alternatively,
 
 Please Note: GamerQ automatically starts a local FastAPI backend as a startup process and automatically closes it once the application is closed.
 
-# 3\. Using GamerQ {#3-using-gamerq}
+# 3\. Using GamerQ
 
-## 3.1 Importing Your Steam Library {#31-importing-your-steam-library}
+## 3.1 Importing Your Steam Library
 
 When GamerQ initially launches:
 
@@ -145,7 +145,7 @@ When GamerQ initially launches:
 4. Wait for GamerQ to retrieve your Steam Library data  
 5. Once done, GamerQ will automatically proceed to the main application
 
-## 3.2 Using Previously Saved Data {#32-using-previously-saved-data}
+## 3.2 Using Previously Saved Data
 
 If you have previously imported Steam Data in GamerQ or want to test GamerQ without a Steam API key:
 
@@ -153,7 +153,7 @@ If you have previously imported Steam Data in GamerQ or want to test GamerQ with
 2. Select Use Saved Data  
 3. GamerQ will load its existing data without performing the library import
 
-## 3.3 Browsing Home Page {#33-browsing-home-page}
+## 3.3 Browsing Home Page
 
 Once GamerQ has finished importing and loading the data, you will be placed into the Home Page screen.
 
@@ -169,7 +169,7 @@ This page shows the following:
   * Displays the total playtime of all six games.  
   * Displays the individual playtime of each game.
 
-## 3.4 Browsing Library {#34-browsing-library}
+## 3.4 Browsing Library
 
 The Library Page page displays all games imported from the user’s Steam library, organized alphabetically by game title.
 
@@ -181,7 +181,7 @@ Each game is displayed in an individual card containing the following informatio
 
 Users can select View Details for each game to access that game’s additional information.
 
-## 3.5 Browsing View Details Page {#35-browsing-view-details-page}
+## 3.5 Browsing View Details Page
 
 GamerQ provides an individual details page for each game in the user’s Steam library. The information displayed on this page is dependent on the Steam data available for each game.
 
@@ -214,7 +214,7 @@ The View Details page displays the following information:
   * Displays the user’s Steam library in alphabetical order.  
   * Allows users to select a game from the list to view its details without returning to the Home Page or Library Page.
 
-## 3.6 Game Completion Tracking {#36-game-completion-tracking}
+## 3.6 Game Completion Tracking
 
 GamerQ automatically tracks game completion based on the user’s unlocked achievements for each game.
 
@@ -235,7 +235,7 @@ Users will also be able to manually change a game’s completion status if they 
 
 When a user manually selects a completion status, it will override GamerQ’s calculated status. If no manual status is selected, GamerQ will continue displaying the automatically calculated status.
 
-## 3.7 Game Recommendation System (Work in Progress) {#37-game-recommendation-system-(work-in-progress)}
+## 3.7 Game Recommendation System (Work in Progress)
 
 GamerQ provides personalized game recommendations based on the user’s completed games and their associated genres. The application compares the genres of completed games to identify other games the user may enjoy.  
    
@@ -244,7 +244,7 @@ GamerQ is designed to display five recommended games on the Home Page:
 * Games in the User’s Library: If the user has incomplete games, three recommendations will be selected from their existing Steam library to encourage users to explore their backlog.  
 * Games Outside the User’s LIbrary: Two recommendations will be selected from games the user does not currently own, allowing them to discover new titles.
 
-# 4\. Troubleshooting and Bug Reporting {#4-troubleshooting-and-bug-reporting}
+# 4\. Troubleshooting and Bug Reporting
 
 | Issues | Cause | Potential Solution |
 | :---- | :---- | :---- |
@@ -257,12 +257,12 @@ GamerQ is designed to display five recommended games on the Home Page:
 | Game cover images fail to load | Poor network connection or an image retrieval error | Check internet if that's the issue, and/or restart GamerQ as it could be a cosmetic error |
 | GamerQ application displays unexpected information | Incomplete or unavailable Steam game data | Verify the information available through Steam and refer to the Known Bugs and Limitations section |
 
-## 4.1 How to Report a Bug {#41-how-to-report-a-bug}
+## 4.1 How to Report a Bug
 
 Bug Report Template  
 [https\://github.com/MRU-COMP3504-F2026/GamerQ/issues](https://github.com/MRU-COMP3504-F2026/GamerQ/issues) \-\> New Issue \-\> Bug Report 
 
-## 4.2 Known Bugs and Limitations {#42-known-bugs-and-limitations}
+## 4.2 Known Bugs and Limitations
 
 Current limitations of GamerQ to consider are the following:
 
