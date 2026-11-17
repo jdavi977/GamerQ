@@ -1,14 +1,50 @@
-**GAMERQ DEVELOPER GUIDE**
+# GAMERQ DEVELOPER GUIDE
 
-**1\. Introduction**  
-This guide is intended to provide information to developers who wish to contribute to GamerQ’s development
+# Table of Contents {#table-of-contents}
 
-GamerQ has been developed using Python along with CustomTkinter, FastAPI and uvicorn. The application uses the frontend components to communicate with the backend that primarily handles the game retrieval data, processing and other tasks.
+[Table of Contents](#table-of-contents)
 
-Before further involvement, developers should understand the project structure, testing, and contributions before making any changes to GamerQ
+[1\. Introduction](#1.-introduction)
 
-**2\. Getting Started**  
-**2.1 Obtaining the source code**
+[2\. Getting Started](#2.-getting-started)
+
+[2.1 Obtaining the source code](#2.1-obtaining-the-source-code)
+
+[2.2 Project Directory Structure](#2.2-project-directory-structure)
+
+[2.3 Folder Descriptions](#2.3-folder-descriptions)
+
+[2.4 Building and Setting Up GamerQ](#2.4-building-and-setting-up-gamerq)
+
+[3\. Testing GamerQ](#3.-testing-gamerq)
+
+[3.1 Automated Testing](#3.1-automated-testing)
+
+[3.2 Manual Testing](#3.2-manual-testing)
+
+[3.3 Adding New Tests](#3.3-adding-new-tests)
+
+[4\. Contribution Workflow](#4.-contribution-workflow)
+
+[5\. Building a Release](#5.-building-a-release)
+
+[5.1 Before Making a Release](#5.1-before-making-a-release)
+
+[5.2 Making the Release](#5.2-making-the-release)
+
+[5.3 Checking the Release](#5.3-checking-the-release)
+
+# 1\. Introduction {#1.-introduction}
+
+This guide is intended to provide information to developers who wish to contribute to GamerQ’s development.
+
+GamerQ has been developed using Python along with [CustomTkinter](https://customtkinter.tomschimansky.com/), [FastAPI](https://fastapi.tiangolo.com/) and [Uvicorn](https://uvicorn.dev/). The application uses the frontend components to communicate with the backend that primarily handles the game retrieval data, processing and other tasks.
+
+Before further involvement, developers should understand the project structure, testing, and contributions before making any changes to GamerQ.
+
+# 2\. Getting Started {#2.-getting-started}
+
+## 2.1 Obtaining the source code {#2.1-obtaining-the-source-code}
 
 GamerQ’s source code is both hosted and available on GitHub
 
@@ -20,11 +56,11 @@ To retrieve the source code:
    1. git clone [https\://github.com/MRU-COMP3504-F2026/GamerQ.git](https://github.com/MRU-COMP3504-F2026/GamerQ.git)  
 4. Locate the directory where GamerQ was cloned
 
-**2.2 Project Directory Structure**
+## 2.2 Project Directory Structure {#2.2-project-directory-structure}
 
 The following is a directory layout of GamerQ. This should mirror an up-to-date version of GamerQ from the repository
 
-* GamerQ  
+* GamerQ   
   * .github/workflows  
   * Backend  
     * Api\_server.py  
@@ -44,11 +80,11 @@ The following is a directory layout of GamerQ. This should mirror an up-to-date 
   * Frontend  
     * Components  
       * Game\_details.py  
-      * [home.py](http://home.py)  
-      * [Libraries.py](http://Libraries.py)  
+      * home.py  
+      * Libraries.py  
       * Reusable\_elements.py  
       * theme.py  
-    * [app.py](http://app.py)  
+    * app.py  
     * start\_ui.py  
   * Tests  
     * Backend  
@@ -58,13 +94,27 @@ The following is a directory layout of GamerQ. This should mirror an up-to-date 
       * test\_storage.py  
   * .gitignore  
   * .pre-commit-config.yaml  
-  * [README.md](http://README.md)  
-  * [main.py](http://main.py)  
+  * README.md  
+  * main.py  
   * Pyporject.toml  
   * Requirements.txt  
   * .env \- This file is required to import Steam library Data. See User Manual for more details
 
-**2.3 Building and Setting Up GamerQ**
+## 2.3 Folder Descriptions {#2.3-folder-descriptions}
+
+| Folder | Description |
+| :---- | :---- |
+| GamerQ/ | Root folder that has readme, config files, and main script to launch GamerQ |
+| backend/ | Backend logic including Steam API integration, data processing and completion classifier |
+| frontend/ | Contains the main application interface and the Import Screen |
+| frontend/components | Contains UI components such as Home Page, View Details Page, Library Screen and reusable UI elements  |
+| tests | Automated testing used for verifying GamerQ’s functionality |
+| tests/backend | Automated testing used for verifying GamerQ’s backend functionality |
+| data | Contains JSON files that stores Library data and completion statuses |
+| data/achievements | Contains JSON file for testing achievement functions |
+| docs/ | Contains user manual, developer guide and other documentation |
+
+## 2.4 Building and Setting Up GamerQ {#2.4-building-and-setting-up-gamerq}
 
 1. Install Python 3.11 or 3.13  
 2. Clone GamerQ repository  
@@ -78,29 +128,29 @@ The following is a directory layout of GamerQ. This should mirror an up-to-date 
 7. Configure the .env file  
    1. See the User Manual for more information/instructions  
 8. Start GamerQ  
-   1. In a terminal window type the following command: python [main.py](http://main.py)
+   1. In a terminal window type the following command: python main.py
 
-**3\. Testing GamerQ**
+# 3\. Testing GamerQ {#3.-testing-gamerq}
 
 Before submitting changes to GamerQ, developers should create and run tests to verify that their changes function as intended and do not negatively affect existing functionality of the application.
 
 Developers are encouraged to utilize both Automated and Manual testing.
 
-**3.1 Automated Testing**
+## 3.1 Automated Testing {#3.1-automated-testing}
 
-GamerQ uses pytest as its automated testing framework.
+GamerQ uses [pytest](https://docs.pytest.org/en/stable/) as its automated testing framework.
 
 To run the automated tests:
 
 1. Open a terminal in the GamerQ project directory.  
-2. Ensure that the virtual environment is activated and all required dependencies are installed. Instructions on how to do this can be found in the [README.md](http://README.md).  
+2. Ensure that the virtual environment is activated and all required dependencies are installed. Instructions on how to do this can be found in the README.md.  
 3. Execute the following command in the terminal: python \-m pytest or py \-m pytest
 
 Automated tests should cover core components of GamerQ, including, but not limited to, game data processing, completion status calculations, and completion status classification.
 
 Wherever possible, developers should use mock data to simulate Steam API responses as opposed to making unnecessary requests to the live Steam API. This allows tests to run consistently without relying on external services.
 
-**3.2 Manual Testing**
+## 3.2 Manual Testing {#3.2-manual-testing}
 
 Developers should manually test the application to verify its primary features function as intended.
 
@@ -115,7 +165,7 @@ To perform manual testing:
 
 Any issues discovered during testing should be documented in the project’s GitHub issue tracker.
 
-**3.3 Adding New Tests**
+## 3.3 Adding New Tests {#3.3-adding-new-tests}
 
 Tests use pytest and live in \`tests/\`
 
@@ -137,7 +187,7 @@ Rules:
 
 To check your test: run \`pytest tests/backend/test\_module.py \-v\`.
 
-**4\. Contribution Workflow**
+# 4\. Contribution Workflow {#4.-contribution-workflow}
 
 For contributing to GamerQ’s development, please follow and adhere to the procedure listed below: 
 
@@ -154,10 +204,11 @@ For contributing to GamerQ’s development, please follow and adhere to the proc
       2. In the event that an Issue was forgotten to be closed, manually locate the issue and close it  
 8. Resolve any outstanding comments or merge conflicts prior to merging on to the main branch
 
-**5\. Building a Release**  
+# 5\. Building a Release {#5.-building-a-release}
+
 A release of GamerQ is just a tagged version of the main branch on GitHub. We don’t have anything set up to do this automatically. CI only runs the tests, so all of the steps below have to be done by hand.
 
-**5.1 Before Making a Release**
+## 5.1 Before Making a Release {#5.1-before-making-a-release}
 
 1. Merge all finished pull request into main and make sure the tests pass on GitHub  
 2. Choose a version number in the format: vX.Y.Z:  
@@ -168,7 +219,8 @@ A release of GamerQ is just a tagged version of the main branch on GitHub. We do
 3. Update the User Manual and Developer Guide so they match the current version. Mark any unfinished features as Work in Progress.  
    
 
-**5.2 Making the Release**  
+## 5.2 Making the Release {#5.2-making-the-release}
+
 Run the following commands from the GamerQ folder, replacing XYZ with your version number:
 
 git checkout main  
@@ -178,7 +230,8 @@ git push origin vX.Y.Z
 
 Next, go to the GamerQ page on GitHub and click “Releases”, then “Draft a new release”. Pick the tag you just made with the commands above, write a few notes about what changes and click “Publish release”.
 
-**5.3 Checking the Release**  
+## 5.3 Checking the Release {#5.3-checking-the-release}
+
 Once the release is published, check that it works:
 
 1. Download the release into a new folder, set it up using the steps in section 2.3 and run “python \-m pytest”  
