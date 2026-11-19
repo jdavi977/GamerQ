@@ -19,7 +19,7 @@ def import_games(steam_id_entry, status_label, loading_bar, import_button, saved
     )
 
     #display loading bar
-    loading_bar.pack(pady = 10, before = import_button)
+    loading_bar.pack(fill="x", pady=(8, 0))
     loading_bar.start()
 
     import_button.configure(state = 'disabled')
