@@ -103,7 +103,7 @@ The following is a directory layout of GamerQ. This should mirror an up-to-date 
 
 ## 2.4 Building and Setting Up GamerQ
 
-1. Install Python 3.11 or 3.13  
+1. Install Python 3.13.1  
 2. Clone GamerQ repository  
 3. Locate where GamerQ has been cloned  
 4. Create a virtual environment in the GamerQ directory  
