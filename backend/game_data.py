@@ -10,6 +10,7 @@ class Game(BaseModel):
     description: str | None = None
     cover_url: str | None = None
     last_played: int | None = None
+    genres: list[str] = []
 
 
 class Achievement(BaseModel):
