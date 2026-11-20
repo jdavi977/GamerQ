@@ -41,7 +41,7 @@ The goal of GamerQ is to easily help gamers manage their large game collections 
 Prior to installing GamerQ, please make sure that the following criteria are met:
 
 * Operating System: Windows 11  
-* Installed Python Version: 3.11  
+* Installed Python Version: 3.13.1  
 * Git/GitHub Desktop: Only required if you are cloning the repository  
 * Internet Connection: Necessary for retrieving library data from Steam  
 * Steam Account: A valid public Steam account  
