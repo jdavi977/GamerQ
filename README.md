@@ -1,8 +1,8 @@
 # Current Release
 
-**v0.1.1**: P8 release 
+**v0.1.2**: P8 release 
 
-https://github.com/MRU-COMP3504-F2026/GamerQ/tree/v0.1.1
+https://github.com/MRU-COMP3504-F2026/GamerQ/tree/v0.1.2
 
 # Communication Channel
 
