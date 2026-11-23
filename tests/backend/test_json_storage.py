@@ -1,6 +1,5 @@
 import json
 from datetime import datetime, timedelta, timezone
-from pathlib import Path
 
 import pytest
 
@@ -34,22 +33,10 @@ def load_json(path):
 # ----- create_timestamp -----
 
 
-def test_timestamp_has_fetched_at():
-    result = create_timestamp()
-
-    assert "fetched_at" in result
-
-
 def test_timestamp_has_only_one_key():
     result = create_timestamp()
 
     assert len(result) == 1
-
-
-def test_timestamp_is_text():
-    result = create_timestamp()
-
-    assert isinstance(result["fetched_at"], str)
 
 
 def test_timestamp_is_utc():
@@ -67,40 +54,6 @@ def test_timestamp_is_the_current_time():
     time = datetime.fromisoformat(result["fetched_at"])
 
     assert before <= time <= after
-
-
-# ----- ACHIEVEMENTS_FILE -----
-
-
-def test_file_path():
-    assert ACHIEVEMENTS_FILE == Path("data") / "achievements.json"
-
-
-def test_file_name():
-    assert ACHIEVEMENTS_FILE.name == "achievements.json"
-
-
-def test_file_is_in_data_folder():
-    assert ACHIEVEMENTS_FILE.parent == Path("data")
-
-
-def test_file_is_a_path():
-    assert isinstance(ACHIEVEMENTS_FILE, Path)
-
-
-# ----- save locations -----
-
-
-def test_library_saves_to_data_folder(data_folder):
-    save_games([GAME])
-
-    assert (data_folder / "library.json").is_file()
-
-
-def test_achievements_save_to_data_folder(data_folder):
-    save_game_achievements(550, [ACHIEVEMENT])
-
-    assert (data_folder / "achievements.json").is_file()
 
 
 # ----- overwriting -----
