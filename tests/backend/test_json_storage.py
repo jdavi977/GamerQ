@@ -8,6 +8,8 @@ from backend.json_storage import (
     ACHIEVEMENTS_FILE,
     LIBRARY_FILE,
     create_timestamp,
+    load_game_achievements,
+    load_library,
     save_game_achievements,
     save_games,
 )
@@ -103,15 +105,22 @@ def test_achievement_file_has_fetched_at(data_folder):
 def test_saved_library_loads_back_into_games(data_folder):
     save_games([GAME])
 
-    games = [Game(**game) for game in load_json(LIBRARY_FILE)["games"]]
+    assert load_library() == [GAME]
 
-    assert games == [GAME]
+
+def test_load_library_returns_empty_list_when_no_file(data_folder):
+    assert load_library() == []
 
 
 def test_saved_achievements_load_back_into_achievements(data_folder):
     save_game_achievements(550, [ACHIEVEMENT])
 
-    saved = load_json(ACHIEVEMENTS_FILE)["550"]["achievements"]
-    achievements = [Achievement(**achievement) for achievement in saved]
+    assert load_game_achievements(550) == [ACHIEVEMENT]
 
-    assert achievements == [ACHIEVEMENT]
+
+def test_load_game_achievements_returns_empty_list_for_unknown_game(
+    data_folder,
+):
+    save_game_achievements(550, [ACHIEVEMENT])
+
+    assert load_game_achievements(10) == []
