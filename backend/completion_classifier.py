@@ -2,6 +2,8 @@ import json
 from enum import Enum
 from pathlib import Path
 
+MANUAL_STATUS_FILE = Path("data/manual_status.json")
+
 
 class CompletionStatus(str, Enum):
     COMPLETE = "Complete"
@@ -103,13 +105,59 @@ def save_completion_result(
         json.dump(saved_results, file, indent=4)
 
 
-def set_manual_status(app_id, status):
-    pass
+def load_manual_status():
+    """
+    Returns the saved manual sataus file,
+    or an empty dict if there is none
+    """
+    if not MANUAL_STATUS_FILE.exists():
+        return {}
+    with open(MANUAL_STATUS_FILE, "r", encoding="utf-8") as file:
+        try:
+            return json.load(file)
+        except json.JSONDecodeError:
+            return {}
+
+
+def save_manual_status(data):
+    """Writes the manual status dict to the file"""
+    MANUAL_STATUS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    with open(MANUAL_STATUS_FILE, "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=4)
+
+
+def set_manual_status(app_id, status: str):
+    """
+    Sets a manual completion status for a game to manual_staus.json
+
+    Args:
+        app_id: The Steam app ID of the game
+        status: The completion status to save
+    """
+    data = load_manual_status()
+    if str(app_id) not in data:
+        data[str(app_id)] = {"manual_completion": status}
+        save_manual_status(data)
+    else:
+        data = {app_id: {"manual_completion": status}}
+        save_manual_status(data)
 
 
 def clear_manual_status(app_id):
+    # check if game is in file
+    # if game is in file, remove game id, return
+    # if game is not, return
     pass
 
 
 def get_status(app_id):
+    # check if `data/manual_status.json` exists,
+    #  if does, check if game is in file
+    # if game is in file, return "complete"
+    # if game is not in file, check `data/completion_status.json`
+    # and get "completion_status"
+    # return "completion_status"
     pass
+
+
+set_manual_status(510, "Complete")
