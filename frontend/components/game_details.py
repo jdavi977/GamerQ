@@ -6,7 +6,7 @@ import customtkinter as ctk
 import httpx
 from PIL import Image
 
-from backend.completion_classifer import process_game_completion
+from backend import completion_classifier
 from backend.json_storage import load_game_achievements, load_library
 
 from . import theme
@@ -331,7 +331,11 @@ class GameDetails(ctk.CTkFrame):
     def show_info(self):
 
         # get the progress and completion status from the backend
-        result = process_game_completion(self.game.app_id, self.achievements)
+        result = completion_classifier.process_game_completion(
+            self.game.app_id, self.achievements
+        )
+
+        #
 
         # the store text can contain codes like &quot; so convert them
         description = unescape(self.game.description or "")
