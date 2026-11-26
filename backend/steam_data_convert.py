@@ -2,7 +2,7 @@ import httpx
 from backend.steam_api import retrieve_owned_games, retrieve_game_achievements
 from backend.game_data import Game, Achievement
 from backend.json_storage import save_games, save_game_achievements
-from backend.completion_classifer import (
+from backend.completion_classifier import (
     process_game_completion,
     save_completion_result,
 )

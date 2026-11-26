@@ -1,4 +1,4 @@
-from backend.completion_classifer import (
+from backend.completion_classifier import (
     classify_game_completion,
     CompletionStatus,
 )

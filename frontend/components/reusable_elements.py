@@ -9,7 +9,7 @@ import customtkinter as ctk
 import httpx
 from PIL import Image, ImageDraw, ImageOps, ImageTk
 
-from backend.completion_classifer import calc_achievement_progress
+from backend.completion_classifier import calc_achievement_progress
 from frontend.components import theme
 
 FONT = theme.FONT_FAMILY
