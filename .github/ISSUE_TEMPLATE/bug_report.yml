@@ -1,0 +1,146 @@
+name: Bug Report
+description: Report something in GamerQ that isn't working as expected.
+title: "[BUG] <SCREEN> – <short summary of the problem>"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug! Please keep it to **one bug per report**.
+        First check the [known bugs](https://github.com/MRU-COMP3504-F2026/GamerQ/issues?q=is%3Aissue+label%3Abug) to avoid duplicates.
+
+        **Title:** Be short and specific, e.g. `[BUG] Library – Game covers do not load after importing`.
+
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and this bug has not been reported yet.
+          required: true
+        - label: I was able to reproduce this bug at least once more after first seeing it.
+          required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Briefly describe when and how the bug happens. Use keywords (screen names, feature names) so others can find this issue.
+      placeholder: When I import a Steam library with 200+ games, the Library page shows no cover images.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: screen
+    attributes:
+      label: Where did it happen?
+      description: Which part of GamerQ were you using?
+      options:
+        - Steam ID entry / Library import
+        - Home page
+        - Library page
+        - Game Details page
+        - Achievements
+        - Application startup
+        - Other (describe in Description)
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: A numbered list someone with no context can follow, starting from launching the app.
+      placeholder: |
+        1. Run `python main.py`
+        2. Enter Steam ID `7656119XXXXXXXXXX` and press Import
+        3. Click "View Details" on any game
+        4. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+      description: What actually happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: reproducibility
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Only happened once
+    validations:
+      required: true
+
+  - type: textarea
+    id: visual-proof
+    attributes:
+      label: Screenshots or screen recording
+      description: Drag and drop images or videos here. Annotate them if it helps show the problem.
+
+  - type: input
+    id: os
+    attributes:
+      label: Operating system and version
+      placeholder: e.g. Windows 11 23H2, macOS 14.5
+    validations:
+      required: true
+
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+      description: Output of `python --version`
+      placeholder: e.g. Python 3.13.1
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: GamerQ branch / commit
+      description: Output of `git rev-parse --short HEAD`, or the branch name you ran
+      placeholder: e.g. main @ 9364e6a
+
+  - type: dropdown
+    id: steam-privacy
+    attributes:
+      label: Steam profile visibility
+      description: Steam only shares games and achievements for public profiles, so this affects what GamerQ can load.
+      options:
+        - Profile and game details are public
+        - Profile or game details are private / friends-only
+        - Not sure
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: How badly does this affect using GamerQ?
+      options:
+        - Critical – app crashes or a core feature cannot be used
+        - Major – a feature works incorrectly, no easy workaround
+        - Minor – a feature works incorrectly but there is a workaround
+        - Trivial – cosmetic issue (typo, alignment, colours)
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Anything else that might help (e.g. size of your Steam library, network issues, a specific game that triggers it).

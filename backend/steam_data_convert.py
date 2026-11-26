@@ -1,9 +1,11 @@
 import httpx
-import time
 from backend.steam_api import retrieve_owned_games, retrieve_game_achievements
 from backend.game_data import Game, Achievement
 from backend.json_storage import save_games, save_game_achievements
-from backend.completion_classifer import process_game_completion, save_completion_result
+from backend.completion_classifer import (
+    process_game_completion,
+    save_completion_result,
+)
 
 
 def import_lib(steam_id: str):
@@ -18,7 +20,7 @@ def import_lib(steam_id: str):
         details = {}
 
         if not store_rate_limited:
-            details = retrieve_game_details(x['appid'])
+            details = retrieve_game_details(x["appid"])
 
             if details is None:
                 store_rate_limited = True
@@ -30,9 +32,9 @@ def import_lib(steam_id: str):
             platform="steam",
             playtime=x.get("playtime_forever", 0),
             icon_url=x.get("img_icon_url"),
-            description = details.get('short_description'),
-            cover_url = details.get('header_image'),
-            last_played = x.get('rtime_last_played')
+            description=details.get("short_description"),
+            cover_url=details.get("header_image"),
+            last_played=x.get("rtime_last_played"),
         )
 
         games.append(game)
@@ -40,6 +42,7 @@ def import_lib(steam_id: str):
     save_games(games)
 
     return games
+
 
 def retrieve_game_details(app_id: int):
     url = "https://store.steampowered.com/api/appdetails"
@@ -70,7 +73,7 @@ def retrieve_game_details(app_id: int):
 def import_game_achievements(steam_id: str, game_id: int):
     data = retrieve_game_achievements(steam_id, game_id)
     game_achievements = data.get("playerstats", {}).get("achievements", [])
-    achivements = []
+    achievements = []
 
     for x in game_achievements:
         achievement = Achievement(
@@ -81,11 +84,11 @@ def import_game_achievements(steam_id: str, game_id: int):
             description=x.get("description"),
         )
 
-        achivements.append(achievement)
+        achievements.append(achievement)
 
-    save_game_achievements(game_id, achivements)
+    save_game_achievements(game_id, achievements)
 
-    results = process_game_completion(game_id, achivements)
+    results = process_game_completion(game_id, achievements)
 
     save_completion_result(results)
-    return achivements
+    return achievements

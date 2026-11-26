@@ -1,36 +1,15 @@
 import json
 from pathlib import Path
 from backend.game_data import Achievement, Game
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 DATA_DIR = Path("data")
 LIBRARY_FILE = DATA_DIR / "library.json"
 ACHIEVEMENTS_FILE = DATA_DIR / "achievements.json"
 
 
-# def file_name():
-#     DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
-
-#     if not DATA_FILE.exists():
-#         return DATA_FILE
-
-#     counter = 1
-
-#     while True:
-#         new_file = DATA_FILE.parent / f"games_{counter}.json"
-
-#         if not new_file.exists():
-#             return new_file
-
-#         counter += 1
-
-
 def create_timestamp():
     return {"fetched_at": datetime.now(timezone.utc).isoformat()}
-
-
-# def achievements_file(game_id: int) -> Path:
-#     return ACHIEVEMENTS_DIR / f"{game_id}.json"
 
 
 def save_games(games: list[Game]):
@@ -50,9 +29,6 @@ def save_games(games: list[Game]):
 
 
 def save_game_achievements(game_id: int, achievements: list[Achievement]):
-    # file_path = achievements_file(game_id)
-    # file_path.parent.mkdir(parents=True, exist_ok=True)
-
     ACHIEVEMENTS_FILE.parent.mkdir(parents=True, exist_ok=True)
     achievement_data = []
 
@@ -72,9 +48,6 @@ def save_game_achievements(game_id: int, achievements: list[Achievement]):
         "fetched_at": datetime.now(timezone.utc).isoformat(),
         "achievements": achievement_data,
     }
-
-    # data = create_timestamp()
-    # data["achievements"] = achievement_data
 
     print("Achievement path:", repr(str(ACHIEVEMENTS_FILE.resolve())))
     print("Exists:", ACHIEVEMENTS_FILE.exists())
@@ -135,6 +108,25 @@ def load_achievements() -> dict[int, list[Achievement]]:
     }
 
 
+def load_achievement_fetched_date(app_id):
+    """
+    Load achievement fetched_at date for a game
+
+    Args:
+        game_id (int): The ID of the game to load achievements for.
+
+    Returns:
+        A string of the fetched_at date for a game
+    """
+    if not ACHIEVEMENTS_FILE.exists():
+        return None
+
+    with open(ACHIEVEMENTS_FILE, "r", encoding="utf-8") as file:
+        data = json.load(file)
+
+    return data.get(str(app_id), {}).get("fetched_at")
+
+
 def load_game_achievements(game_id: int) -> list[Achievement]:
     """
     Load the saved achievements for a specific game from achievements.json
@@ -149,5 +141,18 @@ def load_game_achievements(game_id: int) -> list[Achievement]:
     return load_achievements().get(str(game_id), [])
 
 
-# if __name__ == "__main__":
-#     print(load_achievements())
+def achievement_data_needs_refresh(app_id) -> bool:
+    """
+    Determines if the achivements for a game needs to be refreshed > 24 hours
+
+    Args:
+        game_id (int): The ID of the game to load achievements for.
+
+    Returns:
+        A boolean (true or false) if the game achievements should be refreshed.
+    """
+    fetched_at = load_achievement_fetched_date(app_id)
+    if fetched_at is None:
+        return True
+    age = datetime.now(timezone.utc) - datetime.fromisoformat(fetched_at)
+    return age > timedelta(hours=24)

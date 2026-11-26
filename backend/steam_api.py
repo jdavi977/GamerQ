@@ -30,12 +30,14 @@ def retrieve_owned_games(steam_id: str):
     except httpx.HTTPStatusError as error:
         print(f"SteamAPI Request Failed: {error.response.status_code}")
         if error.response.status_code == 400:
-            raise SteamError(SteamErrorCode.INVALID_STEAM_ID, steam_id) from error
+            raise SteamError(
+                SteamErrorCode.INVALID_STEAM_ID, steam_id
+            ) from error
         raise SteamError(SteamErrorCode.REQUEST_FAILED, steam_id) from error
     except httpx.RequestError as error:
         print(f"SteamAPI Request Failed: {type(error).__name__}")
         raise SteamError(SteamErrorCode.REQUEST_FAILED, steam_id) from error
-    
+
     data = response.json()
     # Private profiles return 200 with an empty "response" object
     if not data.get("response", {}).get("games"):
@@ -55,15 +57,17 @@ def retrieve_game_achievements(steam_id: str, game_id: str):
     }
     try:
         response = httpx.get(url, params=params, timeout=20)
-
         response.raise_for_status()
+
     except httpx.HTTPStatusError as error:
         print(f"SteamAPI Request Failed: {error.response.status_code}")
         if error.response.status_code == 400:
-            if 'requested app has no status' in error.response.text.lower():
-                print(f'No Achievment Stats Available For Game {game_id}')
-                return {'playerstats': {'achievements': []}}
-            raise SteamError(SteamErrorCode.INVALID_STEAM_ID, steam_id) from error
+            if "requested app has no stats" in error.response.text.lower():
+                print(f"No Achievment Stats Available For Game {game_id}")
+                return {"playerstats": {"achievements": []}}
+            raise SteamError(
+                SteamErrorCode.INVALID_STEAM_ID, steam_id
+            ) from error
         # Private profiles and private "Game details" both return 403
         if error.response.status_code == 403:
             raise SteamError(
