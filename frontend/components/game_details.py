@@ -109,6 +109,9 @@ class GameDetails(ctk.CTkFrame):
     # ______________________________ DETAILS ________________________________
 
     def create_details(self):
+        previous_container = getattr(self, "details_container", None)
+        if previous_container is not None:
+            previous_container.destroy()
 
         # ___________________________ DETAILS CONTAINER _____________________
         self.details_container = ctk.CTkFrame(
@@ -239,7 +242,6 @@ class GameDetails(ctk.CTkFrame):
         self.achievements = achievements
 
         # rebuild the details side of the page for the new game
-        self.details_container.destroy()
         self.create_details()
 
     # ______________________________ COVER __________________________________
