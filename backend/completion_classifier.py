@@ -104,7 +104,7 @@ def save_completion_result(result: dict):
 
 def load_manual_status():
     """
-    Returns the saved manual sataus file,
+    Returns the saved manual status file,
     or an empty dict if there is none
     """
     if not MANUAL_STATUS_FILE.exists():
@@ -139,42 +139,70 @@ def save_manual_status(data):
 
 def set_manual_status(app_id, status: str):
     """
-    Sets a manual completion status for a game to manual_staus.json
+    Saves a manual completion status for a game to manual_status.json.
+    Overwrites any manual status the game already has.
 
     Args:
         app_id: The Steam app ID of the game
-        status: The completion status to save
+        status: The completion status to save. Must be one of the
+            CompletionStatus values ("Complete", "Likely Complete",
+            "Incomplete", "Manual Review")
+
+    Raises:
+        ValueError: If status is not a valid CompletionStatus value
     """
+    valid_status = [s.value for s in CompletionStatus]
+    if status not in valid_status:
+        raise ValueError(f"Invalid status: {status}")
+
     data = load_manual_status()
     data[str(app_id)] = {"manual_completion_status": status}
     save_manual_status(data)
 
 
 def clear_manual_status(app_id):
-    """Deletes a game_id from the manual_status.json file"""
-    data = load_manual_status()
-    if str(app_id) in data:
-        del data[str(app_id)]
-        save_manual_status(data)
-    else:
-        print("Game is not in file")
-
-
-def get_status(app_id):
     """
-    Returns the status of a game. First checks the manual_completion.json,
-    if game is not in file, then it would look at completion_status.json.
-    Returns None if game is not in either files.
+    Removes a game's manual status from manual_status.json, so its
+    status goes back to the automatic one. Does nothing if the game
+    has no manual status.
 
     Args:
         app_id: The Steam app ID of the game
     """
     data = load_manual_status()
     if str(app_id) in data:
-        return data[str(app_id)]["manual_completion_status"]
+        del data[str(app_id)]
+        save_manual_status(data)
+
+
+def get_status(app_id):
+    """
+    Returns the completion status of a game. A manual status from
+    manual_status.json takes priority over the automatic status
+    from completion_status.json.
+
+    Args:
+        app_id: The Steam app ID of the game
+
+    Returns:
+        A dict with two keys:
+            "completion_status": the status string, or None if the
+                game is in neither file
+            "is_manual": True if the status came from manual_status.json,
+                otherwise False
+    """
+    data = load_manual_status()
+    if str(app_id) in data:
+        return {
+            "completion_status": data[str(app_id)]["manual_completion_status"],
+            "is_manual": True,
+        }
     else:
         data = load_completion_status()
         if str(app_id) in data:
-            return data[str(app_id)]["completion_status"]
+            return {
+                "completion_status": data[str(app_id)]["completion_status"],
+                "is_manual": False,
+            }
         else:
-            return None
+            return {"completion_status": None, "is_manual": False}
