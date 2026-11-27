@@ -224,3 +224,25 @@ def test_back_to_automatic_after_clearing(data_folder):
         "completion_status": "Incomplete",
         "is_manual": False,
     }
+
+
+def test_missing_file_load_manual_status(data_folder):
+    """
+    Returns an empty dict when the manual status file does not exist
+
+    Given: No manual status file
+    Expect: load_manual_status returns {}
+    """
+    assert completion_classifier.load_manual_status() == {}
+
+
+def test_corrupted_json_file_load_manual_status(data_folder):
+    """
+    Returns an empty dict when the manual status file is not valid JSON
+
+    Given: A manual status file containing "not_json"
+    Expect: load_manual_status returns {}
+    """
+    data_folder.mkdir()
+    (data_folder / "manual_status.json").write_text("not_json")
+    assert completion_classifier.load_manual_status() == {}
