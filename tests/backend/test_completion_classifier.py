@@ -158,3 +158,69 @@ def test_clear_manual_status_game_not_in_file(data_folder):
     assert completion_classifier.load_manual_status() == {
         "620": {"manual_completion_status": "Complete"}
     }
+
+
+def test_manual_status_superseeds_completion_file(data_folder):
+    """
+    Returns the manual status over the automatic status when both exist
+
+    Given: Game 550 set to "Complete" in the manual status file and
+        "Incomplete" in the completion status file
+    Expect: get_status returns "Complete" with is_manual True
+    """
+    completion_classifier.set_manual_status(550, "Complete")
+    completion_classifier.save_completion_result(
+        {"app_id": 550, "completion_status": "Incomplete"}
+    )
+    assert completion_classifier.get_status(550) == {
+        "completion_status": "Complete",
+        "is_manual": True,
+    }
+
+
+def test_get_status_automatic_fall_back(data_folder):
+    """
+    Returns the automatic status when the game has no manual status
+
+    Given: Game 550 saved as "Incomplete" in the completion status file only
+    Expect: get_status returns "Incomplete" with is_manual False
+    """
+    completion_classifier.save_completion_result(
+        {"app_id": 550, "completion_status": "Incomplete"}
+    )
+    assert completion_classifier.get_status(550) == {
+        "completion_status": "Incomplete",
+        "is_manual": False,
+    }
+
+
+def test_game_not_found_get_status(data_folder):
+    """
+    Returns a None status when the game is in neither file
+
+    Given: No manual status or completion status saved for game 550
+    Expect: get_status returns None with is_manual False
+    """
+    assert completion_classifier.get_status(550) == {
+        "completion_status": None,
+        "is_manual": False,
+    }
+
+
+def test_back_to_automatic_after_clearing(data_folder):
+    """
+    Returns the automatic status again after the manual status is cleared
+
+    Given: Game 550 saved as "Incomplete" in the completion status file,
+        set to "Complete" manually, then cleared
+    Expect: get_status returns "Incomplete" with is_manual False
+    """
+    completion_classifier.save_completion_result(
+        {"app_id": 550, "completion_status": "Incomplete"}
+    )
+    completion_classifier.set_manual_status(550, "Complete")
+    completion_classifier.clear_manual_status(550)
+    assert completion_classifier.get_status(550) == {
+        "completion_status": "Incomplete",
+        "is_manual": False,
+    }
