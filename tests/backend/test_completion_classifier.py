@@ -106,3 +106,55 @@ def test_invalid_set_status_returns_value_error(data_folder):
         completion_classifier.set_manual_status(550, "Done")
     assert str(error.value) == "Invalid status: Done"
     assert completion_classifier.load_manual_status() == {}
+
+
+def test_clear_manual_status_success(data_folder):
+    """
+    Removes a game's manual status from manual_status.json
+
+    Given: Game 550 set to "Incomplete", then cleared
+    Expect: The manual status file is empty
+    """
+    completion_classifier.set_manual_status(550, "Incomplete")
+    completion_classifier.clear_manual_status(550)
+    assert completion_classifier.load_manual_status() == {}
+
+
+def test_clear_manual_status_keeps_other_games(data_folder):
+    """
+    Only removes the cleared game and keeps other games' manual statuses
+
+    Given: Game 550 set to "Incomplete", game 620 set to "Complete",
+        then game 620 cleared
+    Expect: The manual status file contains only game 550 with "Incomplete"
+    """
+    completion_classifier.set_manual_status(550, "Incomplete")
+    completion_classifier.set_manual_status(620, "Complete")
+    completion_classifier.clear_manual_status(620)
+    assert completion_classifier.load_manual_status() == {
+        "550": {"manual_completion_status": "Incomplete"}
+    }
+
+
+def test_clear_manual_status_does_not_crash(data_folder):
+    """
+    Does nothing when clearing a game that has no manual status
+
+    Given: No manual status file exists, then game 550 cleared
+    Expect: No error is raised
+    """
+    completion_classifier.clear_manual_status(550)
+
+
+def test_clear_manual_status_game_not_in_file(data_folder):
+    """
+    Does nothing when clearing a game that has no manual status
+
+    Given: Game 620 set to "Complete", then game 550 cleared
+    Expect: No error is raised and game 620 is unchanged
+    """
+    completion_classifier.set_manual_status(620, "Complete")
+    completion_classifier.clear_manual_status(550)
+    assert completion_classifier.load_manual_status() == {
+        "620": {"manual_completion_status": "Complete"}
+    }
