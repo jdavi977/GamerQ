@@ -562,7 +562,7 @@ class GameDetails(ctk.CTkFrame):
         # create the achievement card
         card = ctk.CTkFrame(
             self.achievements_list,
-            fg_color=theme.BACKGROUND if unlocked else "#070a11",
+            fg_color="#0f1524" if unlocked else "#070a11",
             border_width=1,
             border_color=theme.CARD_BORDER if unlocked else theme.BACKGROUND,
             corner_radius=8,
