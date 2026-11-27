@@ -1,7 +1,12 @@
-from backend.completion_classifier import (
-    classify_game_completion,
-    CompletionStatus,
-)
+import pytest
+
+from backend import completion_classifier
+
+
+@pytest.fixture
+def data_folder(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    return tmp_path / "data"
 
 
 def test_all_earned_returns_complete():
@@ -11,7 +16,10 @@ def test_all_earned_returns_complete():
     Given: 10 of 10 achievements earned
     Expect: CompletionStatus.COMPLETE
     """
-    assert classify_game_completion(10, 10) == CompletionStatus.COMPLETE
+    assert (
+        completion_classifier.classify_game_completion(10, 10)
+        == completion_classifier.CompletionStatus.COMPLETE
+    )
 
 
 def test_at_least_80_percent_returns_likely_complete():
@@ -21,7 +29,10 @@ def test_at_least_80_percent_returns_likely_complete():
     Given: 8 of 10 achievements earned
     Expect: CompletionStatus.LIKELY_COMPLETE
     """
-    assert classify_game_completion(8, 10) == CompletionStatus.LIKELY_COMPLETE
+    assert (
+        completion_classifier.classify_game_completion(8, 10)
+        == completion_classifier.CompletionStatus.LIKELY_COMPLETE
+    )
 
 
 def test_under_80_percent_returns_incomplete():
@@ -31,9 +42,67 @@ def test_under_80_percent_returns_incomplete():
     Given: 2 of 10 achievements earned
     Expect: CompletionStatus.INCOMPLETE
     """
-    assert classify_game_completion(2, 10) == CompletionStatus.INCOMPLETE
+    assert (
+        completion_classifier.classify_game_completion(2, 10)
+        == completion_classifier.CompletionStatus.INCOMPLETE
+    )
 
 
 # We should eventually add more tests for edge cases,
 # such as when earned_achievements is greater than total_achievements,
 #  or when total_achievements is <= 0.
+
+
+def test_saves_status_success(data_folder):
+    """
+    Saves a valid manual status to manual_status.json
+
+    Given: Game 550 set to "Complete"
+    Expect: The manual status file contains only game 550 with "Complete"
+    """
+    completion_classifier.set_manual_status(550, "Complete")
+    assert completion_classifier.load_manual_status() == {
+        "550": {"manual_completion_status": "Complete"}
+    }
+
+
+def test_overriding_manual_status_success(data_folder):
+    """
+    Overwrites a game's manual status when it is set again
+
+    Given: Game 550 set to "Incomplete", then set to "Complete"
+    Expect: The manual status file contains game 550 with "Complete"
+    """
+    completion_classifier.set_manual_status(550, "Incomplete")
+    completion_classifier.set_manual_status(550, "Complete")
+    assert completion_classifier.load_manual_status() == {
+        "550": {"manual_completion_status": "Complete"}
+    }
+
+
+def test_set_manual_status_keeps_previous_games(data_folder):
+    """
+    Keeps other games' manual statuses when a new game is set
+
+    Given: Game 550 set to "Manual Review", then game 620 set to "Complete"
+    Expect: The manual status file contains both games with their statuses
+    """
+    completion_classifier.set_manual_status(550, "Manual Review")
+    completion_classifier.set_manual_status(620, "Complete")
+    assert completion_classifier.load_manual_status() == {
+        "550": {"manual_completion_status": "Manual Review"},
+        "620": {"manual_completion_status": "Complete"},
+    }
+
+
+def test_invalid_set_status_returns_value_error(data_folder):
+    """
+    Raises ValueError and saves nothing when the status is not valid
+
+    Given: Game 550 set to "Done", which is not a CompletionStatus value
+    Expect: ValueError is raised and the manual status file stays empty
+    """
+    with pytest.raises(ValueError) as error:
+        completion_classifier.set_manual_status(550, "Done")
+    assert str(error.value) == "Invalid status: Done"
+    assert completion_classifier.load_manual_status() == {}
