@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-11-14T04:24:10.416076+00:00",
+    "fetched_at": "2026-11-19T23:07:20.700403+00:00",
     "games": [
         {
             "app_id": 10,
@@ -55,11 +55,11 @@
             "app_id": 730,
             "name": "Counter-Strike 2",
             "platform": "steam",
-            "playtime": 49558,
+            "playtime": 49670,
             "icon_url": "8dbc71957312bbd3baea65848b545be9eae2a355",
             "description": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
-            "last_played": 1784689828
+            "last_played": 1795054806
         },
         {
             "app_id": 1250,
@@ -378,7 +378,7 @@
             "playtime": 321,
             "icon_url": "05b1cbe0a708cc17a1c94726fa247a4f0740b79a",
             "description": "Vindictus is an Action RPG that delivers the highest level of combat mechanics and high-quality visuals. Featuring a fully interactive environment, dungeon objects and monsters become part of your arsenal. Experience unique, creative action gameplay that sets a new standard for online RPGs.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212160/456e1fd3b007e1ade6ac029c49164e1ed74e14ac/header.jpg?t=1787104224",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212160/f66a2b89bdda5daa8e8d61443c6e3e5e64959015/header_alt_assets_9.jpg?t=1794881566",
             "last_played": 1659579914
         },
         {
@@ -467,7 +467,7 @@
             "platform": "steam",
             "playtime": 0,
             "icon_url": "5e7e1866fb4f33a17393b0441cd1c750dbd91c5f",
-            "description": "Experience the ultimate WWII RTS platform with COH2 and its standalone expansions. This package includes the base game, which you can then upgrade by purchasing The Western Front Armies, Ardennes Assault and/or The British Forces. More info in the &quot;About This Game&quot; section below.",
+            "description": "COH2 und die eigenst\u00e4ndigen Expansionen stellen das ultimative Strategiespiel um den 2. Weltkrieg dar. Dieses Paket umfasst das Hauptspiel, erweiterbar durch den Kauf von The Western Front Armies, Ardennes Assault und/oder The British Forces. Weitere Information finden Sie unten.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/231430/header.jpg?t=1750947634",
             "last_played": 0
         },
@@ -478,7 +478,7 @@
             "playtime": 1875,
             "icon_url": "311373619fe61198fa93080fa0c7deb3ad6f7c36",
             "description": "Elsword is a free-to-play, online action RPG that uses classic side-scrolling game mechanics in an immersive manga inspired world.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237310/b51fc93def99a4f12b5d70e105b212cd49c0a8ae/header.jpg?t=1793817141",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237310/6e96eb291e7d0b973d2cf827c66ccaabe3345fe7/header.jpg?t=1795027937",
             "last_played": 1550714375
         },
         {
@@ -518,7 +518,7 @@
             "playtime": 1145,
             "icon_url": "f9856a90000d88e9a89441a7381fe9877e91eaca",
             "description": "Space Engineers is a sandbox engineering game where you design and build ships, stations, and planetary bases in a fully destructible environment. Explore planets and space, mine resources, survive hazards, and engage in combat alone or with friends in Creative or Survival modes.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/3658a69c81af5f4014b0ffa88941285e74825b86/header.jpg?t=1785173739",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/315370aa8bd35ad8dcf37987df5eccf2a4a975e2/header.jpg?t=1794852618",
             "last_played": 1505706876
         },
         {
@@ -537,7 +537,7 @@
             "platform": "steam",
             "playtime": 7,
             "icon_url": "820be4782639f9c4b64fa3ca7e6c26a95ae4fd1c",
-            "description": "The only aim in Rust is to survive. Everything wants you to die - the island\u2019s wildlife, other inhabitants, the environment, and other survivors. Do whatever it takes to last another night.",
+            "description": "In Rust geht es nur um eines: das blanke \u00dcberleben. Alles um dich herum will deinen Tod \u2013 die Tiere auf der Insel, sonstige Inselbewohner, die Umgebung und andere \u00dcberlebende. Tu alles, was n\u00f6tig ist, um eine weitere Nacht durchzustehen.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
             "last_played": 1454732147
         },
@@ -628,7 +628,7 @@
             "playtime": 756,
             "icon_url": "c43fac31b8bf8821764603a14d09412bc3d45f66",
             "description": "An epic platform fighter for up to 8 players online or local. Try casual free-for-alls, ranked matches, or invite friends to a private room. And it's free! Play cross-platform with millions of players on PlayStation, Xbox, Nintendo Switch, iOS, Android &amp; Steam! Frequent updates. Over sixty Legends.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/f6dd1b0a6a2b6e161604b36788276b18d36909cf/header.jpg?t=1789564454",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/9b8872bfc11df391e8eb3c1194a38a7bee4529e9/header_alt_assets_13.jpg?t=1795011072",
             "last_played": 1544591633
         },
         {
@@ -755,11 +755,11 @@
             "app_id": 359550,
             "name": "Tom Clancy's Rainbow Six Siege",
             "platform": "steam",
-            "playtime": 13086,
+            "playtime": 13187,
             "icon_url": "624745d333ac54aedb1ee911013e2edb7722550e",
             "description": "Tom Clancy's Rainbow Six Siege is an elite, tactical team-based shooter where superior planning and execution triumph.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/1c7b1ea3405a69c54429e2aa3dc31f3cbbeaa456/header_alt_assets_28.jpg?t=1792001976",
-            "last_played": 1794376182
+            "last_played": 1794699207
         },
         {
             "app_id": 360430,
@@ -818,7 +818,7 @@
             "playtime": 37,
             "icon_url": "df6785140de8c32f6baec7fd7fd74c5823459250",
             "description": "Fishing Planet\u00ae is a highly realistic first-person online multiplayer fishing simulator. Developed by avid fishing enthusiasts to bring you the full thrill of actual angling on your PC. Free-to-Play and just a download away!",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/fdd30a0c9cc1da191a196ffbd1bcb7925d51ed16/header_alt_assets_17.jpg?t=1793632710",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/28687ef6ac783c3dc5ae9dc6d54c320be08a1992/header_alt_assets_11.jpg?t=1795085056",
             "last_played": 1458369589
         },
         {
@@ -1308,7 +1308,7 @@
             "playtime": 0,
             "icon_url": "f80e173ad5c242ca0d41e30af1f6358d1e64d9b4",
             "description": "War hero Vito Scaletta becomes entangled with the mob in hopes of paying his father\u2019s debts. Vito works to prove himself, climbing the family ladder with crimes of larger reward and consequence.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/header.jpg?t=1794418789",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/header.jpg?t=1795032851",
             "last_played": 0
         },
         {
@@ -1317,7 +1317,7 @@
             "platform": "steam",
             "playtime": 0,
             "icon_url": "883ceebf7d8ebce37c9244a62777ef4a800393ce",
-            "description": "An inadvertent brush with the mob thrusts cabdriver Tommy Angelo into the world of organized crime. Initially uneasy about falling in with the Salieri family, the rewards become too big to ignore.",
+            "description": "Nach einer Begegnung mit der Mafia findet sich der Taxifahrer Tommy Angelo widerwillig in der Welt des organisierten Verbrechens wieder. Doch schon bald sind die Verlockungen zu stark.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/header.jpg?t=1786727529",
             "last_played": 0
         },
@@ -1368,7 +1368,7 @@
             "playtime": 28048,
             "icon_url": "8986dd626da56db5f3fe09bc1b8871739de8b00d",
             "description": "Apex Legends is the award-winning, free-to-play Hero Shooter from Respawn Entertainment. Master an ever-growing roster of legendary characters with powerful abilities, and experience strategic squad play and innovative gameplay in the next evolution of Hero Shooter and Battle Royale.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/dc5c390e9a273a7248f75c1b2d59987f6179323c/header_alt_assets_7.jpg?t=1794339458",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/dc5c390e9a273a7248f75c1b2d59987f6179323c/header_alt_assets_7.jpg?t=1794958367",
             "last_played": 1764051327
         },
         {
@@ -1538,7 +1538,7 @@
             "playtime": 3004,
             "icon_url": "978b39341282c22c22264141f9618c36094b4214",
             "description": "Lies of P is a thrilling soulslike that takes the story of Pinocchio, turns it on its head, and sets it against the darkly elegant backdrop of the Belle Epoque era.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1764565054",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1794963244",
             "last_played": 1749771395
         },
         {
@@ -1698,7 +1698,7 @@
             "playtime": 6378,
             "icon_url": "839b4712925b95702ca56e0c4d399adf54f4d617",
             "description": "Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe!",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/37b29210fdb3f998ea137a5c0fa8547bf08fd04c/header.jpg?t=1794561883",
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/7478b178af13d5ca22214631366b08e867f7f9b0/header.jpg?t=1795078806",
             "last_played": 1763272950
         },
         {
