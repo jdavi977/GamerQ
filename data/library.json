@@ -1,5 +1,5 @@
 {
-    "fetched_at": "2026-11-19T23:07:20.700403+00:00",
+    "fetched_at": "2026-11-20T21:28:51.397068+00:00",
     "games": [
         {
             "app_id": 10,
@@ -9,7 +9,10 @@
             "icon_url": "6b0312cda02f5f777efa2f3318c307ff9acafbb5",
             "description": "Play the world's number 1 online action game. Engage in an incredibly realistic brand of terrorist warfare in this wildly popular team-based game. Ally with teammates to complete strategic missions. Take out enemy sites. Rescue hostages. Your role affects your team's success. Your team's success affects your role.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/10/header.jpg?t=1745368572",
-            "last_played": 1792029362
+            "last_played": 1792029362,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 80,
@@ -19,7 +22,10 @@
             "icon_url": "077b050ef3e89cd84e2c5a575d78d53b54058236",
             "description": "With its extensive Tour of Duty campaign, a near-limitless number of skirmish modes, updates and new content for Counter-Strike's award-winning multiplayer game play, plus over 12 bonus single player missions, Counter-Strike: Condition Zero is a tremendous offering of single and multiplayer content.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80/header.jpg?t=1745368574",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 100,
@@ -29,7 +35,10 @@
             "icon_url": "077b050ef3e89cd84e2c5a575d78d53b54058236",
             "description": "With its extensive Tour of Duty campaign, a near-limitless number of skirmish modes, updates and new content for Counter-Strike's award-winning multiplayer game play, plus over 12 bonus single player missions, Counter-Strike: Condition Zero is a tremendous offering of single and multiplayer content.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/80/header.jpg?t=1745368574",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 550,
@@ -39,7 +48,10 @@
             "icon_url": "7d5a243f9500d2f8467312822f8af2a2928777ed",
             "description": "Set in the zombie apocalypse, Left 4 Dead 2 is a co-operative action horror FPS takes you and your friends through the cities, swamps and cemeteries of the Deep South, from Savannah to New Orleans across five expansive campaigns.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/header.jpg?t=1772742214",
-            "last_played": 1563239132
+            "last_played": 1563239132,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 620,
@@ -49,17 +61,26 @@
             "icon_url": "25a5a16b2423bf7487ac5340b5b0948cef48c5f8",
             "description": "The &quot;Perpetual Testing Initiative&quot; has been expanded to allow you to design co-op puzzles for you and your friends!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/faffc0f560786e2f05104a8d2fac837c6969bf13/header.jpg?t=1790187113",
-            "last_played": 1504137133
+            "last_played": 1504137133,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 730,
             "name": "Counter-Strike 2",
             "platform": "steam",
             "playtime": 49670,
+            "playtime": 49670,
             "icon_url": "8dbc71957312bbd3baea65848b545be9eae2a355",
             "description": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/162664aa5da85f418105350c5d67ca565f6c3713/header.jpg?t=1793054556",
-            "last_played": 1795054806
+            "last_played": 1795054806,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1250,
@@ -69,7 +90,10 @@
             "icon_url": "d8a2d777cb4c59cf06aa244166db232336520547",
             "description": "6-player co-op survival horror at its finest! Free updates, free special events and a ridiculous amount of fun!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1250/header.jpg?t=1789667388",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 4000,
@@ -79,7 +103,12 @@
             "icon_url": "4a6f25cfa2426445d0d9d6e233408de4d371ce8b",
             "description": "Garry's Mod is a physics sandbox. There aren't any predefined aims or goals. We give you the tools and leave you to play.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4000/header.jpg?t=1776868682",
-            "last_played": 1471753361
+            "last_played": 1471753361,
+            "genres": [
+                "Casual",
+                "Indie",
+                "Simulation"
+            ]
         },
         {
             "app_id": 8850,
@@ -89,7 +118,10 @@
             "icon_url": "f5eda925c0e57373aaea4cae17b6f175115a8d54",
             "description": "Set approximately 10 years after the events of the original BioShock, the halls of Rapture once again echo with sins of the past. Along the Atlantic coastline, a monster has been snatching little girls and bringing them back to the undersea city of Rapture.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/header.jpg?t=1730174099",
-            "last_played": 1468216648
+            "last_played": 1468216648,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 8870,
@@ -99,7 +131,10 @@
             "icon_url": "4ebaf5f9ee74f50152f7ff361debef7553fa0e4e",
             "description": "Indebted to the wrong people, with his life on the line, veteran of the U.S. Cavalry and now hired gun, Booker DeWitt has only one opportunity to wipe his slate clean. He must rescue Elizabeth, a mysterious girl imprisoned since childhood and locked up in the flying city of Columbia.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/header.jpg?t=1728673518",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 11280,
@@ -109,7 +144,12 @@
             "icon_url": "a6eb88a40412e7749b895a232b7aae2cdc08c86a",
             "description": "Penguins Arena is a thrilling and innovative First Penguin Shooter with quick, hectic rounds and where the magic of reincarnation, combined with the supernatural ability to return to the game as a ghost, ensures that your character has every chance to change your tribe's fate, even in the afterlife.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/11280/header.jpg?t=1788992421",
-            "last_played": 1583301699
+            "last_played": 1583301699,
+            "genres": [
+                "Action",
+                "Casual",
+                "Indie"
+            ]
         },
         {
             "app_id": 19680,
@@ -119,7 +159,11 @@
             "icon_url": "a9dc16a5a8293cea1c1d934bdbc08721708b1399",
             "description": "Alice: Madness Returns is a third-person, single-player, action adventure platformer. Visit the grim reality of Victorian London and travel to the beautiful yet ghastly Wonderland to uncover the root of Alice's madness.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/19680/header.jpg?t=1655743771",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 20900,
@@ -129,7 +173,11 @@
             "icon_url": "746d1cd48fb2e57d579b05b6e9eccba95859e549",
             "description": "Become The Witcher, Geralt of Rivia, a legendary monster slayer caught in a web of intrigue woven by forces vying for control of the world. Make difficult decisions and live with the consequences in a game that will immerse you in an extraordinary tale like no other.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20900/header.jpg?t=1749200362",
-            "last_played": 1552084404
+            "last_played": 1552084404,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 20920,
@@ -139,7 +187,10 @@
             "icon_url": "62dd5c627664df1bcabc47727c7dcd7ccab353e9",
             "description": "A time of untold chaos has come. Mighty forces clash behind the scenes in a struggle for power and influence. The Northern Kingdoms mobilize for war. But armies on the march are not enough to stop a bloody conspiracy...",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/20920/header.jpg?t=1761657279",
-            "last_played": 1563340770
+            "last_played": 1563340770,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 22330,
@@ -149,7 +200,10 @@
             "icon_url": "e33402f6e1e4ed6dd001c7add26934f345cbd31e",
             "description": "PUBLISHER UPDATE - This is the product page for The Elder Scrolls IV: Oblivion Game of the Year Edition, released in 2009. ---The Elder Scrolls IV: Oblivion\u00ae Game of the Year Edition presents one of the best RPGs of all time like never before. Step inside the most richly detailed and vibrant game-world ever created.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22330/header.jpg?t=1745343031",
-            "last_played": 1557990173
+            "last_played": 1557990173,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 22380,
@@ -159,7 +213,11 @@
             "icon_url": "1711fd8c46d739feec76bd4a64eaeeca5b87e3a7",
             "description": "Welcome to Vegas. New Vegas. Enjoy your stay!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22380/header.jpg?t=1765992876",
-            "last_played": 1713919619
+            "last_played": 1713919619,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 33910,
@@ -169,7 +227,12 @@
             "icon_url": "7fd2d12d3f91ee3e69955121323bb89063ea304e",
             "description": "Building on 10 years of constant engine development, ARMA II boasts the most realistic combat environment in the world. It models real world ballistics &amp; round deflection, materials penetration, features a realtime day/night cycle and dynamic wind, weather and environmental effects.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/33910/header.jpg?t=1748434393",
-            "last_played": 1498198476
+            "last_played": 1498198476,
+            "genres": [
+                "Action",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 33930,
@@ -179,7 +242,12 @@
             "icon_url": "32431d84014bf4652181f45bc7c06f1ca3f34363",
             "description": "Three years after the conflict in Chernarus, portrayed in the original Arma 2, a new flashpoint explodes in the Green Sea Region. Coalition forces led by the US Army are deployed to Takistan to quickly restore peace and prevent further civilian casualties.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/33930/header.jpg?t=1748435154",
-            "last_played": 1498366381
+            "last_played": 1498366381,
+            "genres": [
+                "Action",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 35420,
@@ -189,7 +257,10 @@
             "icon_url": "ae7580a60cf77b754c723c72d5e31d530fbe7804",
             "description": "Defence Alliance 2 is a total conversion mod for Killing Floor featuring team based futuristic FPS game play. DA2 blends fast paced action with class based tactics to create an experience that is instantly enjoyable while still offering very deep gameplay.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/35420/header.jpg?t=1662514414",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 41000,
@@ -199,7 +270,11 @@
             "icon_url": "9aeb464ed7dba489ba5ecb5077ea577b62ca426b",
             "description": "Serious Sam HD: The First Encounter is a visually upgraded and fully Steam supported remake version of the original high-adrenaline single-play and 16-player co-operative arcade-action FPS which was Gamespot's Game of the Year 2001 and which scored overall of 87% on Metacritic!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41000/header.jpg?t=1793672125",
-            "last_played": 1487539693
+            "last_played": 1487539693,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 41010,
@@ -209,7 +284,8 @@
             "icon_url": "95beda0d8dbd3d317359fae9f0e6ca1193b2429c",
             "description": null,
             "cover_url": null,
-            "last_played": 1468135063
+            "last_played": 1468135063,
+            "genres": []
         },
         {
             "app_id": 41050,
@@ -219,7 +295,11 @@
             "icon_url": "4956a734f31c6eb60a2ec090c29830467e069333",
             "description": "Serious Sam is a high-adrenaline single-play and 16-player co-operative arcade-action FPS and Gamespot's Game of the Year 2001!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41050/3ad3c32f7689572d7d691b998a6bdfcf9c34a913/header.jpg?t=1793700984",
-            "last_played": 1492313893
+            "last_played": 1492313893,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 41060,
@@ -229,7 +309,11 @@
             "icon_url": "535d40ffdc7884175a1fc232467f9f4805f89ab6",
             "description": "Serious Sam Classic: The Second Encounter is a high-adrenaline single-play and 16-player co-operative arcade-action FPS and Gamespot's Game of the Month February 2002!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41060/2ba89e944645c62154414fd6acc344dae5e46a7d/header.jpg?t=1793702161",
-            "last_played": 1492316122
+            "last_played": 1492316122,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 41070,
@@ -239,7 +323,11 @@
             "icon_url": "2e7a17d4b345ffb13ef3d9e39257c2659fe4a86b",
             "description": "Serious Sam 3: BFE is a prequel to the original indie fast action FPS and Game of the Year sensation - Serious Sam: The First Encounter!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/41070/header.jpg?t=1793703251",
-            "last_played": 1455491987
+            "last_played": 1455491987,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 48000,
@@ -249,7 +337,12 @@
             "icon_url": "463f57855017564301b17050fba73804b3bd86d6",
             "description": "Uncertain of his sister's fate, a boy enters LIMBO",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/48000/header.jpg?t=1761819450",
-            "last_played": 1503267143
+            "last_played": 1503267143,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 50130,
@@ -259,7 +352,10 @@
             "icon_url": "62f1f7324e520be067aec1ab06d1ec6fa56f25bd",
             "description": "Vito Scaletta has started to make a name for himself on the streets of Empire Bay as someone who can be trusted to get a job done. Together with his buddy Joe, he is working to prove himself to the Mafia, quickly escalating up the family ladder with crimes of larger reward, status and consequence\u2026 the life as a wise guy isn\u2019t quite as...",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/50130/header.jpg?t=1746717708",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 50620,
@@ -269,7 +365,11 @@
             "icon_url": "e429cee10d864faf2aae2ea9cd75e8e1942fbe08",
             "description": "Deceived by the forces of evil into prematurely bringing about the end of the world, War \u2013 the first Horseman of the Apocalypse \u2013 stands accused of breaking the sacred law by inciting a war between Heaven and Hell. In the slaughter that ensued, the demonic forces defeated the heavenly hosts and laid claim to the Earth.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/50620/header.jpg?t=1732172873",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 72850,
@@ -279,7 +379,10 @@
             "icon_url": "b9aca8a189abd8d6aaf09047dbb0f57582683e1c",
             "description": "EPIC FANTASY REBORN The next chapter in the highly anticipated Elder Scrolls saga arrives from the makers of the 2006 and 2008 Games of the Year, Bethesda Game Studios. Skyrim reimagines and revolutionizes the open-world fantasy epic, bringing to life a complete virtual world open for you to explore any way you choose.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/72850/header.jpg?t=1788199504",
-            "last_played": 1592968526
+            "last_played": 1592968526,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 105600,
@@ -289,7 +392,13 @@
             "icon_url": "858961e95fbf869f136e1770d586e0caefd4cfac",
             "description": "Dig, fight, explore, build! Nothing is impossible in this action-packed adventure game. Four Pack also available!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/header.jpg?t=1792530636",
-            "last_played": 1767137072
+            "last_played": 1767137072,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 107410,
@@ -299,7 +408,12 @@
             "icon_url": "3212af52faf994c558bd622cb0f360c1ef295a6b",
             "description": "Experience true combat gameplay in a massive military sandbox. Deploy with a wide variety of single- and multiplayer content, a massive arsenal of modern weapons and vehicles, and limitless opportunities for content creation. Authentic, diverse, open - Arma 3 sends you to war.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/107410/header.jpg?t=1786458620",
-            "last_played": 1498602126
+            "last_played": 1498602126,
+            "genres": [
+                "Action",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 111600,
@@ -309,7 +423,11 @@
             "icon_url": "bed1214837faadd0979c8b873a84f6f650462449",
             "description": "Pile on the firepower with the revolutionary Gunstacker and fire all your weapons at once in a symphony of destruction!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/111600/f91644f569648182f68a0477f0c26549deebbd8e/header.jpg?t=1774110552",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 113020,
@@ -319,7 +437,14 @@
             "icon_url": "169e693854d9f70984987fa3b6b5f1f9eb27122a",
             "description": "Monaco: What's Yours Is Mine is a single player or co-op heist game. Assemble a crack team of thieves, case the joint, and pull off the perfect heist.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/113020/header.jpg?t=1788992884",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie",
+                "Strategy"
+            ]
         },
         {
             "app_id": 200260,
@@ -329,7 +454,11 @@
             "icon_url": "746ecf3ce44b2525eb7ad643e76a3b60913d2662",
             "description": "Get Batman: Arkham City and all DLC for one low price with the release of the GOTY Edition!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200260/header.jpg?t=1794604828",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 201480,
@@ -339,7 +468,12 @@
             "icon_url": "9f6e53f998fb27ec64e96351b4e342fb933115e4",
             "description": "Choose your weapons and take aim at the most random Serious Sam adventure yet!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201480/124ad01d32a9aac61556c693a6cc41ba2061f802/header.jpg?t=1774117697",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 203160,
@@ -349,7 +483,11 @@
             "icon_url": "3ee640a8aba6992678e36f4e40cba9c71c02348b",
             "description": "Tomb Raider explores the intense origin story of Lara Croft and her ascent from a young woman to a hardened survivor.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/203160/13a6dfaa4655377988aa627f03b2322f8bf18ec9/header_alt_assets_0.jpg?t=1792674634",
-            "last_played": 1565410997
+            "last_played": 1565410997,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 204340,
@@ -359,7 +497,11 @@
             "icon_url": "2a2df389720949c276419859357504237f0720b4",
             "description": "Serious Sam II is a shot of adrenaline to the hearts of first-person shooter fans across the world. This is serious!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204340/4fd1858a1c10a3d92c4f33f5ce65322782f95774/header.jpg?t=1781867959",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 204360,
@@ -369,7 +511,14 @@
             "icon_url": "9b7625f9b70f103397fd0416fd92abb583db8659",
             "description": "Hack, slash, and smash your way to victory in this award winning 2D arcade adventure from The Behemoth!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/204360/header.jpg?t=1764096331",
-            "last_played": 1577905205
+            "last_played": 1577905205,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 212160,
@@ -379,7 +528,14 @@
             "icon_url": "05b1cbe0a708cc17a1c94726fa247a4f0740b79a",
             "description": "Vindictus is an Action RPG that delivers the highest level of combat mechanics and high-quality visuals. Featuring a fully interactive environment, dungeon objects and monsters become part of your arsenal. Experience unique, creative action gameplay that sets a new standard for online RPGs.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212160/f66a2b89bdda5daa8e8d61443c6e3e5e64959015/header_alt_assets_9.jpg?t=1794881566",
-            "last_played": 1659579914
+            "last_played": 1659579914,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Massively Multiplayer",
+                "RPG",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 213670,
@@ -389,7 +545,12 @@
             "icon_url": "afad8295902080fb2aedd9aaabb3e21c10eecc85",
             "description": "From the perilous battlefields of the fourth-grade playground, a young hero will rise, destined to be South Park\u2019s savior. From the creators of South Park, Trey Parker and Matt Stone, comes an epic quest to become\u2026 cool. Introducing South Park\u2122: The Stick of Truth\u2122.For a thousand years, the battle has been waged.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/213670/header.jpg?t=1777994062",
-            "last_played": 1562896066
+            "last_played": 1562896066,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 214150,
@@ -399,7 +560,11 @@
             "icon_url": "66df956909f51af564f8d6086c201004ab81aa51",
             "description": "Galactic Civilizations is a space based strategy game in which you are in control of humanity's destiny.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/214150/0f22de50a6c0487eb62a0fc1b25c564275e5d41f/header.jpg?t=1759328773",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Indie",
+                "Strategy"
+            ]
         },
         {
             "app_id": 219540,
@@ -409,7 +574,8 @@
             "icon_url": "32431d84014bf4652181f45bc7c06f1ca3f34363",
             "description": null,
             "cover_url": null,
-            "last_played": 0
+            "last_played": 0,
+            "genres": []
         },
         {
             "app_id": 219640,
@@ -419,7 +585,11 @@
             "icon_url": "d4628be29b7e97d93a3404870dfe79642b90b907",
             "description": "Besiege castles and raid villages in Chivalry: Medieval Warfare, a fast-paced medieval first person slasher with a focus on multiplayer battles",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219640/header.jpg?t=1710276094",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 220700,
@@ -429,7 +599,15 @@
             "icon_url": "a3dff4fdcaf4c339b980d6f4820f2bbc71b5e978",
             "description": "RPG Maker VX Ace improves on every aspect of creating your very own epic adventure. An extremely powerful editor, Ace supports multiple tilesets, offers full control over autoshadow and has a very flexible features system.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220700/header.jpg?t=1724913240",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Adventure",
+                "RPG",
+                "Design & Illustration",
+                "Education",
+                "Web Publishing",
+                "Game Development"
+            ]
         },
         {
             "app_id": 224480,
@@ -439,7 +617,12 @@
             "icon_url": "a2def5192d16c9a997dfff6d4f1febcd28ee83f9",
             "description": "Octodad: Dadliest Catch is a game about destruction, deception, and fatherhood. The player controls Octodad, a dapper octopus masquerading as a human, as he goes about his life. Octodad's existence is a constant struggle, as he must master mundane tasks with his unwieldy boneless tentacles while simultaneously keeping his cephalopodan...",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224480/header.jpg?t=1748894325",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 224580,
@@ -449,7 +632,12 @@
             "icon_url": "53ab951dfb3b53658da80dbb0f9e199215a0ed47",
             "description": "Join the scores of desperate survivors in the free Arma 2 DayZ Mod, the award-winning and massively popular persistent multiplayer mod for Arma 2: Combined Operations!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224580/header.jpg?t=1748434954",
-            "last_played": 1498441987
+            "last_played": 1498441987,
+            "genres": [
+                "Action",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 227780,
@@ -459,7 +647,11 @@
             "icon_url": "7410c5c0200d756c27cb379a87bf357f78a0e08a",
             "description": "Serious Sam is a high-adrenaline arcade-action shooter heavily focused on frantic action. In a world where cyberpunk meets fantasy-fiction and advanced technology is mixed with black magic and psycho-powers, Sam travels through four beautiful worlds, confronting countless foes on his way to Mental's base.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/227780/header.jpg?t=1582213660",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 231430,
@@ -469,7 +661,10 @@
             "icon_url": "5e7e1866fb4f33a17393b0441cd1c750dbd91c5f",
             "description": "COH2 und die eigenst\u00e4ndigen Expansionen stellen das ultimative Strategiespiel um den 2. Weltkrieg dar. Dieses Paket umfasst das Hauptspiel, erweiterbar durch den Kauf von The Western Front Armies, Ardennes Assault und/oder The British Forces. Weitere Information finden Sie unten.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/231430/header.jpg?t=1750947634",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Strategy"
+            ]
         },
         {
             "app_id": 237310,
@@ -479,7 +674,15 @@
             "icon_url": "311373619fe61198fa93080fa0c7deb3ad6f7c36",
             "description": "Elsword is a free-to-play, online action RPG that uses classic side-scrolling game mechanics in an immersive manga inspired world.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/237310/6e96eb291e7d0b973d2cf827c66ccaabe3345fe7/header.jpg?t=1795027937",
-            "last_played": 1550714375
+            "last_played": 1550714375,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Massively Multiplayer",
+                "RPG",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 238320,
@@ -489,7 +692,12 @@
             "icon_url": "46bd3df92d4693d3b2af113bf8f31c2cbdadb20a",
             "description": "Hell is an experiment you can't survive in Outlast, a first-person survival horror game developed by veterans of some of the biggest game franchises in history. As investigative journalist Miles Upshur, explore Mount Massive Asylum and try to survive long enough to discover its terrible secret... if you dare.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238320/header.jpg?t=1666817106",
-            "last_played": 1522111226
+            "last_played": 1522111226,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 238460,
@@ -499,7 +707,13 @@
             "icon_url": "2f258aaff583d797812cdcf24830d5992f48733b",
             "description": "Welcome to BattleBlock Theater! You\u2019ve got no where to go but up...on stage. Play single player or co-op to free your friends and save Hatty Hattington! Jump, solve and battle your way through a mysterious theater inhabited by highly technological felines.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238460/header.jpg?t=1779296698",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie"
+            ]
         },
         {
             "app_id": 238960,
@@ -509,7 +723,15 @@
             "icon_url": "1110764aac57ac28d7ffd8c43071c75d5482a9c9",
             "description": "You are an Exile, struggling to survive on the dark continent of Wraeclast, as you fight to earn power that will allow you to exact your revenge against those who wronged you. Path of Exile is an online Action RPG set in a dark fantasy world. The game is completely free and will never be pay-to-win.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/238960/19a8acaddb5659ef3c1c91e5d6beb89abf10718d/header.jpg?t=1794430224",
-            "last_played": 1619064113
+            "last_played": 1619064113,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "Massively Multiplayer",
+                "RPG",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 244850,
@@ -519,7 +741,13 @@
             "icon_url": "f9856a90000d88e9a89441a7381fe9877e91eaca",
             "description": "Space Engineers is a sandbox engineering game where you design and build ships, stations, and planetary bases in a fully destructible environment. Explore planets and space, mine resources, survive hazards, and engage in combat alone or with friends in Creative or Survival modes.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/244850/315370aa8bd35ad8dcf37987df5eccf2a4a975e2/header.jpg?t=1794852618",
-            "last_played": 1505706876
+            "last_played": 1505706876,
+            "genres": [
+                "Action",
+                "Indie",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 247000,
@@ -529,7 +757,12 @@
             "icon_url": "0beedef83fb25cf564afd08b69fd636567933ce2",
             "description": "The complete 4th Edition experience of the classic fantasy adventure board game, Talisman. On your travels, you will need strength, courage and some good dice rolls to survive the dangers you face and beat your opponents to the centre of the board!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/247000/header.jpg?t=1756199630",
-            "last_played": 1646450640
+            "last_played": 1646450640,
+            "genres": [
+                "Indie",
+                "RPG",
+                "Strategy"
+            ]
         },
         {
             "app_id": 252490,
@@ -539,7 +772,14 @@
             "icon_url": "820be4782639f9c4b64fa3ca7e6c26a95ae4fd1c",
             "description": "In Rust geht es nur um eines: das blanke \u00dcberleben. Alles um dich herum will deinen Tod \u2013 die Tiere auf der Insel, sonstige Inselbewohner, die Umgebung und andere \u00dcberlebende. Tu alles, was n\u00f6tig ist, um eine weitere Nacht durchzustehen.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
-            "last_played": 1454732147
+            "last_played": 1454732147,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "Massively Multiplayer",
+                "RPG"
+            ]
         },
         {
             "app_id": 252950,
@@ -549,7 +789,13 @@
             "icon_url": "9ad6dd3d173523354385955b5fb2af87639c4163",
             "description": "Rocket League is a high-powered hybrid of arcade-style soccer and vehicular mayhem with easy-to-understand controls and fluid, physics-driven competition. Rocket League includes casual and competitive Online Matches, a fully-featured offline Season Mode, special \u201cMutators\u201d that let you change the rules entirely, hockey and...",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252950/3abd9ab079c8896a4762dbe34a853d89b7f704df/header_alt_assets_17.jpg?t=1791210513",
-            "last_played": 1556319959
+            "last_played": 1556319959,
+            "genres": [
+                "Action",
+                "Indie",
+                "Racing",
+                "Sports"
+            ]
         },
         {
             "app_id": 257750,
@@ -559,7 +805,13 @@
             "icon_url": "c2977feed710d3f5bfb42845dbac21d142445b61",
             "description": "Bloody Trapland is a fast-paced multiplayer platformer where the levels are filled with dozens of dangerous traps and tricky jumps that stand in your way! Play co-op with your friends or take on the challenges on your own. With support for up to 4 players at once, local and/or online.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/257750/header.jpg?t=1722447074",
-            "last_played": 1555196492
+            "last_played": 1555196492,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie"
+            ]
         },
         {
             "app_id": 275200,
@@ -569,7 +821,12 @@
             "icon_url": "c8dada6ab21b95ac5ec1942f64d838769f4cd45e",
             "description": "Westerado: Double Barreled. When your family is murdered by a mysterious desperado, you set out into the world to take revenge. Take control of your own fate and that of others, all using your trusty shooting iron.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/275200/header.jpg?t=1729426119",
-            "last_played": 1575846364
+            "last_played": 1575846364,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 280790,
@@ -579,7 +836,16 @@
             "icon_url": "e4937c3f653f127bdfddc17a8a544f887775e6be",
             "description": "A sandbox adventure game as big as your imagination.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/280790/header.jpg?t=1730145664",
-            "last_played": 1505628856
+            "last_played": 1505628856,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie",
+                "Massively Multiplayer",
+                "RPG",
+                "Simulation"
+            ]
         },
         {
             "app_id": 282800,
@@ -589,7 +855,11 @@
             "icon_url": "baaf4be38deeb8a631567ee6c651ca23b65c834a",
             "description": "100% Orange Juice is a digital multiplayer board game populated by developer Orange Juice's all-star cast. Characters from Flying Red Barrel, QP Shooting, Suguri and Sora come together with all-new characters to duke it out... with dice.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282800/74b8f808c2ea623f9aee9ed20c6d76c7e536e137/header.jpg?t=1790441963",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Indie",
+                "Strategy"
+            ]
         },
         {
             "app_id": 286160,
@@ -599,7 +869,14 @@
             "icon_url": "19f5b90e3c7084758f885ded843631b13929fa26",
             "description": "Tabletop Simulator is the only simulator where you can let your aggression out by flipping the table! There are no rules to follow: just you, a physics sandbox, and your friends. Make your own online board games or play the thousands of community created mods. Unlimited gaming possibilities!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286160/header.jpg?t=1772387518",
-            "last_played": 1652830587
+            "last_played": 1652830587,
+            "genres": [
+                "Casual",
+                "Indie",
+                "RPG",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 286690,
@@ -609,7 +886,10 @@
             "icon_url": "353ea01a045c084215bca95519808eaa7319ce0c",
             "description": "In 2013 the world was devastated by an apocalyptic event, annihilating almost all mankind and turning the Earth's surface into a poisonous wasteland. A handful of survivors took refuge in the depths of the Moscow underground, and human civilization entered a new Dark Age. The year is 2033.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/286690/header.jpg?t=1792681167",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 289130,
@@ -619,7 +899,11 @@
             "icon_url": "02277be6b9b09671b857948006316057974d7036",
             "description": "ENDLESS Legend\u2122 is a 4X turn-based fantasy strategy game by the creators of ENDLESS Space\u2122 and Dungeon of the ENDLESS\u2122. Control every aspect of your civilization as you struggle to save your homeworld Auriga. Create your own Legend!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289130/header.jpg?t=1789465099",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "RPG",
+                "Strategy"
+            ]
         },
         {
             "app_id": 291550,
@@ -629,7 +913,12 @@
             "icon_url": "c43fac31b8bf8821764603a14d09412bc3d45f66",
             "description": "An epic platform fighter for up to 8 players online or local. Try casual free-for-alls, ranked matches, or invite friends to a private room. And it's free! Play cross-platform with millions of players on PlayStation, Xbox, Nintendo Switch, iOS, Android &amp; Steam! Frequent updates. Over sixty Legends.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/9b8872bfc11df391e8eb3c1194a38a7bee4529e9/header_alt_assets_13.jpg?t=1795011072",
-            "last_played": 1544591633
+            "last_played": 1544591633,
+            "genres": [
+                "Action",
+                "Indie",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 292030,
@@ -639,7 +928,10 @@
             "icon_url": "7b52d11edee478d652ef4e7103e00644bed2c74c",
             "description": "The Witcher 3: Wild Hunt \u2014 Remastered modernizes the acclaimed role-playing game with a range of upgrades and enhancements. Become monster slayer for hire Geralt of Rivia and journey across a dark fantasy open world in an epic quest to find your adopted daughter Ciri.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/4b5b1ba5061b8a992cc69ac58b4245434edb4296/header.jpg?t=1793900434",
-            "last_played": 1794369818
+            "last_played": 1794369818,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 296470,
@@ -649,7 +941,12 @@
             "icon_url": "c149e3b23f5ee0b6b9706e0dad7c92d329b83b04",
             "description": "Experience the extreme simulated sporting sensation that's sweeping our digital nation! Mount Your Friends is a fiercely competitive sporting event for you to play with your friends in the contextual security of your own home, assuming that your home is not composed of sexual innuendo.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/296470/header.jpg?t=1756939237",
-            "last_played": 1518933158
+            "last_played": 1518933158,
+            "genres": [
+                "Indie",
+                "Simulation",
+                "Sports"
+            ]
         },
         {
             "app_id": 304930,
@@ -659,7 +956,14 @@
             "icon_url": "e18009fb628b35953826efe47dc3be556b689f4c",
             "description": "Unturned is an open-world zombie survival sandbox game. As one of the few not yet turned, you must fight to remain among the living.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304930/161ec2d6ace8a03afdb7a423510ff8f7d8b301ba/header.jpg?t=1783436894",
-            "last_played": 1503094341
+            "last_played": 1503094341,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 306130,
@@ -669,7 +973,13 @@
             "icon_url": "2a0f43963c08a3755682adb2369918c9ad07ef1b",
             "description": "Every legend starts somewhere and in The Elder Scrolls Online, it starts with you. Join millions of players in an online, fantasy RPG set in a vast living Elder Scrolls world.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/306130/786e3fad22ed71dd78ad2f2ae7e41daa62ba2904/header.jpg?t=1792607369",
-            "last_played": 1591823600
+            "last_played": 1591823600,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Massively Multiplayer",
+                "RPG"
+            ]
         },
         {
             "app_id": 310380,
@@ -679,7 +989,8 @@
             "icon_url": "ad6e742508e69c690d94136b3226de22edc42faa",
             "description": null,
             "cover_url": null,
-            "last_played": 0
+            "last_played": 0,
+            "genres": []
         },
         {
             "app_id": 312990,
@@ -689,7 +1000,13 @@
             "icon_url": "63305a7d0473b92c6d8830a3f62527e64c479e7c",
             "description": "The Expendabros have assembled and set their sights on the forces of ruthless arms dealer Conrad Stonebanks in the forests of Eastern Europe.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/312990/header.jpg?t=1728689916",
-            "last_played": 1454023338
+            "last_played": 1454023338,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 319630,
@@ -699,7 +1016,11 @@
             "icon_url": "e54b13da0710a35e7088664a77632e79157d8332",
             "description": "Episode 1 now FREE! Life is Strange is an award-winning and critically acclaimed episodic adventure game that allows the player to rewind time and affect the past, present and future.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/319630/header.jpg?t=1772725755",
-            "last_played": 1609663446
+            "last_played": 1609663446,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 322330,
@@ -709,7 +1030,15 @@
             "icon_url": "a80aa6cff8eebc1cbc18c367d9ab063e1553b0ee",
             "description": "Fight, Farm, Build and Explore Together in the standalone multiplayer expansion to the uncompromising wilderness survival game, Don't Starve.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/050ea9c51a4e96f707309d33b7cdd38e0a6cbfff/header_alt_assets_51.jpg?t=1793044716",
-            "last_played": 1499141527
+            "last_played": 1499141527,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 323580,
@@ -719,7 +1048,12 @@
             "icon_url": "69b336a11a1e8acee4034b970a89c1df7cf53b32",
             "description": "Jotun is a hand-drawn action-exploration game set in Norse mythology. In Jotun, you play Thora, a Viking warrior who died an inglorious death and must prove herself to the Gods to enter Valhalla. Impress the Gods!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/323580/header.jpg?t=1752500989",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 335300,
@@ -729,7 +1063,11 @@
             "icon_url": "6e665503e93d1383b774a68dfea23ac7afc0e3aa",
             "description": "DARK SOULS\u2122 II: Scholar of the First Sin brings the franchise\u2019s renowned obscurity &amp; gripping gameplay to a new level. Join the dark journey and experience overwhelming enemy encounters, diabolical hazards, and unrelenting challenge.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/335300/header.jpg?t=1760721873",
-            "last_played": 1752043917
+            "last_played": 1752043917,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 346110,
@@ -739,7 +1077,14 @@
             "icon_url": "fef1799533131c10f538d2dd697bbbd89e663265",
             "description": "Stranded on the shores of a mysterious island, you must learn to survive. Use your cunning to kill or tame the primeval creatures roaming the land, and encounter other players to survive, dominate... and escape!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/346110/header.jpg?t=1793226330",
-            "last_played": 1777160810
+            "last_played": 1777160810,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "Massively Multiplayer",
+                "RPG"
+            ]
         },
         {
             "app_id": 359050,
@@ -749,17 +1094,27 @@
             "icon_url": "2914eef2904d321bf58adebccc1c92ef6b2c6834",
             "description": "&quot;Shower With Your Dad Simulator 2015: Do You Still Shower With Your Dad?&quot; is a fast paced shower-simulation where you shower with your 8-bit dad.It's good, clean fun!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359050/header.jpg?t=1723593366",
-            "last_played": 1562892352
+            "last_played": 1562892352,
+            "genres": [
+                "Action",
+                "Indie",
+                "Simulation"
+            ]
         },
         {
             "app_id": 359550,
             "name": "Tom Clancy's Rainbow Six Siege",
             "platform": "steam",
             "playtime": 13187,
+            "playtime": 13187,
             "icon_url": "624745d333ac54aedb1ee911013e2edb7722550e",
             "description": "Tom Clancy's Rainbow Six Siege is an elite, tactical team-based shooter where superior planning and execution triumph.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/1c7b1ea3405a69c54429e2aa3dc31f3cbbeaa456/header_alt_assets_28.jpg?t=1792001976",
-            "last_played": 1794699207
+            "last_played": 1794699207,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 360430,
@@ -769,7 +1124,11 @@
             "icon_url": "3df3ee0dfcb254bedbf15822c93a6983f67b0822",
             "description": "After Lincoln Clay's surrogate family, the black mob, is betrayed and killed by the Italian Mafia, Lincoln builds a new family and blazes a path of revenge through the Mafioso responsible.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/360430/header.jpg?t=1792623822",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 367520,
@@ -779,7 +1138,12 @@
             "icon_url": "f6ab055c2366237200b1a31cccbd6cf81e436d72",
             "description": "Forge your own path in Hollow Knight! An epic action adventure through a vast ruined kingdom of insects and heroes. Explore twisting caverns, battle tainted creatures and befriend bizarre bugs, all in a classic, hand-drawn 2D style.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-            "last_played": 1550699221
+            "last_played": 1550699221,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 371970,
@@ -789,7 +1153,13 @@
             "icon_url": "9288677a439edf26c4ca28a8de14a0a40e880d15",
             "description": "Barony is the premier first-person roguelike with cooperative play! Adventure alone, or gather a party with iconic and unusual RPG classes to face off against the brutal dungeons. Test your resourcefulness, wits, and friendships, on your quest to lift the evil lich's curse!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/371970/0f8975e4b2af32eb0d68c309f1eff56d470e73dc/header.jpg?t=1785259607",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 374320,
@@ -799,7 +1169,10 @@
             "icon_url": "7abe1a33129c20cf10d2c74128bbd657a2a2c806",
             "description": "Dark Souls continues to push the boundaries with the latest, ambitious chapter in the critically-acclaimed and genre-defining series. Prepare yourself and Embrace The Darkness!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/header.jpg?t=1748630784",
-            "last_played": 1771220479
+            "last_played": 1771220479,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 377160,
@@ -809,7 +1182,10 @@
             "icon_url": "779c4356ebe32af2af7c9f0bbba595dfe872cd7f",
             "description": "From Bethesda Game Studios, the award-winning creators of Starfield and The Elder Scrolls V: Skyrim, comes Fallout 4. A landmark in open-world RPG design and winner of over 200 \u2018Best Of\u2019 honors, including the DICE and BAFTA Game of the Year.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/377160/header.jpg?t=1786648137",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 380600,
@@ -819,7 +1195,13 @@
             "icon_url": "df6785140de8c32f6baec7fd7fd74c5823459250",
             "description": "Fishing Planet\u00ae is a highly realistic first-person online multiplayer fishing simulator. Developed by avid fishing enthusiasts to bring you the full thrill of actual angling on your PC. Free-to-Play and just a download away!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/380600/28687ef6ac783c3dc5ae9dc6d54c320be08a1992/header_alt_assets_11.jpg?t=1795085056",
-            "last_played": 1458369589
+            "last_played": 1458369589,
+            "genres": [
+                "Massively Multiplayer",
+                "Simulation",
+                "Sports",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 388410,
@@ -829,7 +1211,12 @@
             "icon_url": "a2d5549090144f1bfd9e00f1b460c1ad0aa9c366",
             "description": "The ultimate DARKSIDERS II experience! 1080p native resolution. Reworked and tuned game balancing and loot distribution. Improved Graphic Render Engine for even higher visual quality, lighting and shadows. Improved and reworked level, character and environment graphics.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/388410/header.jpg?t=1754079066",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 391220,
@@ -839,7 +1226,11 @@
             "icon_url": "0b8a37f32ed2b7c934be8aa94d53f71e274c6497",
             "description": "Rise of the Tomb Raider: 20 Year Celebration includes the base game and Season Pass featuring all-new content. Explore Croft Manor in the new \u201cBlood Ties\u201d story, then defend it against a zombie invasion in \u201cLara\u2019s Nightmare\u201d.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391220/29279804029df9b7540caef5c086c9f0393e2e2d/header_alt_assets_0.jpg?t=1792675385",
-            "last_played": 1572115535
+            "last_played": 1572115535,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 391540,
@@ -849,7 +1240,11 @@
             "icon_url": "2ce672b89b63ec1e70d2f12862e72eb4a33e9268",
             "description": "UNDERTALE! The RPG game where you don't have to destroy anyone.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/header.jpg?t=1757349115",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 407530,
@@ -859,7 +1254,15 @@
             "icon_url": "807c673cddebbfee0700a947a75f4872ad136e9b",
             "description": "ARK: The Survival of the Fittest is a prototype spin-off of ARK: Survival Evolved, pitting up to 60 combatants against each other in a fast-paced, action-packed struggle for survival, where players are ultimately pushed into an epic final showdown leading their Dinosaur Armies into battle.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/407530/header.jpg?t=1671847794",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "Massively Multiplayer",
+                "RPG",
+                "Strategy"
+            ]
         },
         {
             "app_id": 409720,
@@ -869,7 +1272,11 @@
             "icon_url": "97527a02b36f8ac4aba21005c2d953cc908a08e1",
             "description": "In BioShock 2, you step into the boots of the most iconic denizen of Rapture, the Big Daddy, as you explore through the decrepit and beautiful fallen city, chasing an unseen foe in search of answers and your own survival.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/409720/header.jpg?t=1740443705",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 413150,
@@ -879,7 +1286,12 @@
             "icon_url": "35d1377200084a4034238c05b0c8930451e2fb40",
             "description": "You've inherited your grandfather's old farm plot in Stardew Valley. Armed with hand-me-down tools and a few coins, you set out to begin your new life. Can you learn to live off the land and turn these overgrown fields into a thriving home?",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-            "last_played": 1474155698
+            "last_played": 1474155698,
+            "genres": [
+                "Indie",
+                "RPG",
+                "Simulation"
+            ]
         },
         {
             "app_id": 424840,
@@ -889,7 +1301,10 @@
             "icon_url": "1904c041f963b5e2cb22b56c370444517cc4e288",
             "description": "Take on the role of Six, a lone child lost in a massive metal vessel known as the Maw, surrounded by dangerous, distorted versions of adults. You\u2019ll need to do your best to escape in one piece or your fate will be worse than you ever dared dream.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/424840/facf9a7a675c6d7f210d96d6b111caffe0386cd5/header.jpg?t=1773135169",
-            "last_played": 1714175231
+            "last_played": 1714175231,
+            "genres": [
+                "Adventure"
+            ]
         },
         {
             "app_id": 431960,
@@ -899,7 +1314,15 @@
             "icon_url": "72edaed9d748c6cf7397ffb1c83f0b837b9ebd9d",
             "description": "Use stunning live wallpapers on your desktop. Animate your own images to create new wallpapers or import videos/websites and share them on the Steam Workshop!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/431960/header.jpg?t=1779452230",
-            "last_played": 1781884791
+            "last_played": 1781884791,
+            "genres": [
+                "Casual",
+                "Indie",
+                "Animation & Modeling",
+                "Design & Illustration",
+                "Photo Editing",
+                "Utilities"
+            ]
         },
         {
             "app_id": 439190,
@@ -909,7 +1332,13 @@
             "icon_url": "ed3383f9deed7e41515d34e544a67258fcf91c23",
             "description": "Stories: The Path of Destinies is an Action RPG, an enchanted storybook filled with madcap fantasy tales, each told by a zippy narrator attuned to the player\u2019s choices and actions.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/439190/5ba5737785c6f9e537a7f0c68b37cf01fec2ee65/header.jpg?t=1788544326",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 444090,
@@ -919,7 +1348,14 @@
             "icon_url": "1565119c17f532338a0645b98e69e1fc1df0c29e",
             "description": "Paladins is the ultimate fantasy team-based shooter experience, with over 50 customizable Champions fighting in 5v5 action across a diverse Realm of modes and maps!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/444090/header.jpg?t=1713560419",
-            "last_played": 1708129117
+            "last_played": 1708129117,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Massively Multiplayer",
+                "Strategy",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 462780,
@@ -929,7 +1365,12 @@
             "icon_url": "4616a0d94eb5864f2933fd0157bb60a27b14d5fe",
             "description": "Deceived by the forces of evil into prematurely bringing about the end of the world, War \u2013 the first Horseman of the Apocalypse \u2013 stands accused of breaking the sacred law by inciting a war between Heaven and Hell.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/462780/header.jpg?t=1754079044",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 471550,
@@ -939,7 +1380,11 @@
             "icon_url": "0b634db73b3ad763a837ae9fbee2038bb4a08919",
             "description": "Nine Parchments is a co-operative blast'em up game of magic mayhem from Frozenbyte, creators of the Trine series!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/471550/header.jpg?t=1793614614",
-            "last_played": 1660028669
+            "last_played": 1660028669,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 477160,
@@ -949,7 +1394,13 @@
             "icon_url": "15c6f6a4d69633a63ee410b24a2417f16d803b06",
             "description": "Human Fall Flat is a hilarious, light-hearted platformer set in floating dreamscapes that can be played solo or with up to 8 players online. Free new levels keep its vibrant community rewarded.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/477160/9258286b309480a3ce438c07cb51fadf3ea2f1d1/header_alt_assets_27.jpg?t=1793018738",
-            "last_played": 1607750744
+            "last_played": 1607750744,
+            "genres": [
+                "Adventure",
+                "Casual",
+                "Indie",
+                "Simulation"
+            ]
         },
         {
             "app_id": 485510,
@@ -959,7 +1410,11 @@
             "icon_url": "fd41da946a73390c9b4bf85e8984560b7e85a53b",
             "description": "Ready to die? Experience the newest brutal action game from Team NINJA and Koei Tecmo Games. In the age of samurai, a lone traveler lands on the shores of Japan. He must fight his way through the vicious warriors and supernatural Yokai that infest the land in order to find that which he seeks.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/485510/header.jpg?t=1775540073",
-            "last_played": 1775098168
+            "last_played": 1775098168,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 488790,
@@ -969,7 +1424,10 @@
             "icon_url": "4012782cf19ec70c18e31508f1a9abcd50d44239",
             "description": "From the creators of South Park, Trey Parker and Matt Stone, comes South Park: The Fractured But Whole, a sequel to 2014's award-winning South Park: The Stick of Truth.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/488790/header.jpg?t=1777994114",
-            "last_played": 1562192433
+            "last_played": 1562192433,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 489830,
@@ -979,7 +1437,10 @@
             "icon_url": "0dfe3eed5658f9fbd8b62f8021038c0a4190f21d",
             "description": "Winner of more than 200 Game of the Year Awards, The Elder Scrolls V: Skyrim Special Edition brings the epic fantasy to life in stunning detail. The Special Edition includes the critically acclaimed game and add-ons with all-new features.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/header.jpg?t=1786648247",
-            "last_played": 1607747192
+            "last_played": 1607747192,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 530700,
@@ -989,7 +1450,11 @@
             "icon_url": "b827f64552754338bd272d6d2095714d77fa15cb",
             "description": "Jump straight into combat in this official standalone FREE total conversion of Arma 3. Argo is a hardcore tactical first-person shooter, in which you fight across unrestricted terrain, and where a single bullet is all it takes. Master your craft to rank up and become (in)famous on the battlefield.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/530700/header.jpg?t=1726044562",
-            "last_played": 1498266884
+            "last_played": 1498266884,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 532210,
@@ -999,7 +1464,10 @@
             "icon_url": "4bc11557267819da12bb45488ffd3f1fb3945279",
             "description": "After a tragic incident, brothers Sean and Daniel Diaz run away from home. Fearing the police, and dealing with Daniel's new telekinetic power, the boys head to Mexico. Each stop on their journey brings new friends and new challenges.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/532210/header.jpg?t=1771868183",
-            "last_played": 1656566127
+            "last_played": 1656566127,
+            "genres": [
+                "Adventure"
+            ]
         },
         {
             "app_id": 554620,
@@ -1009,7 +1477,11 @@
             "icon_url": "3bf0d4bc9563fd21d273123646e74669abb83947",
             "description": "Life is Strange: Before the Storm is a new three part standalone story adventure set three years before the events of the first game. This time play as Chloe Price, a rebel who forms an unlikely friendship with Rachel Amber in a dramatic new story in the BAFTA award winning franchise.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/554620/header.jpg?t=1773409621",
-            "last_played": 1610260957
+            "last_played": 1610260957,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 560380,
@@ -1019,7 +1491,8 @@
             "icon_url": "cb5162531011571b4028a06818a7be9154aa3458",
             "description": null,
             "cover_url": null,
-            "last_played": 1542409332
+            "last_played": 1542409332,
+            "genres": []
         },
         {
             "app_id": 564310,
@@ -1028,8 +1501,12 @@
             "playtime": 571,
             "icon_url": "d0bd5715f05deeb32f030a5d5e06073870b7daf8",
             "description": "Serious Sam Fusion is a central hub for several existing Serious Sam games developed by Croteam. Cool new features, engine upgrades, patches and updates will be released to existing owners for FREE!",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/564310/header.jpg?t=1728688792",
-            "last_played": 1564203804
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/564310/header.jpg?t=1795161836",
+            "last_played": 1564203804,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 570940,
@@ -1039,7 +1516,10 @@
             "icon_url": "d74cfa4f3a2070f45ad8ce44e5f61a6507ee00b6",
             "description": "Then, there was fire. Re-experience the critically acclaimed, genre-defining game that started it all. Beautifully remastered, return to Lordran in stunning high-definition detail running at 60fps.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/570940/header.jpg?t=1778518110",
-            "last_played": 1749423028
+            "last_played": 1749423028,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 582010,
@@ -1049,7 +1529,10 @@
             "icon_url": "6ec147f2d423f435e15eb79b3d82f771913de634",
             "description": "Welcome to a new world! In Monster Hunter: World, the latest installment in the series, you can enjoy the ultimate hunting experience, using everything at your disposal to hunt monsters in a new world teeming with surprises and excitement.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/header.jpg?t=1791439347",
-            "last_played": 1620699439
+            "last_played": 1620699439,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 582660,
@@ -1059,7 +1542,14 @@
             "icon_url": "bf5ccace0a692720984827bf042143d0d4b28a42",
             "description": "Played by over 20 million Adventurers - Black Desert Online is an open-world, action MMORPG. Experience intense, action-packed combat, battle massive world bosses, fight alongside friends to siege and conquer castles, and train in professions such as fishing, trading, crafting, cooking, and more!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582660/3c4172635738d9e5901e340b28136745fd9e491a/header_alt_assets_27.jpg?t=1786645008",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Massively Multiplayer",
+                "RPG",
+                "Strategy"
+            ]
         },
         {
             "app_id": 599140,
@@ -1069,7 +1559,13 @@
             "icon_url": "b37ef6d7eb243b4d9fc017dec7bc11b234f34cc2",
             "description": "Build and manage a medieval graveyard while facing ethical dilemmas and making questionable decisions. Welcome to Graveyard Keeper, the most inaccurate medieval cemetery sim of the year.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/599140/07a4abf278d3029bec1bf7dcff9b2852bdde5250/header.jpg?t=1791579735",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Adventure",
+                "Indie",
+                "RPG",
+                "Simulation"
+            ]
         },
         {
             "app_id": 606280,
@@ -1079,7 +1575,12 @@
             "icon_url": "1f2b21f809d9a409460f23d12061c1b18f6d5a74",
             "description": "Return to an apocalyptic Earth in Darksiders III, a hack-n-slash Action Adventure where players assume the role of FURY in her quest to hunt down and dispose of the Seven Deadly Sins. The most enigmatic of the Four Horsemen, FURY must bring balance to the forces that now ravage Earth.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606280/header.jpg?t=1754079090",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 611500,
@@ -1089,7 +1590,10 @@
             "icon_url": "539032fb1e8b41d0a48ff11bf63bfe7918ace24c",
             "description": "Step into the Arena. Compete against players from around the world in this fast-paced shooter that combines the dark mythos of the original Quake with the skill-based competition of Quake III Arena. Become a Champion.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/611500/header.jpg?t=1790187617",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 617290,
@@ -1099,7 +1603,12 @@
             "icon_url": "0fec2d481028011910bf6fc35c61d19386695128",
             "description": "The world has been thrown into chaos by an ancient evil from another dimension. As one of the last remnants of humanity, you must set out alone or alongside up to two other survivors to face down hordes of deadly enemies to try to carve a foothold, rebuild, and retake what was lost.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/617290/header.jpg?t=1764657526",
-            "last_played": 1768352261
+            "last_played": 1768352261,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 623990,
@@ -1109,7 +1618,8 @@
             "icon_url": "20deaf466474f76f2ffdb345fe56f40fe3af74c0",
             "description": null,
             "cover_url": null,
-            "last_played": 0
+            "last_played": 0,
+            "genres": []
         },
         {
             "app_id": 648800,
@@ -1119,7 +1629,12 @@
             "icon_url": "6a9ae357c4133b1b631b520edd25b1974f3afb68",
             "description": "Raft\u2122 throws you and your friends into an epic oceanic adventure! Alone or together, players battle to survive a perilous voyage across a vast sea! Gather debris, scavenge reefs and build your own floating home, but be wary of the man-eating sharks!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
-            "last_played": 1786520218
+            "last_played": 1786520218,
+            "genres": [
+                "Adventure",
+                "Indie",
+                "Simulation"
+            ]
         },
         {
             "app_id": 654880,
@@ -1129,7 +1644,12 @@
             "icon_url": "7687276ef9fd90f2b427564620a358f66771a84d",
             "description": "Dream Daddy: A Dad Dating Simulator is a game where you play as a Dad and your goal is to meet and romance other hot Dads. Are you ready? Hi ready, I'm Dad.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/654880/header.jpg?t=1785182019",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Casual",
+                "Indie",
+                "Simulation"
+            ]
         },
         {
             "app_id": 678960,
@@ -1139,7 +1659,11 @@
             "icon_url": "e9c6697e32bc165ef0e46768079ed34a28633069",
             "description": "In the face of certain death, we rise. Team up and embark on a journey to the ends of hell to unlock your past and escape your living nightmare in CODE VEIN.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/678960/header.jpg?t=1766015412",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 700580,
@@ -1149,7 +1673,8 @@
             "icon_url": "820be4782639f9c4b64fa3ca7e6c26a95ae4fd1c",
             "description": null,
             "cover_url": null,
-            "last_played": 0
+            "last_played": 0,
+            "genres": []
         },
         {
             "app_id": 710920,
@@ -1159,7 +1684,11 @@
             "icon_url": "bc17b70c4360207b64d6d0b278d04291bafed2e3",
             "description": "DARKSIDERS: GENESIS gives players their first look at the world of DARKSIDERS before the events of the original game. Furthermore, it introduces the fourth and last horseman STRIFE, as well as Co-op gameplay for the first time in the history of the franchise.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/710920/header.jpg?t=1788545404",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 714010,
@@ -1169,7 +1698,15 @@
             "icon_url": "7f3b535e80a43dc0baadd4258d4b38c34c845f0c",
             "description": "Aimlabs is the aim trainer of choice for over 50 Million players, from beginners to esports pros. Our unique aim analysis optimizes your gameplay, targets your weaknesses &amp; builds key skills for any FPS game! Time to warm up with our unlimited scenarios &amp; rank up in-game!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/714010/d5e9221e92990e5736994f070ffcd7c4e3af9345/header.jpg?t=1794000898",
-            "last_played": 1633921172
+            "last_played": 1633921172,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie",
+                "Simulation",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 739630,
@@ -1179,7 +1716,12 @@
             "icon_url": "125673b382059f666ec81477173380a76e1df0be",
             "description": "Phasmophobia is a 4 player online co-op psychological horror. Paranormal activity is on the rise and it\u2019s up to you and your team to use all the ghost-hunting equipment at your disposal in order to gather as much evidence as you can.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/c227a2855aba60f3657bc0c3a46515b8c41fb2b6/header.jpg?t=1794312564",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Indie",
+                "Early Access"
+            ]
         },
         {
             "app_id": 750920,
@@ -1189,7 +1731,11 @@
             "icon_url": "7db38cff16091c9c058892fcfeee102a6ed589d9",
             "description": "As Lara Croft races to save the world from a Maya apocalypse, she must become the Tomb Raider she is destined to be.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/750920/86f9744a410121ff869cc19f63aa9e3dfcf54b8d/header_alt_assets_0.jpg?t=1792675045",
-            "last_played": 1598760942
+            "last_played": 1598760942,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 774361,
@@ -1199,7 +1745,12 @@
             "icon_url": "4adaff16db14b2cf3bcfda2c523f0d4d68e15d6f",
             "description": "Blasphemous is a brutal action-platformer with skilled hack\u2019n slash combat set in the nightmare world of Cvstodia. Explore, upgrade your abilities, and perform savage executions on the hordes of enemies that stand between you and your quest to break eternal damnation.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/header.jpg?t=1780479368",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 774861,
@@ -1209,7 +1760,14 @@
             "icon_url": "c6991b5658dcefeb09f867784b8b4780f4ad2d7c",
             "description": "Project Winter 2.0: Cabin Fever is an 8-player survival and social deception game where teamwork is vital, but betrayal is inevitable. Face the wilderness, uncover traitors, and survive paranoia in this streamlined yet chaotic multiplayer experience.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774861/6f25285a73c7aa9c652ee701f8080dca790c1961/header.jpg?t=1759330361",
-            "last_played": 1641197777
+            "last_played": 1641197777,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie",
+                "Strategy"
+            ]
         },
         {
             "app_id": 814380,
@@ -1219,7 +1777,11 @@
             "icon_url": "2704fb9c5465045d00a5b19a0cb1e9bdabbd15cc",
             "description": "Game of the Year - The Game Awards 2019 Best Action Game of 2019 - IGN Carve your own clever path to vengeance in the award winning adventure from developer FromSoftware, creators of Bloodborne and the Dark Souls series. Take Revenge. Restore Your Honor. Kill Ingeniously.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-            "last_played": 1786157402
+            "last_played": 1786157402,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 844870,
@@ -1229,7 +1791,12 @@
             "icon_url": "2947d156a2633c9a5c092d2a14890bc56a342b70",
             "description": "&quot;KurtzPel is an anime-styled, action battle game from a third-person perspective. Players can battle it out in both PvP and PvE mission-based battle modes with massive boss monsters. Players utilize Karmas (the method used to indicate weapon and class types) when charging into battle. Each character gets to use two types of Karmas.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844870/header.jpg?t=1736998800",
-            "last_played": 1659247270
+            "last_played": 1659247270,
+            "genres": [
+                "Action",
+                "Free To Play",
+                "Early Access"
+            ]
         },
         {
             "app_id": 858710,
@@ -1239,7 +1806,11 @@
             "icon_url": "6d05b74030eea68e4816c3c4ca565131c378d338",
             "description": "Gravity Circuit is a flashy action packed 2D platformer in the spirit of console classics. Follow Kai, a lone operative war hero who harnesses the mysterious powers of the Gravity Circuit, on an adventure in a futuristic world inhabited by sentient robots.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/858710/header.jpg?t=1780932500",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Indie"
+            ]
         },
         {
             "app_id": 870780,
@@ -1249,7 +1820,11 @@
             "icon_url": "3438e3a03c82194349d66f99ee642ba59cbcc3dc",
             "description": "Winner of over 80 awards, CONTROL is a visually stunning third-person action-adventure that will keep you on the edge of your seat.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/870780/ec621653454cdad232187af4eb79f23c05aceca5/header.jpg?t=1781607969",
-            "last_played": 1662337465
+            "last_played": 1662337465,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 892970,
@@ -1259,7 +1834,13 @@
             "icon_url": "2f64c9a826e2c6cf3253fea4834c2e612db09143",
             "description": "A collaborative exploration and survival game for 1-10 players, set in a procedurally generated afterlife inspired by Viking culture. Battle, build, and conquer your way to a saga worthy of Odin\u2019s patronage!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/df65cafab20dae97a243c7cc988e8bf959e4b906/header.jpg?t=1791544831",
-            "last_played": 1671763892
+            "last_played": 1671763892,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 936790,
@@ -1269,7 +1850,11 @@
             "icon_url": "d779927517f9ba9a078016c47d50e3a5648f0585",
             "description": "Alex Chen hides her 'curse': the psychic power of Empathy, the ability to absorb the emotions of others. When her brother dies in a so-called accident, Alex must embrace her power to find the truth.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/936790/header.jpg?t=1771867255",
-            "last_played": 1721542120
+            "last_played": 1721542120,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 945360,
@@ -1279,7 +1864,10 @@
             "icon_url": "b82c3f46da8f3c918e1c9e0d18bd6fa8fcef6801",
             "description": "An online and local party game of teamwork and betrayal for 4-15 players...in space!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/d611f3f87743b5121532023b1d3ee2dd0e96e772/header.jpg?t=1793821899",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Casual"
+            ]
         },
         {
             "app_id": 978520,
@@ -1289,7 +1877,12 @@
             "icon_url": "84fc57d09dee3845456c83398034d1ded7f40658",
             "description": "Legend of Keepers is the perfect mix between Dungeon Defender and Roguelite. You have been hired as a dungeon manager by the Dungeons Company. Your job is simple: protect their dungeons!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/978520/header.jpg?t=1765920747",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Indie",
+                "RPG",
+                "Strategy"
+            ]
         },
         {
             "app_id": 1030300,
@@ -1299,7 +1892,12 @@
             "icon_url": "b4a999c1302e3ac123c041fd41bb8a34528c6ab5",
             "description": "Discover a vast, haunted kingdom in Hollow Knight: Silksong! Explore, fight and survive as you ascend to the peak of a land ruled by silk and song.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/7983574d464e6559ac7e24275727f73a8bcca1f3/header.jpg?t=1776125736",
-            "last_played": 1788994150
+            "last_played": 1788994150,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 1030830,
@@ -1309,7 +1907,11 @@
             "icon_url": "f80e173ad5c242ca0d41e30af1f6358d1e64d9b4",
             "description": "War hero Vito Scaletta becomes entangled with the mob in hopes of paying his father\u2019s debts. Vito works to prove himself, climbing the family ladder with crimes of larger reward and consequence.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030830/header.jpg?t=1795032851",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 1030840,
@@ -1319,7 +1921,11 @@
             "icon_url": "883ceebf7d8ebce37c9244a62777ef4a800393ce",
             "description": "Nach einer Begegnung mit der Mafia findet sich der Taxifahrer Tommy Angelo widerwillig in der Welt des organisierten Verbrechens wieder. Doch schon bald sind die Verlockungen zu stark.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/header.jpg?t=1786727529",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure"
+            ]
         },
         {
             "app_id": 1048540,
@@ -1329,7 +1935,13 @@
             "icon_url": "6e1b26ff2784ab5695396695708e16a7c9a07be9",
             "description": "Let\u2019s bring back all the good memories of the incredible, brave and lovely Kao the Kangaroo. Immerse yourself in a classic 3D action-adventure platformer where Kao runs, jumps, and fights lots of enemies.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1048540/header.jpg?t=1712232858",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Racing"
+            ]
         },
         {
             "app_id": 1056640,
@@ -1338,8 +1950,14 @@
             "playtime": 242,
             "icon_url": "c54fa2778a5ebfa0d51e240f6782eb4af73e5b63",
             "description": "Phantasy Star Online 2 New Genesis is a free-to-play action MMO. Join players around the world to explore the planet Halpha and fight in epic battles as ARKS Defenders! Unleash your imagination with our ultimate character creation experience and creative spaces to create your own phantasy.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/10c2c4df29004d5397c01e1819d209a464332ead/header.jpg?t=1789697731",
-            "last_played": 1659765818
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1056640/10c2c4df29004d5397c01e1819d209a464332ead/header.jpg?t=1795139494",
+            "last_played": 1659765818,
+            "genres": [
+                "Action",
+                "Massively Multiplayer",
+                "RPG",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1091500,
@@ -1349,7 +1967,10 @@
             "icon_url": "6897c3848f3e0350d512f59d5bae174a1e3739f9",
             "description": "Cyberpunk 2077 is an open-world, action-adventure RPG set in the dark future of Night City \u2014 a dangerous megalopolis obsessed with power, glamor, and ceaseless body modification.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
-            "last_played": 1716354878
+            "last_played": 1716354878,
+            "genres": [
+                "RPG"
+            ]
         },
         {
             "app_id": 1110910,
@@ -1359,7 +1980,11 @@
             "icon_url": "93aec806d86b09186b9f0258ec25b606dfea7d96",
             "description": "Their Flesh is Your Armor. Mortal Shell is a deep action-RPG that tests your sanity and resilience in a shattered world. Survival demands superior awareness, precision, and instincts. Possess lost warriors, track down hidden sanctums of the devout, and face formidable foes.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1110910/2695c5fe40198e5ada83472e0250f3e6b7e5726e/header.jpg?t=1785160664",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 1172470,
@@ -1369,7 +1994,12 @@
             "icon_url": "8986dd626da56db5f3fe09bc1b8871739de8b00d",
             "description": "Apex Legends is the award-winning, free-to-play Hero Shooter from Respawn Entertainment. Master an ever-growing roster of legendary characters with powerful abilities, and experience strategic squad play and innovative gameplay in the next evolution of Hero Shooter and Battle Royale.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/dc5c390e9a273a7248f75c1b2d59987f6179323c/header_alt_assets_7.jpg?t=1794958367",
-            "last_played": 1764051327
+            "last_played": 1764051327,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1180660,
@@ -1379,7 +2009,11 @@
             "icon_url": "6eb40e6f71226ce5bea75601a1ec0f9d6f647dd1",
             "description": "Tell Me Why is the multi-award winning episodic adventure game from Dontnod Entertainment in which twins use their supernatural bond to discover the truth of their troubled past.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1180660/header.jpg?t=1780349055",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Adventure",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1245620,
@@ -1389,7 +2023,11 @@
             "icon_url": "b6e290dd5a92ce98f89089a207733c70c41a1871",
             "description": "THE CRITICALLY ACCLAIMED FANTASY ACTION RPG. Rise, Tarnished, and be guided by grace to brandish the power of the Elden Ring and become an Elden Lord in the Lands Between.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-            "last_played": 1774840790
+            "last_played": 1774840790,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 1281930,
@@ -1399,7 +2037,14 @@
             "icon_url": "e8a125078a31b8475994e8ce4d8d6fdd6becc131",
             "description": "Dig, Fight, and Build your way through the world of player-created mods on Terraria with tModLoader - this DLC makes modding Terraria a reality!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1281930/header.jpg?t=1793819597",
-            "last_played": 1767137072
+            "last_played": 1767137072,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1282100,
@@ -1409,7 +2054,12 @@
             "icon_url": "7223e40d6e1d9a25db48cce857d1b83c5f2c5704",
             "description": "REMNANT II\u00ae pits survivors of humanity against new deadly creatures and god-like bosses across terrifying worlds. Play solo or co-op with two other friends to explore the depths of the unknown to stop an evil from destroying reality itself.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
-            "last_played": 1717196821
+            "last_played": 1717196821,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 1290000,
@@ -1419,7 +2069,12 @@
             "icon_url": "cdc9126e41c1968c52fb86b46f0391db1fa23420",
             "description": "Release the Pressure with PowerWash Simulator! Wash away your worries with the soothing sounds of high-pressure water. Fire up your power washer and blast away every speck of dirt and grime you can find, all with the simple satisfaction of power-washing to a sparkling finish.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1290000/header.jpg?t=1780392261",
-            "last_played": 1651451056
+            "last_played": 1651451056,
+            "genres": [
+                "Casual",
+                "Indie",
+                "Simulation"
+            ]
         },
         {
             "app_id": 1325200,
@@ -1429,7 +2084,11 @@
             "icon_url": "3c0fa7884573c619e65a173f00aaa6c0f499d2ec",
             "description": "Battle hordes of yokai in this masocore Action RPG. Create your protagonist and embark on an adventure through a myriad of locales across Japan during the Sengoku period. Utilize the new Yokai Shift ability to defeat even the most ferocious yokai and be prepared to brave through Dark Realms created by your enemies.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1325200/header.jpg?t=1775540023",
-            "last_played": 1785891571
+            "last_played": 1785891571,
+            "genres": [
+                "Action",
+                "RPG"
+            ]
         },
         {
             "app_id": 1359090,
@@ -1439,7 +2098,12 @@
             "icon_url": "435172a2df3695389d00ea2c78d820c9e748f01e",
             "description": "Zero Hour is a tactical FPS with online team-based game play that takes place in a variety of fictional locations interpreted in Bangladesh with Real-life scale &amp; resource management. It brings a grounded, close quarter combat experience to the game.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1359090/header.jpg?t=1759214865",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Simulation",
+                "Strategy"
+            ]
         },
         {
             "app_id": 1422450,
@@ -1449,7 +2113,10 @@
             "icon_url": "f6da1420a173324d49bcd470fa3eee781ad0fa5e",
             "description": "Deadlock is a multiplayer game in early development.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1422450/aa249c5e8cc8f90941bd1dbdc311773cd1afe065/header.jpg?t=1790716179",
-            "last_played": 1729137748
+            "last_played": 1729137748,
+            "genres": [
+                "Action"
+            ]
         },
         {
             "app_id": 1449850,
@@ -1459,7 +2126,12 @@
             "icon_url": "35626d2f6ccc0ef2fd167a8b519a2f4f944a9bb5",
             "description": "Yu-Gi-Oh! MASTER DUEL is the ultimate free-to-play cross-platform strategy card game with fast-paced Duels, stunning HD graphics and a new, dynamic soundtrack! Get ready to challenge Duelists around the world!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449850/c3f87e2374fab93f9f05661493bdf4e43ea70776/header.jpg?t=1793252158",
-            "last_played": 1769209290
+            "last_played": 1769209290,
+            "genres": [
+                "Simulation",
+                "Strategy",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1501750,
@@ -1469,7 +2141,12 @@
             "icon_url": "f2e5d49aab202dc9b12b6bfca1d9cf96bd2ab097",
             "description": "A vast world awaits in the medieval, dark fantasy action-RPG, Lords of the Fallen. As a fabled Dark Crusader, embark on an epic quest to overthrow Adyr, the demon God. The final major update Version 2.5 is out now: features deadlier boss battles and all-new Veteran Mode.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1501750/c793d85dc133f22112c7283b79dd89e2c0aa58a4/header.jpg?t=1792592985",
-            "last_played": 1783740737
+            "last_played": 1783740737,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 1507190,
@@ -1479,7 +2156,12 @@
             "icon_url": "f4bb2176803e4b08c0da1032ea59d9a995ccff5b",
             "description": "Welcome to the Museum! Machinika Museum is a mystery game where you discover beautiful and mysterious machines of extra-terrestrial origins in an atmospheric galaxy-spanning 3D puzzle game. Will you be able to understand their stories and discover what happened to their previous owner?",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1507190/header.jpg?t=1744988304",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Adventure",
+                "Casual",
+                "Indie"
+            ]
         },
         {
             "app_id": 1593500,
@@ -1489,7 +2171,12 @@
             "icon_url": "8aa5e7e0e55cad682c7f2e65e075c3bc04dfc1cb",
             "description": "His vengeance against the Gods of Olympus years behind him, Kratos now lives as a man in the realm of Norse Gods and monsters. It is in this harsh, unforgiving world that he must fight to survive\u2026 and teach his son to do the same.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/header.jpg?t=1763059412",
-            "last_played": 1725929154
+            "last_played": 1725929154,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 1599340,
@@ -1499,7 +2186,14 @@
             "icon_url": "4e4ef2862189e1f1d3052125fb1ed6cb42bcaaf8",
             "description": "Embark on an odyssey for the Lost Ark in a vast, vibrant world: explore new lands, seek out lost treasures, and test yourself in thrilling action combat in this action-packed free-to-play RPG.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599340/header.jpg?t=1763571534",
-            "last_played": 1666595040
+            "last_played": 1666595040,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Massively Multiplayer",
+                "RPG",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1607680,
@@ -1509,7 +2203,13 @@
             "icon_url": "fcfff47466da4d40a2f1aa12fc941e2955f55038",
             "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1607680/header.jpg?t=1773071421",
-            "last_played": 1755408931
+            "last_played": 1755408931,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie"
+            ]
         },
         {
             "app_id": 1623730,
@@ -1519,7 +2219,13 @@
             "icon_url": "f5523077a8f4c923c2e8d8c17794b3319035fa73",
             "description": "Fight, farm, build and work alongside mysterious creatures called &quot;Pals&quot; in this completely new multiplayer, open world survival and crafting game!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/6912f19c43a95ff5fe514eedd35e68bf12335459/header.jpg?t=1794456666",
-            "last_played": 1706506047
+            "last_played": 1706506047,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 1625450,
@@ -1529,7 +2235,13 @@
             "icon_url": "a123e3d10527fbdf3fea7ea235e11b41da3754dc",
             "description": "Muck is a survival-roguelike. Collect resources, find items &amp; build a base to survive for as long as you can.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1625450/header.jpg?t=1625163481",
-            "last_played": 1625864198
+            "last_played": 1625864198,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Free To Play",
+                "Indie"
+            ]
         },
         {
             "app_id": 1627720,
@@ -1539,7 +2251,12 @@
             "icon_url": "978b39341282c22c22264141f9618c36094b4214",
             "description": "Lies of P is a thrilling soulslike that takes the story of Pinocchio, turns it on its head, and sets it against the darkly elegant backdrop of the Belle Epoque era.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1627720/header.jpg?t=1794963244",
-            "last_played": 1749771395
+            "last_played": 1749771395,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 1809540,
@@ -1549,7 +2266,12 @@
             "icon_url": "9ba25f8e1b636ee56cc37196eb6fbcc13defac8e",
             "description": "Nine Sols is a lore rich, hand-drawn 2D action-platformer featuring Sekiro-inspired deflection focused combat. Embark on a journey of eastern fantasy, explore the land once home to an ancient alien race, and follow a vengeful hero\u2019s quest to slay the 9 Sols, formidable rulers of this forsaken realm.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1809540/header.jpg?t=1782464830",
-            "last_played": 1757375507
+            "last_played": 1757375507,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 1816670,
@@ -1559,7 +2281,11 @@
             "icon_url": "4fb2015d970fe8faebecc10e249a9a1922afddfe",
             "description": "GUNDAM EVOLUTION is a fast-paced and immersive team based FPS game where you pilot Mobile Suits from the smash hit Gundam anime.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1816670/header.jpg?t=1708023347",
-            "last_played": 1666739995
+            "last_played": 1666739995,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1869590,
@@ -1569,7 +2295,12 @@
             "icon_url": "5e07146c770962edaf303e907447d63538d67948",
             "description": "It's either not for you or the best thing you ever played",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1869590/header.jpg?t=1780941066",
-            "last_played": 1693449421
+            "last_played": 1693449421,
+            "genres": [
+                "Action",
+                "Strategy",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 1966720,
@@ -1579,7 +2310,13 @@
             "icon_url": "80d2453285274e4723c884a671cdd3f8fe2f766f",
             "description": "A co-op horror about scavenging at abandoned moons to sell scrap to the Company.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/header.jpg?t=1775380053",
-            "last_played": 1703300143
+            "last_played": 1703300143,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "Early Access"
+            ]
         },
         {
             "app_id": 2064650,
@@ -1589,7 +2326,13 @@
             "icon_url": "41554497b2fc3410ee76d45af00d6f2ab4003990",
             "description": "Embark together on your fantasy adventure! Set hundreds of years in the future on the distant planet of Aida, the shared open-world RPG, anime-infused sci-fi adventure Tower of Fantasy now is officially available on Steam.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2064650/9d1884cad51adb615d0fd9958e715e5c98027e5a/header.jpg?t=1792393433",
-            "last_played": 1708749852
+            "last_played": 1708749852,
+            "genres": [
+                "Action",
+                "Massively Multiplayer",
+                "RPG",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 2071500,
@@ -1599,7 +2342,11 @@
             "icon_url": "292b5774c6f5bed57f796635d47d0fde74441b9b",
             "description": "Seek out and solve 10,000+ puzzles at your own pace across this sublime puzzle game.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2071500/header.jpg?t=1730308751",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 2073850,
@@ -1609,7 +2356,11 @@
             "icon_url": "9532db560dca3b4982f4af3f5981b6b2ce2a6909",
             "description": "THE FINALS is the ultimate free-to-play FPS Game Show. Compete across fast-paced Modes and stunning Arenas, with unparalleled, unscripted destruction that turns the environment into your greatest Weapon. Steal the Show!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2073850/4b0efa1275c8cedc030209eb174af726a5ca1776/header.jpg?t=1794480042",
-            "last_played": 1703383667
+            "last_played": 1703383667,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 2114740,
@@ -1619,7 +2370,12 @@
             "icon_url": "4e6e9d55da3e45a19088852530126c02ac0b1d53",
             "description": "The Penitent One awakens as Blasphemous 2 joins him once again in an endless struggle against The Miracle. Dive into a perilous new world filled with mysteries and secrets to discover, and tear your way through monstrous foes that stand between you and your quest to end the cycle once and for all.\u202f",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2114740/f159b10bb670fabbe0a4a1837b16547f9f9f6a78/header.jpg?t=1790929406",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 2149010,
@@ -1629,7 +2385,10 @@
             "icon_url": "6d1326d97decbaeddca21c14daa5041d464a1a63",
             "description": "(Re)-Discover the dark whimsical tale of Little Nightmares, now enhanced in stunning 4K and 60 FPS. Play as Six, a lone child trapped in The Maw, a massive vessel inhabited by monstrous, distorted versions of adults. Sneak, hide, and survive in a world where your childhood fears come to life.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2149010/8f1da102713653906647c5024843479395be3394/header.jpg?t=1760951366",
-            "last_played": 0
+            "last_played": 0,
+            "genres": [
+                "Adventure"
+            ]
         },
         {
             "app_id": 2357570,
@@ -1639,7 +2398,11 @@
             "icon_url": "da42bd294c941d5947b1bc2c2b2efa1313d36a91",
             "description": "Overwatch\u00ae, A FUTURE WORTH FIGHTING FOR! Overwatch\u00ae is an always-on and ever-evolving free-to-play, team-based action game set in an optimistic future, where every match is the ultimate 5v5 or 6v6 battlefield brawl.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2357570/5c208b2699cd38ed6125d039be388fa744db54a4/header_alt_assets_23.jpg?t=1793732501",
-            "last_played": 1792041536
+            "last_played": 1792041536,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 2407270,
@@ -1648,8 +2411,14 @@
             "playtime": 1815,
             "icon_url": "d29381603675b48889feaca5a73819057bdc0be0",
             "description": "In the distant future when civilization is on the verge of extinction, people follow the legend of the Elysium in the last city, Havenswell. In this post-apocalyptic wasteland sci-fi ARPG, you will play as Arrisa, a Blader with immortality, and explore the city ruin to find the hope of a new life.",
-            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407270/header.jpg?t=1790139241",
-            "last_played": 1770701272
+            "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2407270/header.jpg?t=1795143596",
+            "last_played": 1770701272,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie",
+                "RPG"
+            ]
         },
         {
             "app_id": 2448970,
@@ -1659,7 +2428,15 @@
             "icon_url": "201fba799c5d5da52d9dce59ccc0ba5ba2d73dbc",
             "description": "Dungeonborne is a first-person PvPvE dungeon crawler blending extraction gameplay with iconic fantasy class design. In a world of sword and sorcery, delve into ominous dungeons, face terrifying monsters, and outwit adventurers for treasure. Find an extraction portal to survive and fight another day.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2448970/header.jpg?t=1740709894",
-            "last_played": 1722154625
+            "last_played": 1722154625,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG",
+                "Strategy",
+                "Free To Play",
+                "Early Access"
+            ]
         },
         {
             "app_id": 2641470,
@@ -1669,7 +2446,11 @@
             "icon_url": "15966b181f62d666fde66ebaface3fd170d03fca",
             "description": "Spectre Divide is the genre-evolving, free-to-play 3v3 tactical shooter driven by Duality. Use Duality to control two bodies in real-time, letting you defend two sites at once, cover your own cross, or even trade yourself. Master tactical gunplay and an arsenal of future tech to achieve infamy.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2641470/header.jpg?t=1745278846",
-            "last_played": 1725586175
+            "last_played": 1725586175,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 2680010,
@@ -1679,7 +2460,12 @@
             "icon_url": "6b814f92e25cec848c9729ce26c8f39afcc6e5f7",
             "description": "The First Berserker: Khazan is a hardcore action role-playing game. The player will become Khazan, the great general of the Pell Los Empire, who overcame death, and sets out to reveal the incidents that led to his downfall and seek vengeance on his enemies.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2680010/header.jpg?t=1776936760",
-            "last_played": 1769236889
+            "last_played": 1769236889,
+            "genres": [
+                "Action",
+                "Adventure",
+                "RPG"
+            ]
         },
         {
             "app_id": 2709570,
@@ -1689,7 +2475,13 @@
             "icon_url": "df024275a7ba53c79008b45c0d74b4a2e6a2069b",
             "description": "The multiplayer supermarket has arrived to your neighbourhood for free! Stock your shop space, unlock perks and franchises, hire employees or chase those pesky shoplifters. The more players, the more action!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2709570/header.jpg?t=1770930541",
-            "last_played": 1723699410
+            "last_played": 1723699410,
+            "genres": [
+                "Casual",
+                "Indie",
+                "Simulation",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 2767030,
@@ -1699,7 +2491,17 @@
             "icon_url": "839b4712925b95702ca56e0c4d399adf54f4d617",
             "description": "Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continually evolving Marvel universe!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/7478b178af13d5ca22214631366b08e867f7f9b0/header.jpg?t=1795078806",
-            "last_played": 1763272950
+            "last_played": 1763272950,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Massively Multiplayer",
+                "Racing",
+                "RPG",
+                "Strategy",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 2881650,
@@ -1709,7 +2511,12 @@
             "icon_url": "513cf7f2e22c94f4372369e29bffccc4c239e9c0",
             "description": "Film your friends doing scary things to become Sp\u00f6\u00f6kTube famous! (strongly advised to not go alone)",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2881650/header.jpg?t=1785137321",
-            "last_played": 1712969064
+            "last_played": 1712969064,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Indie"
+            ]
         },
         {
             "app_id": 2889840,
@@ -1719,7 +2526,8 @@
             "icon_url": "447a40204e5dde6807faf705d162b5b98aa0eeed",
             "description": "",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2889840/header.jpg?t=1741905593",
-            "last_played": 1724283617
+            "last_played": 1724283617,
+            "genres": []
         },
         {
             "app_id": 3564740,
@@ -1729,7 +2537,19 @@
             "icon_url": "531ce29af277670c3aedc30d3b0bef92ee1b18c4",
             "description": "Step into an open-world action-adventure RPG set in ancient China. Uncover the secrets of your own identity as you rise from a humble village wanderer to the sword master of the imperial capital. Learn martial arts and build your reputation as a hero or a bringer of chaos in this free wuxia world.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3564740/0247f0fd5d9007ac397fbed65c62f6ed14e0341f/header_alt_assets_11.jpg?t=1794552485",
-            "last_played": 1763243391
+            "last_played": 1763243391,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Casual",
+                "Indie",
+                "Massively Multiplayer",
+                "Racing",
+                "RPG",
+                "Simulation",
+                "Strategy",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 4126040,
@@ -1739,7 +2559,16 @@
             "icon_url": "911829a13677bc978f6408f89e221aaabc0e4de6",
             "description": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4126040/c1ee5babadf5d46000587a5eaf5901bbb6b7013c/header.jpg?t=1794557178",
-            "last_played": 1790549750
+            "last_played": 1790549750,
+            "genres": [
+                "Action",
+                "Adventure",
+                "Massively Multiplayer",
+                "RPG",
+                "Simulation",
+                "Strategy",
+                "Free To Play"
+            ]
         },
         {
             "app_id": 4128260,
@@ -1749,7 +2578,11 @@
             "icon_url": "cc96b1a760e4aafef7a407f25e3d1c70475808cb",
             "description": "Highguard is a PvP raid shooter where players will ride, fight, and raid as Wardens, arcane gunslingers sent to fight for control of a mythical continent.",
             "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4128260/1b3860b26aa2a3d18aa1d80db4d39277295b3308/header.jpg?t=1773274959",
-            "last_played": 1769494143
+            "last_played": 1769494143,
+            "genres": [
+                "Action",
+                "Free To Play"
+            ]
         }
     ]
 }

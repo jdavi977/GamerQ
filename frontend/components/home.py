@@ -6,6 +6,7 @@ import customtkinter as ctk
 from PIL import Image, ImageDraw, ImageTk
 
 from backend.json_storage import load_achievements, load_library
+from backend.recommendation_system import recommend_games
 from frontend.components import theme
 from frontend.components.reusable_elements import (
     achievement_percentage,
@@ -231,12 +232,19 @@ def recently_played(games, count):
 # random.sample to make it.
 def placeholder_recommendations(games, exclude, count):
     excluded_ids = {game.app_id for game in exclude}
-    pool = [
-        game
+    eligible_ids = [
+        game.app_id
         for game in games
         if can_display(game) and game.app_id not in excluded_ids
     ]
-    return random.sample(pool, min(count, len(pool)))
+
+    recommendations = recommend_games(limit = count, eligible_ids = eligible_ids)
+
+    return [
+        item['game']
+        for item in recommendations
+    ]
+    # return random.sample(pool, min(count, len(pool)))
 
 
 # This part makes the small recommendation cards, I'm using CTkFrame and

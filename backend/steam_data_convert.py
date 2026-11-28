@@ -26,6 +26,13 @@ def import_lib(steam_id: str):
                 store_rate_limited = True
                 details = {}
 
+        # get genres
+        genres = [
+            genre["description"]
+            for genre in details.get("genres", [])
+            if "description" in genre
+        ]
+
         game = Game(
             app_id=x["appid"],
             name=x.get("name", "Unknown Game"),
@@ -35,6 +42,7 @@ def import_lib(steam_id: str):
             description=details.get("short_description"),
             cover_url=details.get("header_image"),
             last_played=x.get("rtime_last_played"),
+            genres=genres,
         )
 
         games.append(game)
