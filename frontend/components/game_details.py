@@ -110,6 +110,9 @@ class GameDetails(ctk.CTkFrame):
     # ______________________________ DETAILS ________________________________
 
     def create_details(self):
+        previous_container = getattr(self, "details_container", None)
+        if previous_container is not None:
+            previous_container.destroy()
 
         # ___________________________ DETAILS CONTAINER _____________________
         self.details_container = ctk.CTkScrollableFrame(
@@ -259,7 +262,6 @@ class GameDetails(ctk.CTkFrame):
             self._resize_job = None
 
         # rebuild the details side of the page for the new game
-        self.details_container.destroy()
         self.create_details()
 
     # ______________________________ COVER __________________________________
@@ -330,12 +332,16 @@ class GameDetails(ctk.CTkFrame):
 
     def show_info(self):
 
-        # get the progress and completion status from the backend
+        # calculate the achievement progress
         result = completion_classifier.process_game_completion(
             self.game.app_id, self.achievements
         )
+        completion_classifier.save_completion_result(result)
 
-        #
+        # get_status() prioritizes any frontend manual override
+        status_info = completion_classifier.get_status(self.game.app_id)
+        completion_status = status_info["completion_status"]
+        is_manual = status_info["is_manual"]
 
         # the store text can contain codes like &quot; so convert them
         description = unescape(self.game.description or "")
@@ -467,6 +473,17 @@ class GameDetails(ctk.CTkFrame):
 
         # ___________________ STATISTICS: COMPLETION STATUS _________________
 
+        status_styles = {
+            "Complete": (theme.BLUE, theme.TEXT),
+            "Likely Complete": (theme.BLUE, theme.TEXT),
+            "Incomplete": (theme.CARD_BORDER, theme.TEXT_DIM),
+            "Manual Review": (theme.ORANGE, theme.TEXT),
+        }
+        border_color, text_color = status_styles.get(
+            completion_status,
+            (theme.CARD_BORDER, theme.TEXT_DIM),
+        )
+
         # completion status label
         self.completion_heading = ctk.CTkLabel(
             self.game_details_frame,
@@ -481,7 +498,7 @@ class GameDetails(ctk.CTkFrame):
             self.game_details_frame,
             fg_color=theme.CARD,
             border_width=1,
-            border_color=theme.CARD_BORDER,
+            border_color=border_color,
             corner_radius=10,
         )
         self.completion_badge.pack(anchor="w")
@@ -489,11 +506,41 @@ class GameDetails(ctk.CTkFrame):
         # status text inside badge
         self.completion_badge_label = ctk.CTkLabel(
             self.completion_badge,
-            text=result["completion_status"],
+            text=completion_status or "Manual Review",
             font=(theme.FONT_FAMILY, 14, "bold"),
-            text_color=theme.TEXT_DIM,
+            text_color=text_color,
         )
         self.completion_badge_label.pack(padx=15, pady=6)
+
+        self.manual_status_menu = ctk.CTkOptionMenu(
+            self.game_details_frame,
+            values=list(COMPLETION_STATUS_OPTIONS),
+            command=self.change_manual_status,
+        )
+        self.manual_status_menu.set(completion_status or "Manual Review")
+        self.manual_status_menu.pack(anchor="w", pady=(10, 0))
+
+        if is_manual:
+            self.clear_manual_button = ctk.CTkButton(
+                self.game_details_frame,
+                text="Clear manual status",
+                font=(theme.FONT_FAMILY, 13),
+                fg_color=theme.BUTTON_GRAY,
+                hover_color=theme.BUTTON_GRAY_HOVER,
+                command=self.clear_manual_status,
+            )
+            self.clear_manual_button.pack(anchor="w", pady=(8, 0))
+
+    def change_manual_status(self, status):
+        completion_classifier.set_manual_status(
+            self.game.app_id,
+            status,
+        )
+        self.create_details()
+
+    def clear_manual_status(self):
+        completion_classifier.clear_manual_status(self.game.app_id)
+        self.create_details()
 
     # ______________________________ ACHIEVEMENTS ___________________________
 
@@ -618,6 +665,13 @@ CARDS_PER_PAGE = 50
 
 # covers that were already downloaded, so each one is only fetched once
 covers = {}
+
+COMPLETION_STATUS_OPTIONS = (
+    "Complete",
+    "Likely Complete",
+    "Incomplete",
+    "Manual Review",
+)
 
 
 def short_name(name, limit=22):
