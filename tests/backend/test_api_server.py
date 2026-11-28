@@ -18,6 +18,14 @@ def fake_import_lib(steam_id):
     return GAME_OBJECTS
 
 
+def fake_needs_refresh(app_id):
+    """
+    Fake achievement_data_needs_refresh that always returns True, so tests
+    don't depend on the real data/achievements.json
+    """
+    return True
+
+
 def test_no_errors_return_library_with_no_warning(monkeypatch):
     """
     Returns expected dictionary when running get_steam_library
@@ -39,6 +47,9 @@ def test_no_errors_return_library_with_no_warning(monkeypatch):
         "games": GAME_OBJECTS,
     }
     monkeypatch.setattr(api_server, "import_lib", fake_import_lib)
+    monkeypatch.setattr(
+        api_server, "achievement_data_needs_refresh", fake_needs_refresh
+    )
     monkeypatch.setattr(
         api_server, "import_game_achievements", fake_import_game_achievements
     )
@@ -64,6 +75,9 @@ def test_403_stops_after_first_game(monkeypatch):
         raise SteamError(SteamErrorCode.ACHIEVEMENTS_UNAVAILABLE, steam_id)
 
     monkeypatch.setattr(api_server, "import_lib", fake_import_lib)
+    monkeypatch.setattr(
+        api_server, "achievement_data_needs_refresh", fake_needs_refresh
+    )
     monkeypatch.setattr(
         api_server, "import_game_achievements", fake_import_game_achievements
     )
@@ -97,6 +111,84 @@ def test_other_errors_keep_going(monkeypatch):
 
     monkeypatch.setattr(api_server, "import_lib", fake_import_lib)
     monkeypatch.setattr(
+        api_server, "achievement_data_needs_refresh", fake_needs_refresh
+    )
+    monkeypatch.setattr(
         api_server, "import_game_achievements", fake_import_game_achievements
     )
     assert api_server.get_steam_library(STEAM_ID) == expected
+
+
+# ----- skipping achievement imports for recent data -----
+
+
+def test_recent_data_skips_achievement_import(monkeypatch):
+    """
+    Skips the achievement import when the data is less than 24 hours
+
+    Given: Given a False for achievement_data_needs_refresh
+    Expect: achievement import to be skipped, leaving an empty list
+    """
+
+    calls = []
+
+    def fake_achievement_data_needs_refresh(game_id):
+        """
+        Fake function that returns False for data refreshing
+        """
+        return False
+
+    def fake_import_game_achievements(steam_id, game_id):
+        """
+        Fake function that appends game_id to calls list
+        """
+        calls.append(game_id)
+        return []
+
+    monkeypatch.setattr(api_server, "import_lib", fake_import_lib)
+    monkeypatch.setattr(
+        api_server,
+        "achievement_data_needs_refresh",
+        fake_achievement_data_needs_refresh,
+    )
+    monkeypatch.setattr(
+        api_server, "import_game_achievements", fake_import_game_achievements
+    )
+    api_server.get_steam_library(STEAM_ID)
+    assert calls == []
+
+
+def test_outdated_data_imports_achievements(monkeypatch):
+    """
+    Tests if the achievement import goes through when the data is over 24 hours
+
+    Given: Given a True for achievement_data_needs_refresh
+    Expect: achievement import to go through, leaving a list of game ids
+    """
+
+    calls = []
+
+    def fake_achievement_data_needs_refresh(game_id):
+        """
+        Fake function that returns True for data refreshing
+        """
+        return True
+
+    def fake_import_game_achievements(steam_id, game_id):
+        """
+        Fake function that appends game_id to calls list
+        """
+        calls.append(game_id)
+        return []
+
+    monkeypatch.setattr(api_server, "import_lib", fake_import_lib)
+    monkeypatch.setattr(
+        api_server,
+        "achievement_data_needs_refresh",
+        fake_achievement_data_needs_refresh,
+    )
+    monkeypatch.setattr(
+        api_server, "import_game_achievements", fake_import_game_achievements
+    )
+    api_server.get_steam_library(STEAM_ID)
+    assert calls == [550, 10, 620]

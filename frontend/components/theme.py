@@ -1,9 +1,7 @@
 """Design tokens + small formatting helpers shared by all UI components."""
+
 from __future__ import annotations
 
-from datetime import datetime
-
-import customtkinter as ctk
 
 # --- Colour palette (dark gaming theme) -------------------------------------
 BACKGROUND = "#0a0c15"
@@ -23,3 +21,4 @@ TEXT_DIM = "#9aa1ad"
 TEXT_FADED = "#5b6270"
 
 FONT_FAMILY = "Segoe UI"
+ORANGE = "#f59e0b"

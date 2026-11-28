@@ -2,7 +2,7 @@ import httpx
 from backend.steam_api import retrieve_owned_games, retrieve_game_achievements
 from backend.game_data import Game, Achievement
 from backend.json_storage import save_games, save_game_achievements
-from backend.completion_classifer import (
+from backend.completion_classifier import (
     process_game_completion,
     save_completion_result,
 )
@@ -26,11 +26,11 @@ def import_lib(steam_id: str):
                 store_rate_limited = True
                 details = {}
 
-        #get genres
+        # get genres
         genres = [
-            genre['description']
-            for genre in details.get('genres', [])
-            if 'description' in genre
+            genre["description"]
+            for genre in details.get("genres", [])
+            if "description" in genre
         ]
 
         game = Game(
@@ -42,7 +42,7 @@ def import_lib(steam_id: str):
             description=details.get("short_description"),
             cover_url=details.get("header_image"),
             last_played=x.get("rtime_last_played"),
-            genres = genres
+            genres=genres,
         )
 
         games.append(game)
