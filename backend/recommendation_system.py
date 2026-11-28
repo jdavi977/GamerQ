@@ -11,7 +11,7 @@ def normalized_genres(game):
         if isinstance(genre, str) and genre.strip()
     }
 
-def recommend_games(limit = 5):
+def recommend_games(limit = 5, eligible_ids = None):
     completed_genres = []
     incomplete_genres = []
 
@@ -25,13 +25,14 @@ def recommend_games(limit = 5):
         result = process_game_completion(game.app_id, achievements)
 
         status = ' '.join(
-            str(result.get('completion_status', '')).replace('_', '').split()
+            str(result.get('completion_status', '')).replace('_', ' ').split()
         ).casefold()
 
         if status in {'complete', 'likely complete'}:
             completed_genres.append(genres)
         elif status == 'incomplete':
-            incomplete_genres.append((game, genres))
+            if eligible_ids is None or game.app_id in eligible_ids:
+                incomplete_genres.append((game, genres))
 
     if not completed_genres:
         return []
