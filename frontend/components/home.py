@@ -1,4 +1,3 @@
-import random
 import tkinter as tk
 from functools import partial
 
@@ -30,7 +29,7 @@ BAR_COLOUR = "#1e8fe8"
 BAR_HOVER_COLOUR = "#8cc8ff"
 DONUT_GAME_COUNT = 6
 DONUT_SUPERSAMPLE = 4
-BAR_GAME_COUNT = 8
+BAR_GENRE_COUNT = 8
 
 FONT = theme.FONT_FAMILY
 
@@ -204,6 +203,17 @@ def donut_legend(master, games):
     return box
 
 
+# This part adds up the hours played in each genre, a game with more than
+# one genre counts towards each of them.
+def hours_by_genre(games, count):
+    totals = {}
+    for game in games:
+        for genre in game.genres:
+            totals[genre] = totals.get(genre, 0) + game.playtime
+    top = sorted(totals.items(), key=lambda item: item[1], reverse=True)
+    return [(genre, minutes // 60) for genre, minutes in top[:count]]
+
+
 # This part makes the dark boxes with blue titles, I'm using CTkFrame to
 # make it.
 def panel(master, title):
@@ -238,12 +248,9 @@ def placeholder_recommendations(games, exclude, count):
         if can_display(game) and game.app_id not in excluded_ids
     ]
 
-    recommendations = recommend_games(limit = count, eligible_ids = eligible_ids)
+    recommendations = recommend_games(limit=count, eligible_ids=eligible_ids)
 
-    return [
-        item['game']
-        for item in recommendations
-    ]
+    return [item["game"] for item in recommendations]
     # return random.sample(pool, min(count, len(pool)))
 
 
@@ -298,9 +305,9 @@ class HomePage(ctk.CTkFrame):
         most_played = sorted(games, key=lambda g: g.playtime, reverse=True)
         most_played = [game for game in most_played if game.playtime >= 60]
         self.donut_games = most_played[:DONUT_GAME_COUNT]
-        self.bar_games = most_played[:BAR_GAME_COUNT]
         self.donut_slices = [game.playtime // 60 for game in self.donut_games]
-        self.bar_values = [game.playtime // 60 for game in self.bar_games]
+        self.genre_hours = hours_by_genre(games, BAR_GENRE_COUNT)
+        self.bar_values = [hours for _, hours in self.genre_hours]
 
         self.create_widgets()
 
@@ -359,7 +366,7 @@ class HomePage(ctk.CTkFrame):
         ).pack(fill="both", expand=True, padx=24, pady=(8, 8))
         donut_legend(analytics, self.donut_games).pack(fill="x", padx=24)
 
-        chart_heading(analytics, "Most played").pack(
+        chart_heading(analytics, "Hours by genre").pack(
             fill="x", padx=24, pady=(20, 0)
         )
         drawing_area(
@@ -382,9 +389,9 @@ class HomePage(ctk.CTkFrame):
         if index is None:
             self.bar_info.configure(text="")
             return
-        game = self.bar_games[index]
+        genre, hours = self.genre_hours[index]
         self.bar_info.configure(
-            text=f"#{index + 1}  {game.name}  ·  {game.playtime // 60:,} h",
+            text=f"#{index + 1}  {genre}  ·  {hours:,} h",
             text_color=theme.TEXT,
         )
 
