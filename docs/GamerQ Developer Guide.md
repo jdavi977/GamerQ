@@ -109,7 +109,7 @@ The following is a directory layout of GamerQ. This should mirror an up-to-date 
 4. Create a virtual environment in the GamerQ directory  
    1. Open a terminal window and type: python \-m venv .venv  
 5. Activate the virtual environment  
-   1. \\.venv\\Scripts\\Activate.ps1  
+   1. venv\Scripts\Activate.ps1  
 6. Install requirements  
    1. In a terminal window run the following command: python \-m pip install \-r requirements.txt  
 7. Configure the .env file  
