@@ -83,7 +83,7 @@ Please Note: The virtual environment is designed to install dependencies in only
 
 Once completed, you must activate the virtual environment in the terminal window. Type the following command: 
 
-* .\\.venv\\Scripts\\Activate.ps1
+* venv\Scripts\Activate.ps1
 
 When you see ‘(venv)’ to the left, that signals that you are in the virtual environment.
 
